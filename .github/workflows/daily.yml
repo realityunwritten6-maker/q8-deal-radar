@@ -1,0 +1,68 @@
+name: Daily deal update
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 06:17 Kuwait time (UTC+3)
+  workflow_dispatch: {}      # "Full refresh" button in the dashboard / Actions tab
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: deal-update        # shared with watch.yml so they never push at the same time
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Tests
+        run: |
+          python -m unittest discover -s tests -t .
+          npm test
+      - name: Fetch prices (all sources)
+        run: python -m radar.run
+      - name: Commit data
+        run: |
+          git config user.name "q8-deal-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Kuwait date +%F)"
+          git pull --rebase -q && git push
+      - name: Daily summary issue (GitHub Mobile sends the notification)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create daily-summary --color 0b5cad --force >/dev/null 2>&1 || true
+          for n in $(gh issue list --label daily-summary --state open --json number -q '.[].number'); do gh issue close "$n" >/dev/null; done
+          gh issue create --title "Q8 Deal Radar · $(TZ=Asia/Kuwait date +%F)" --label daily-summary --body-file docs/data/summary.md
+      - name: Watchlist alert issue
+        if: hashFiles('docs/data/alert.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          gh label create deal-alert --color b3261e --force >/dev/null 2>&1 || true
+          gh issue create --title "🚨 Deal alert · $(TZ=Asia/Kuwait date '+%F %H:%M')" --label deal-alert --body-file docs/data/alert.md
+          if [ -n "$NTFY_TOPIC" ]; then curl -fsS -H "Title: Q8 Deal Radar alert" -H "Priority: high" --data-binary @docs/data/alert.md "https://ntfy.sh/$NTFY_TOPIC" >/dev/null || echo "ntfy failed"; fi
+      - name: Verify Cloudflare Access protects production and previews
+        if: vars.PAGES_PROJECT != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! python scripts/check_access.py "${{ vars.PAGES_PROJECT }}" ${{ vars.CUSTOM_DOMAIN }} > access.txt 2>&1; then
+            cat access.txt
+            gh label create security --color b3261e --force >/dev/null 2>&1 || true
+            gh issue create --title "⚠️ Dashboard reachable without Cloudflare Access" --label security --body-file access.txt
+            exit 1
+          fi
+          cat access.txt

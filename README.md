@@ -1,65 +1,120 @@
 # Q8 Deal Radar · رادار عروض الكويت
 
-A private, personal deal tracker for Kuwaiti retailers. It is not a commercial service.
+A private, personal deal tracker for Kuwait. A GitHub Actions job checks permitted public retailer pages each morning and your watchlist every 4 hours. It keeps price history and judges whether each discount is genuine. The results go to a dashboard that you can install on your phone, protected by Cloudflare Access. Everything runs on free tiers.
 
-- A GitHub Actions job runs every morning at 06:17 Kuwait time. It fetches public prices, keeps a price history, rates each discount as genuine or misleading, checks your watchlist, and posts a daily summary as a GitHub issue. The GitHub mobile app sends that issue to your phone as a notification.
-- The dashboard (`docs/index.html`) is a static page with English and Arabic (RTL) versions. It works on your Samsung phone and your computer, and you can add it to your home screen.
-- It costs nothing to run. It uses only free GitHub Actions minutes (about 100 of the 2,000 free minutes a month on a private repo) and Python's standard library, with no paid APIs and no dependencies. Claude does not need to be running.
+## What is tracked, and how reliable it is (live run 2026-12-09)
 
-## What is tracked, and how reliable it is (tested 2026-12-09)
-
-| Retailer | Category | Source used | Items per run | Reliability |
+| Source | Categories | Result | Reliability | Notes |
 |---|---|---|---|---|
-| **Blink** (blink.com.kw) | Electronics | Public Shopify `products.json` feed, which robots.txt allows | ~10,000 (capped at 40 pages) | **High**: structured JSON with the price and the "compare at" price |
-| **Xcite** (xcite.com) | Electronics, appliances | Server-rendered JSON on the homepage and the `/flyer` page. Watchlist URLs are fetched directly from product pages | ~180 deal items plus your watched URLs | **High** for the items it covers. The full catalogue sits behind a client-side search service, so it is not crawled |
-| **The Sultan Center** (sultan-center.com) | Groceries | The JSON endpoint the site's own homepage uses for its sections (Hot Deals, Fresh, and others). robots.txt allows everything | ~180 | **Medium-high**: an undocumented endpoint that may change without notice. Prices are for the Salmiya sub-store |
-| **iHerb Kuwait** (kw.iherb.com) | Supplements, health, some grocery | Public Deals page, first page only (robots.txt disallows the later pages) | 48 | **Medium**: HTML parsing, a small sample, prices in KWD |
+| Xcite | Electronics, gaming | ✔ 178 items | High | Homepage deal carousels and weekly flyer. Watchlist URLs are fetched directly. |
+| Blink | Electronics, gaming | ✔ 10,000 items | High | Public Shopify feed. Too large for the 4-hour check, so it runs daily only. |
+| Sultan Center | Groceries | ✔ 183 items | Medium | Homepage sections only (Salmiya prices). |
+| iHerb Kuwait | Protein, creatine, supplements | ✔ 135 items | Medium | First page of Deals, Creatine and Whey. Later pages are disallowed by robots.txt. |
+| Taw9eel | Groceries, chicken, supplements, gym, outdoor | ✔ 248 items | Medium | First page of 8 categories. Arabic names; English names come from the URL. |
+| Tilga | Gym, supplements, camping, gaming, fitness clothing | ✔ 177 items | Medium | Marketplace of US imports. Prices include import costs. |
+| ads21.net flyers | Groceries, electronics, fashion | ✔ 58 flyers | Links only | Prices are inside images, so there is no per-item price history. Listed in the Flyers tab with expiry dates. |
+| Burgan Bank offers | Restaurants | ✔ 33 offers | Links only | Card dining discounts. They apply only if you pay with a Burgan card. |
+| tsawq.net | Flyers | ✖ HTTP 403 | – | Cloudflare bot challenge. It is reported, not bypassed. |
+| balek.net | Aggregator | ✖ Not integrated | – | Its terms forbid automated collection without written permission. |
 
-The checks also covered these retailers, which are **not tracked**:
+**Not tracked** (403 bot walls, connection refused, client-side-only APIs, or robots.txt): Talabat, Deliveroo, Lulu, Carrefour, Grand Hyper, Jarir, Best, Eureka, Max, Centrepoint, H&M, Namshi, 6thStreet, Boutiqaat, Sporter, Sun & Sand Sports.
 
-| Retailer | Why not |
-|---|---|
-| Talabat (restaurants, grocery) | Returns HTTP 403 (bot wall) even for robots.txt. **This means no restaurant deals.** |
-| Lulu Hypermarket, Max, Centrepoint, H&M | HTTP 403 bot walls. Bypassing them would ignore the retailer's access restriction |
-| Carrefour Kuwait, Namshi, Grand Hyper | Connection refused or blocked |
-| Jarir | 403 on pages, and robots.txt disallows `/api/` |
-| Best Al-Yousifi, Eureka, Boutiqaat, 6thStreet | Prices load in the browser from separate APIs. There was no permitted, server-rendered price source to verify, so these are left out rather than guessed |
-
-**Clothing and restaurants are not covered** by any reliable free source right now. Any Kuwaiti store on Shopify can be added in one line (see below). That is the most practical way to cover clothing, perfume and supplement boutiques.
+**Coverage gaps, stated plainly:**
+- **Energy drinks:** 0 products. No permitted source lists them. Taw9eel's drink subpages return no products, and its search is disallowed by robots.txt. Grocery flyers in the Flyers tab may still show them.
+- **Clothing:** weak. Only Tilga fitness clothing and fashion flyers. The big fashion chains block automated access.
+- **Restaurants:** card offers only. Delivery apps block automated access.
+- **Delivery fees:** published by Blink only. The other stores show "unknown". Real fees appear at checkout.
 
 ## How "genuine" is decided
 
-The tracker stores a price point every time a price or "was" price changes (`docs/data/history.json`). Once it has **14 days of history** for a product:
+Every price is stored when it changes (`docs/data/history.json`). Each product then gets one of these verdicts:
 
-- **Genuine · 90-day low**: the price is at least 5% below the median price actually charged over the last 30 days, and it is the lowest price in 90 days.
-- **Genuine discount**: the price is at least 5% below the 30-day median.
-- **Misleading**: the retailer claims at least 10% off, but the price is less than 3% below what it actually charged.
-- Warning flags: the "was" price was never charged in 90 days; the price was raised shortly before the "sale"; the item has been "on sale" at the same price for the whole month.
-- Before 14 days, the retailer's claim is shown as **Unverified (new)**.
+| Verdict | Meaning |
+|---|---|
+| ⏳ Too new to judge | Under 14 days of history. Only the store's claimed discount is shown. |
+| ❔ Original price not seen yet | The store shows a "was" price that we have not observed. With under 90 days of good coverage, that proves nothing: the store may have charged it before tracking began. |
+| ✅ Genuine discount | At least 5% below the median price this store actually charged over the last 30 days. |
+| ✅ Genuine · lowest seen | As above, and also the lowest price we have recorded. |
+| ⚠️ Misleading | **Only** after 90+ days of history with at least 80% of days observed, and the "was" price was never charged in that time. Or the item has been "on sale" for 60+ days in a row. |
 
-On the first day, every discount is therefore "unverified". Real verdicts start after two weeks of daily runs.
+Each card also shows:
+- a **confidence** rating: low under 30 days; medium at 30+ days with 60% coverage; high at 90+ days with 80% coverage. It is capped by the source's reliability;
+- the **lowest price seen** and its date, and the **price drop %** since the last change;
+- the **unit price** (per kg, L, serving or piece) when the name states a size;
+- warnings such as "price raised before the sale" or "implausible discount".
 
-**Price comparison** matches the same model number across retailers (for example `WH1000XM5`, `UA65U8000HUXZN`). The cheapest option includes the delivery fee where the fee is known. Matching is by model code, so check colour and storage variants before you buy.
+Fourteen days of history alone never marks a discount as misleading.
 
-**Delivery costs** are in `config/retailers.json`, taken from each retailer's published policy: Blink charges 1 KWD for next-day delivery, and Xcite advertises free next-day delivery. Where a fee is not published (Sultan Center, iHerb), the dashboard shows "unknown".
+## Notifications
 
-**Coupons**: no free, permitted coupon feed exists for Kuwait. The tracker records promo codes that appear on the pages it already fetches (for example iHerb's promo messages), plus any you add to `config/coupons.json`:
+| What | When | How you get it |
+|---|---|---|
+| Daily summary (Arabic + English) | 06:17 Kuwait time | A GitHub issue. Install **GitHub Mobile** on your Samsung and allow notifications. |
+| Watchlist alert | Checked every 4 hours, and right after you edit the watchlist | An issue that @mentions you. GitHub Mobile sends a push. |
 
-```json
-[{"retailer": "xcite", "code": "EXAMPLE10", "note": "10% on accessories", "expires": "2026-12-31"}]
+An alert fires when a watched product reaches your target price, drops 15% or more, hits its lowest price after a drop, or becomes a genuine deal 20% or more below its usual price. The same alert is not repeated unless the price falls another 1% or 7 days pass.
+
+Optional, also free: for a second channel, install the **ntfy** app and subscribe to a long random topic name. Then add the topic as the repository secret `NTFY_TOPIC`. Anyone who guesses the topic name can read the alerts, so make it long and random.
+
+To test: open the Actions tab, then **Watchlist check**, then **Run workflow**, and tick "Send a test notification".
+
+## Deploy (free: GitHub + Cloudflare)
+
+Cost: €0. GitHub Actions on a private repo uses about 510 of the 2,000 free minutes a month. Cloudflare Pages uses about 210 of 500 free builds a month. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
+
+### 1. GitHub (5 min)
+1. Create a **private** repository, for example `q8-deal-radar`, with no README.
+2. Upload this folder: `git remote add origin https://github.com/YOU/q8-deal-radar.git && git push -u origin main`, or ask me to push it.
+3. Under Settings → Actions → General → Workflow permissions, choose **Read and write**.
+4. Under the Actions tab, run **Daily deal update** once.
+
+### 2. A GitHub token that only the server sees (3 min)
+Create a **fine-grained** personal access token (Settings → Developer settings → Fine-grained tokens):
+- Repository access: **only** `q8-deal-radar`.
+- Permissions: **Contents: Read and write**, **Actions: Read and write**. Nothing else.
+- Expiry: 1 year. Put a reminder in your calendar.
+
+This token is stored only as an encrypted Cloudflare secret. The page never sees it: the browser calls `/api/...` and the Cloudflare Function adds the token on the server. A test (`NoSecretsInFrontend`) fails the build if any token pattern, `api.github.com` or `localStorage.token` appears in `docs/`.
+
+### 3. Cloudflare Pages (5 min)
+1. Go to dash.cloudflare.com → Workers & Pages → Create → Pages → **Connect to Git** and choose the repository.
+2. Framework preset: **None**. Build command: *(empty)*. Build output directory: **`docs`**. The `functions/` folder at the repo root is picked up automatically.
+3. Under Settings → Variables and Secrets, for **both Production and Preview**:
+
+| Name | Type | Value |
+|---|---|---|
+| `GITHUB_TOKEN` | **Secret** | the token from step 2 |
+| `GITHUB_REPO` | Text | `YOU/q8-deal-radar` |
+| `GITHUB_BRANCH` | Text | `main` |
+| `ACCESS_TEAM_DOMAIN` | Text | `yourteam.cloudflareaccess.com` |
+| `ACCESS_AUD` | Text | the Application Audience (AUD) tag from step 4 |
+| `ALLOWED_EMAIL` | Text | your email |
+
+4. Redeploy so the variables take effect.
+
+### 4. Cloudflare Access: protect production **and** previews (5 min)
+The "Enable access policy" toggle in Pages covers **preview deployments only**. You also need to protect production:
+
+1. In Zero Trust → Access → Applications, choose **Add an application → Self-hosted**.
+2. Add **two** public hostnames to the same application:
+   - `q8-deal-radar.pages.dev` (production)
+   - `*.q8-deal-radar.pages.dev` (every preview and branch URL)
+   - plus your custom domain, if you add one.
+3. Policy: **Allow**, Include → **Emails** → your email. Under Login methods, use **One-time PIN**, which is free and needs no setup.
+4. Copy the **Application Audience (AUD) tag** into the `ACCESS_AUD` variable.
+
+Defence in depth: even if Access were misconfigured, every `/api/*` call independently checks the Access JWT. It checks the signature against your team's public keys, plus the issuer, audience, expiry and email. With no valid token it returns 401, and it refuses cross-site writes.
+
+### 5. Verify that it is really protected
 ```
+python3 scripts/check_access.py q8-deal-radar            # plus your custom domain, if any
+```
+This script requests production, `data/latest.json`, `/api/watchlist`, a random preview subdomain and a branch alias, without logging in. Every one must answer with a redirect to `cloudflareaccess.com` or a 401/403. If any URL is open, it exits with code 1.
 
-## Setup (about 15 minutes, all free)
+To run this check automatically every day, set the repository variable `PAGES_PROJECT` (Settings → Secrets and variables → Actions → Variables) to `q8-deal-radar`. The daily job then opens a `security` issue if anything becomes reachable without login.
 
-1. **Create a private GitHub repository** named `q8-deal-radar` and upload the contents of this folder (Add file, then Upload files, or `git push`). Keep the `.github` folder.
-2. **Enable Actions** in the repo's **Actions** tab, then run **Daily deal update** once with **Run workflow**. It takes about 3 minutes and commits `docs/data/`.
-3. **Get notifications**: install the GitHub app on your Samsung phone and sign in. Each morning's summary issue arrives as a notification, and GitHub also emails it.
-4. **Host the dashboard privately** with free Cloudflare Pages and Cloudflare Access:
-   - At dash.cloudflare.com, go to **Workers & Pages**, then **Create**, then **Pages**, then **Connect to Git**. Pick the repo, leave the build command empty, and set the output directory to `docs`. It redeploys after every daily commit.
-   - In **Zero Trust**, go to **Access**, then **Applications**, and add a self-hosted app for your `*.pages.dev` domain with a policy that allows only your email. Login uses a one-time code, and the free plan covers up to 50 users.
-   - On your phone, open the URL in Samsung Internet or Chrome and use **Add to Home screen**.
-   - *Simpler but not private:* make the repo public and enable GitHub Pages from `/docs`. Anyone with the link could then see your watchlist.
-5. **Let the dashboard edit your watchlist** (optional): create a fine-grained token under GitHub Settings, Developer settings, **Fine-grained tokens**. Limit it to this one repo with **Contents: Read and write** and **Actions: Read and write**. Paste it into the dashboard's **Settings** tab on each device. It is stored only in that browser. Without a token, the watchlist is saved on that device only, and you can still edit `config/watchlist.json` on github.com.
+### 6. Install on your Samsung
+Open the `pages.dev` URL in **Samsung Internet** or **Chrome** and log in with the emailed PIN. Then use menu → **Add page to → Home screen** (Samsung Internet) or **Install app** (Chrome), or tap the **Install app** button in the header when it appears. The app opens full-screen. It keeps the last data for offline use and shows a banner when that data is cached or older than 30 hours. When your Access session expires, opening the app sends you to the login page again.
 
 ## Watchlist
 
@@ -72,7 +127,7 @@ In the dashboard, tap **☆ Watch** on any product, or add keywords or a product
 ]
 ```
 
-`query` searches all tracked items by keywords. `url` fetches that product page every day, which works for Xcite and any Shopify store. When the best price is at or below `target`, it goes to the top of the daily summary.
+`query` searches all tracked items by keywords. `url` fetches that product page every day, which works for Xcite and any Shopify store. Watched items are checked every 4 hours. Editing the watchlist in the dashboard commits `config/watchlist.json` through the server-side function, which triggers a check right away. If the function is not set up yet, the dashboard saves the watchlist on that device only and says so.
 
 ## Adding a Kuwaiti Shopify store
 
@@ -87,14 +142,16 @@ Many local fashion, perfume and supplement shops run on Shopify. If `https://STO
 
 ```
 python3 -m unittest discover -s tests -t .
+npm test                                   # Cloudflare Function tests (Node 20+)
 python3 -m radar.run                       # writes docs/data/
+python3 -m radar.run --watch               # watchlist only
 python3 -m http.server -d docs 8000        # open http://localhost:8000
 ```
 
 ## Good-citizen rules built in
 
 - Every URL is checked against the site's robots.txt before it is fetched. If robots.txt cannot be read, the site is skipped.
-- Requests to the same site are at least 1.5 seconds apart, and the job runs once a day.
+- Requests to the same site are at least 1.5 seconds apart, the full job runs once a day, and the watch job fetches only your watched URLs.
 - The user agent honestly identifies the tool: `Q8DealRadar/1.0 (personal non-commercial price tracker)`.
 - There are no logins, no CAPTCHA or bot-wall bypassing, and no paid proxies. If a retailer starts blocking the job, that source shows as `error` on the Sources tab and the other sources keep working.
 
@@ -103,3 +160,16 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 - GitHub's servers are outside Kuwait. A retailer could block or geo-vary those requests even though they worked from the test machine. Check the Sources tab after the first scheduled run.
 - Product names appear as each retailer publishes them: English for Xcite, Blink, Sultan Center and iHerb. The interface itself is bilingual.
 - Retailers change their sites. When an adapter breaks, it shows as `error` on the Sources tab and in the daily issue.
+
+## Files
+
+| Path | Purpose |
+|---|---|
+| `radar/sources.py` | One adapter per source. Every adapter checks robots.txt and spaces its requests. |
+| `radar/analysis.py` | Verdicts, confidence, unit prices, interest tags and alerts |
+| `radar/run.py` | Full run (`python -m radar.run`) or watch run (`--watch`) |
+| `config/*.json` | Retailers, interests, watchlist, manual coupons |
+| `docs/` | The dashboard (static PWA) and `data/` |
+| `functions/api/`, `lib/` | Cloudflare Pages Functions: Access check, watchlist save, run buttons |
+| `.github/workflows/daily.yml`, `watch.yml` | Schedules |
+| `scripts/check_access.py` | Access exposure check |

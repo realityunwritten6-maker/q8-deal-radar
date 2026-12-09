@@ -1,0 +1,57 @@
+// Tests for the Cloudflare Pages Functions (run: node --test tests/functions.test.js). No dependencies.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { verifyAccess, resetCertCache } from "../lib/access.js";
+import { cleanWatchlist } from "../lib/github.js";
+import { onRequest as middleware } from "../functions/api/_middleware.js";
+
+const TEAM = "myteam.cloudflareaccess.com", AUD = "aud-tag-123";
+const env = { ACCESS_TEAM_DOMAIN: TEAM, ACCESS_AUD: AUD, ALLOWED_EMAIL: "me@example.com" };
+const enc = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
+const { publicKey, privateKey } = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
+const other = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
+const jwk = { ...(await crypto.subtle.exportKey("jwk", publicKey)), kid: "k1" };
+const certsFetch = async () => new Response(JSON.stringify({ keys: [jwk] }));
+globalThis.fetch = certsFetch;
+
+async function token(claims = {}, key = privateKey) {
+  const now = Math.floor(Date.now() / 1000);
+  const h = enc({ alg: "RS256", kid: "k1" }), p = enc({ aud: [AUD], iss: `https://${TEAM}`, email: "me@example.com", exp: now + 600, iat: now, ...claims });
+  const sig = Buffer.from(await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(h + "." + p))).toString("base64url");
+  return `${h}.${p}.${sig}`;
+}
+const req = (t, init = {}) => new Request("https://q8.pages.dev/api/watchlist", { ...init, headers: { ...(t ? { "Cf-Access-Jwt-Assertion": t } : {}), ...(init.headers || {}) } });
+
+test("valid Access token accepted", async () => {
+  resetCertCache();
+  assert.equal((await verifyAccess(req(await token()), env, certsFetch)).email, "me@example.com");
+});
+
+test("missing, forged, expired, wrong audience, wrong issuer, wrong email are rejected", async () => {
+  for (const t of [null, await token({}, other.privateKey), await token({ exp: 1 }), await token({ aud: ["x"] }), await token({ iss: "https://evil.cloudflareaccess.com" }), await token({ email: "x@y.z" }), "a.b.c"]) {
+    assert.equal(await verifyAccess(req(t), env, certsFetch), null);
+  }
+});
+
+test("missing configuration fails closed", async () => {
+  assert.equal(await verifyAccess(req(await token()), {}, certsFetch), null);
+});
+
+test("middleware: 401 without token, 403 for cross-site write, passes same-origin JSON write", async () => {
+  const next = async () => new Response("ok");
+  const ctx = (r) => ({ request: r, env, data: {}, next });
+  assert.equal((await middleware(ctx(req(null)))).status, 401);
+  const t = await token();
+  assert.equal((await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://evil.example", "Content-Type": "application/json" } })))).status, 403);
+  assert.equal((await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://q8.pages.dev", "Content-Type": "text/plain" } })))).status, 403);
+  const ok = await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://q8.pages.dev", "Content-Type": "application/json" } })));
+  assert.equal(ok.status, 200);
+  assert.equal(ok.headers.get("Cache-Control"), "no-store");
+});
+
+test("watchlist validation", () => {
+  assert.deepEqual(cleanWatchlist([{ query: " whey ", target: "12.5", junk: "x" }]), [{ query: "whey", target: 12.5 }]);
+  assert.throws(() => cleanWatchlist([{ url: "javascript:alert(1)" }]));
+  assert.throws(() => cleanWatchlist([{ target: 5 }]));
+  assert.throws(() => cleanWatchlist({}));
+});

@@ -1,32 +1,76 @@
 {
   "xcite": {
-    "name": "Xcite (Alghanim)", "name_ar": "إكسايت", "category": "Electronics", "enabled": true,
+    "name": "Xcite (Alghanim)",
+    "name_ar": "إكسايت",
+    "category": "Electronics",
+    "enabled": true,
     "site": "https://www.xcite.com",
-    "delivery_fee": 0, "free_over": null,
+    "delivery_fee": 0,
+    "free_over": null,
     "delivery_note": "Product pages state 'FREE Next-Day delivery'. Check at checkout.",
     "delivery_source": "https://www.xcite.com (product page shipping box, checked 2026-12-09)",
-    "coverage": "Homepage deal carousels + weekly flyer (server-rendered). Full catalogue is client-side search, not tracked. Watchlist URLs are fetched directly."
+    "coverage": "Homepage deal carousels + weekly flyer (server-rendered). Full catalogue is client-side search, not tracked. Watchlist URLs are fetched directly.",
+    "reliability": "high"
   },
   "blink": {
-    "name": "Blink", "name_ar": "بلينك", "category": "Electronics", "enabled": true,
+    "name": "Blink",
+    "name_ar": "بلينك",
+    "category": "Electronics",
+    "enabled": true,
     "site": "https://www.blink.com.kw",
-    "delivery_fee": 1, "free_over": null,
+    "delivery_fee": 1,
+    "free_over": null,
     "delivery_note": "Next-day or 2-working-day: 1 KWD. Same-day 1.5, express 2-5 KWD.",
     "delivery_source": "https://www.blink.com.kw/policies/shipping-policy (checked 2026-12-09)",
-    "coverage": "Full catalogue via public Shopify products.json feed (up to 10,000 products)."
+    "coverage": "Full catalogue via public Shopify products.json feed (up to 10,000 products).",
+    "reliability": "high"
   },
   "sultan": {
-    "name": "The Sultan Center", "name_ar": "مركز سلطان", "category": "Groceries", "enabled": true,
+    "name": "The Sultan Center",
+    "name_ar": "مركز سلطان",
+    "category": "Groceries",
+    "enabled": true,
     "site": "https://www.sultan-center.com",
-    "delivery_fee": null, "free_over": null,
+    "delivery_fee": null,
+    "free_over": null,
     "delivery_note": "Fee depends on area and slot; not published. Shown at checkout.",
-    "coverage": "Homepage sections (Hot Deals, Fresh, Snacks, etc., ~150-250 products). Prices for Salmiya sub-store."
+    "coverage": "Homepage sections (Hot Deals, Fresh, Snacks, etc., ~150-250 products). Prices for Salmiya sub-store.",
+    "reliability": "medium"
   },
   "iherb": {
-    "name": "iHerb Kuwait", "name_ar": "آي هيرب الكويت", "category": "Supplements", "enabled": true,
+    "name": "iHerb Kuwait",
+    "name_ar": "آي هيرب الكويت",
+    "category": "Supplements",
+    "enabled": true,
     "site": "https://kw.iherb.com",
-    "delivery_fee": null, "free_over": null,
+    "delivery_fee": null,
+    "free_over": null,
     "delivery_note": "Shipping fee and free-shipping threshold are shown in cart; not published in a fetchable page.",
-    "coverage": "First page of the public Deals page (48 products). Further pages are disallowed by robots.txt."
+    "coverage": "First page of Deals, Creatine and Whey Protein pages (~135 products). Further pages are disallowed by robots.txt.",
+    "reliability": "medium"
+  },
+  "taw9eel": {
+    "name": "Taw9eel",
+    "name_ar": "توصيل",
+    "category": "Groceries",
+    "enabled": true,
+    "reliability": "medium",
+    "site": "https://www.taw9eel.com",
+    "delivery_fee": null,
+    "free_over": null,
+    "delivery_note": "Fee not published on a fetchable page; shown at checkout.",
+    "coverage": "Homepage, offers, meat & poultry, beverages, sports supplements/equipment and outdoor pages (~250-400 products, first page each). English names come from the product URL."
+  },
+  "tilga": {
+    "name": "Tilga",
+    "name_ar": "تيلقا",
+    "category": "Other",
+    "enabled": true,
+    "reliability": "medium",
+    "site": "https://tilga.com.kw",
+    "delivery_fee": null,
+    "free_over": null,
+    "delivery_note": "Marketplace importing mostly US products; delivery time and fee vary by item.",
+    "coverage": "First page of gym, supplements, camping, gaming and fitness-clothing categories (~180 products). Watchlist URLs fetched directly."
   }
 }

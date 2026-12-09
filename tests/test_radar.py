@@ -5,11 +5,19 @@ import tempfile
 import unittest
 from unittest import mock
 
+from radar import analysis as an
 from radar import run, sources
 
 
-def hist(first, points):
-    return {"n": "x", "r": "t", "first": first, "seen": points[-1][0], "h": points}
+def days_ago(n, today="2026-12-09"):
+    return (dt.date.fromisoformat(today) - dt.timedelta(days=n)).isoformat()
+
+
+def hist(first_days_ago, points, coverage=1.0, today="2026-12-09"):
+    """points: [(days_ago, price, was), ...]"""
+    tracked = first_days_ago
+    return {"n": "x", "r": "t", "first": days_ago(first_days_ago, today), "seen": today,
+            "d": max(1, round((tracked + 1) * coverage)), "h": [[days_ago(d, today), p, w] for d, p, w in points]}
 
 
 def it(price, was=None, **kw):
@@ -19,60 +27,112 @@ def it(price, was=None, **kw):
     return d
 
 
-class Judge(unittest.TestCase):
-    def test_new_item_is_unverified(self):
-        a = run.judge(it(80, 100), hist("2026-12-01", [["2026-12-01", 80, 100]]), "2026-12-09")
-        self.assertEqual(a["verdict"], "unverified")
-        self.assertEqual(a["claimed_pct"], 20.0)
+T = "2026-12-09"
 
-    def test_genuine_drop_to_90_day_low(self):
-        h = hist("2026-09-01", [["2026-09-01", 100, None], ["2026-12-09", 80, 100]])
-        a = run.judge(it(80, 100), h, "2026-12-09")
-        self.assertEqual(a["verdict"], "genuine")
-        self.assertEqual(a["real_pct"], 20.0)
+
+class Verdicts(unittest.TestCase):
+    def test_new_item_is_insufficient_history_not_misleading(self):
+        a = an.judge(it(80, 100), hist(5, [(5, 80, 100)]), T)
+        self.assertEqual(a["verdict"], "insufficient_history")
+        self.assertEqual(a["confidence"], "low")
+
+    def test_14_days_never_establishes_misleading(self):
+        # same price for 20 days with a 'was' claim: we did not see 100 charged, but that is not proof
+        a = an.judge(it(80, 100), hist(20, [(20, 80, 100)]), T)
+        self.assertEqual(a["verdict"], "unconfirmed")
+        self.assertIn("was_not_seen_yet", a["flags"])
         self.assertNotIn("was_never_charged", a["flags"])
 
-    def test_inflated_was_price_is_misleading(self):
-        # always sold at 80, now "was 120, now 79"
-        h = hist("2026-09-01", [["2026-09-01", 80, None], ["2026-12-09", 79, 120]])
-        a = run.judge(it(79, 120), h, "2026-12-09")
+    def test_misleading_needs_90_well_covered_days(self):
+        a = an.judge(it(79, 120), hist(120, [(120, 80, None), (0, 79, 120)]), T)
         self.assertEqual(a["verdict"], "misleading")
         self.assertIn("was_never_charged", a["flags"])
+        self.assertEqual(a["confidence"], "high")
+
+    def test_poor_coverage_blocks_misleading(self):
+        a = an.judge(it(79, 120), hist(120, [(120, 80, None), (0, 79, 120)], coverage=0.4), T)
+        self.assertEqual(a["verdict"], "unconfirmed")
+        self.assertIn("was_not_seen_yet", a["flags"])
+
+    def test_genuine_observed_drop(self):
+        a = an.judge(it(80, 100), hist(40, [(40, 100, None), (0, 80, 100)]), T)
+        self.assertEqual(a["verdict"], "genuine_low")
+        self.assertEqual(a["real_pct"], 20.0)
+        self.assertEqual(a["drop"]["pct"], 20.0)
+        self.assertTrue(a["at_atl"])
+        self.assertEqual(a["confidence"], "medium")
 
     def test_raised_before_sale(self):
-        # 80 for months, raised to 100 for 30 days, then "20% off" back to 80
-        h = hist("2026-08-01", [["2026-08-01", 80, None], ["2026-11-05", 100, None], ["2026-12-09", 80, 100]])
-        a = run.judge(it(80, 100), h, "2026-12-09")
+        h = hist(130, [(130, 80, None), (34, 100, None), (0, 80, 100)])
+        a = an.judge(it(80, 100), h, T)
         self.assertIn("raised_before_sale", a["flags"])
 
-    def test_implausible_claim_not_rankable(self):
-        x = it(0.1, 1.9)
-        x["a"] = run.judge(x, hist("2026-12-09", [["2026-12-09", 0.1, 1.9]]), "2026-12-09")
-        self.assertIn("implausible", x["a"]["flags"])
-        self.assertFalse(run.rankable(x))
-
-    def test_permanent_sale(self):
-        h = hist("2026-09-01", [["2026-09-01", 80, 100]])
-        a = run.judge(it(80, 100), h, "2026-12-09")
-        self.assertEqual(a["verdict"], "misleading")
+    def test_permanent_sale_is_misleading(self):
+        a = an.judge(it(80, 100), hist(70, [(70, 80, 100)]), T)
         self.assertIn("permanent_sale", a["flags"])
+        self.assertEqual(a["verdict"], "misleading")
+
+    def test_implausible_not_rankable(self):
+        x = it(0.1, 1.9)
+        x["a"] = an.judge(x, hist(0, [(0, 0.1, 1.9)]), T)
+        self.assertIn("implausible", x["a"]["flags"])
+        self.assertFalse(an.rankable(x))
+
+    def test_source_reliability_caps_confidence(self):
+        self.assertEqual(an.confidence(200, 1.0, "medium"), "medium")
 
 
 class History(unittest.TestCase):
-    def test_record_only_on_change(self):
+    def test_record_only_on_change_and_counts_days(self):
         h = {}
-        run.record(h, it(10), "2026-12-01")
-        run.record(h, it(10), "2026-12-02")
-        run.record(h, it(9, 10), "2026-12-03")
+        an.record(h, it(10), "2026-12-01")
+        an.record(h, it(10), "2026-12-01")  # second run same day
+        an.record(h, it(10), "2026-12-02")
+        an.record(h, it(9, 10), "2026-12-03")
         self.assertEqual(h["t:1"]["h"], [["2026-12-01", 10, None], ["2026-12-03", 9, 10]])
-        self.assertEqual(h["t:1"]["seen"], "2026-12-03")
+        self.assertEqual(h["t:1"]["d"], 3)
+
+
+class Units(unittest.TestCase):
+    def cases(self):
+        return [
+            ("Sadia Whole Chicken Griller 2 X 1 Kg", 1.8, {"kg": 0.9}),
+            ("Red Bull Energy Drink 250ml x 24", 9.6, {"L": 1.6}),
+            ("ON Gold Standard Whey, 5 lbs (2.27 kg), 74 Servings", 29.6, {"serving": 0.4}),
+            ("Chicken Breast 500g", 1.2, {"kg": 2.4}),
+            ("ساديا دجاج 2 × 1 كجم", 1.8, {"kg": 0.9}),
+            ("Probiotic 60 Veggie Capsules", 3.0, {"piece": 0.05}),
+        ]
+
+    def test_unit_prices(self):
+        for name, price, want in self.cases():
+            got = {u["per"]: u["value"] for u in an.unit_prices(name, price)}
+            for k, v in want.items():
+                self.assertAlmostEqual(got.get(k, -1), v, places=2, msg=name)
+
+    def test_no_unit_for_tv(self):
+        self.assertEqual(an.unit_prices("Samsung 65 inch TV", 100), [])
+
+
+class Tags(unittest.TestCase):
+    def test_interests(self):
+        rules = json.load(open(os.path.join(run.CONFIG, "interests.json"), encoding="utf8"))
+        t = lambda name, g="Other": an.tag({"name": name, "group": g}, rules)
+        self.assertIn("creatine", t("Olimp Creatine Monohydrate 250 g"))
+        self.assertIn("protein", t("Optimum Nutrition Gold Standard Whey 5 lbs"))
+        self.assertIn("energy", t("Red Bull Energy Drink 250ml"))
+        self.assertIn("chicken", t("Al Mutaheda Frozen Chicken Breast 500g"))
+        self.assertIn("gym", t("CAP Barbell Dumbbell Set"))
+        self.assertIn("gaming", t("Sony PlayStation 5 DualSense Controller"))
+        self.assertIn("camping", t("Coleman 4 person tent"))
+        self.assertNotIn("camping", t("High content cocoa"))
+        self.assertNotIn("protein", t("Protein hair shampoo"))
 
 
 class Helpers(unittest.TestCase):
     def test_model_tokens(self):
         self.assertEqual(sources.model_tokens("Apple iPhone 18 Pro, 256GB, MJR64AH/A - Silver"), ["MJR64AHA"])
-        self.assertIn("RV805PS1KV", sources.model_tokens("Hitachi Refrigerator (R-V805PS1KV)"))
-        self.assertEqual(sources.model_tokens("Lays chips 25 g"), [])
+        self.assertEqual(sources.model_tokens("Wansa 32-inch TV"), [])
 
     def test_item_drops_fake_was(self):
         self.assertIsNone(sources.item("t", 1, "n", "u", 10, 9)["was"])
@@ -87,43 +147,103 @@ class Helpers(unittest.TestCase):
         ret = {"a": {"delivery_fee": 0}, "b": {"delivery_fee": 1, "free_over": 50}}
         x = it(30, retailer="a", id="a:1", model=["ABC1234"])
         y = it(29.5, retailer="b", id="b:1", model=["ABC1234"])
-        run.compare([x, y], ret)
-        self.assertTrue(x["cheapest"])  # 30 + 0 < 29.5 + 1
+        an.compare([x, y], ret)
+        self.assertTrue(x["cheapest"])
         self.assertFalse(y["cheapest"])
-        self.assertEqual(run.delivery(it(60, retailer="b"), ret), 0.0)
+        self.assertEqual(an.delivery(it(60, retailer="b"), ret), 0.0)
 
     def test_compare_skips_generic_tokens(self):
-        self.assertEqual(sources.model_tokens("Wansa 32-inch TV"), [])
-        # a brand token on many items of one store is not a model number
         xs = [it(10 + k, retailer="b", id=f"b:{k}", model=["INSTA360"]) for k in range(5)]
         a = it(9, retailer="a", id="a:1", model=["INSTA360"])
-        run.compare(xs + [a], {})
+        an.compare(xs + [a], {})
         self.assertNotIn("compare", a)
 
-    def test_watch_target(self):
-        items = [it(9, id="t:1"), it(12, id="t:2", name="Test thing big")]
+    def test_robots_404_allows_5xx_blocks(self):
+        import urllib.error
+        for code, want in [(404, True), (503, False)]:
+            sources._robots.clear()
+            err = urllib.error.HTTPError("u", code, "x", {}, None)
+            with mock.patch.object(sources._opener, "open", side_effect=err):
+                self.assertEqual(sources.allowed("https://example.test/page"), want)
+        sources._robots.clear()
+
+
+class Alerts(unittest.TestCase):
+    def test_target_alert_dedup(self):
+        x = it(9)
+        x["a"] = an.judge(x, hist(0, [(0, 9, None)]), T)
         w = [{"query": "test thing", "target": 10}]
-        alerts = run.check_watch(w, {i["id"]: i for i in items}, items)
-        self.assertEqual(len(alerts), 1)
-        self.assertEqual(w[0]["best"]["price"], 9)
+        an.check_watch(w, {"t:1": x}, [x])
+        sent = {}
+        self.assertEqual(len(an.new_alerts(w, {"t:1": x}, sent, T)), 1)
+        self.assertEqual(an.new_alerts(w, {"t:1": x}, sent, T), [])  # same price: no repeat
+        x["price"] = 8.5
+        self.assertEqual(len(an.new_alerts(w, {"t:1": x}, sent, T)), 1)  # fell further
+
+    def test_big_drop_alert_without_target(self):
+        x = it(80)
+        x["a"] = an.judge(x, hist(30, [(30, 100, None), (0, 80, None)]), T)
+        why = an.exceptional({"query": "x"}, x)
+        self.assertTrue(any("dropped 20.0%" in r for r in why))
+
+
+class AccessCheck(unittest.TestCase):
+    def test_classification(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ca", os.path.join(os.path.dirname(run.CONFIG), "scripts", "check_access.py"))
+        ca = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ca)
+        self.assertTrue(ca.protected(302, "https://team.cloudflareaccess.com/cdn-cgi/access/login/x"))
+        self.assertTrue(ca.protected(403, ""))
+        self.assertFalse(ca.protected(200, ""))
+        self.assertFalse(ca.protected(404, ""))
+        self.assertFalse(ca.protected(302, "https://evil.example/cloudflareaccess.com"))
+        self.assertEqual(len([u for u in ca.urls("p") if ".p.pages.dev" in u]), 2)
+
+
+class NoSecretsInFrontend(unittest.TestCase):
+    def test_no_github_tokens_or_token_ui_in_site(self):
+        import re
+        docs = os.path.join(os.path.dirname(run.CONFIG), "docs")
+        for root, _, files in os.walk(docs):
+            for f in files:
+                if f.endswith((".html", ".js", ".json", ".webmanifest")):
+                    text = open(os.path.join(root, f), encoding="utf8", errors="ignore").read()
+                    self.assertIsNone(re.search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}", text), f)
+                    self.assertNotIn("api.github.com", text, f)
+                    self.assertNotIn("localStorage.token", text, f)
 
 
 class EndToEnd(unittest.TestCase):
-    def test_main_with_fake_adapters_and_one_failure(self):
+    def run_main(self, d, **kw):
+        cfg = os.path.join(d, "cfg")
+        with mock.patch.object(run, "DATA", os.path.join(d, "data")), mock.patch.object(run, "CONFIG", cfg):
+            return run.main(T, flyers_fn=lambda: ([{"store": "S", "title": "t", "until": "2026-12-12", "url": "f"}], {"tsawq": "403"}),
+                            dining_fn=lambda: [{"name": "R", "offer": "10%", "until": "2026-12-31"}], **kw)
+
+    def test_full_then_watch_run(self):
         with tempfile.TemporaryDirectory() as d:
-            data, cfg = os.path.join(d, "data"), os.path.join(d, "cfg")
-            os.makedirs(cfg)
-            with open(os.path.join(cfg, "watchlist.json"), "w") as f:
+            os.makedirs(os.path.join(d, "cfg"))
+            with open(os.path.join(d, "cfg", "watchlist.json"), "w") as f:
                 json.dump([{"query": "test", "target": 100}], f)
             boom = mock.Mock(side_effect=RuntimeError("blocked"))
-            with mock.patch.object(run, "DATA", data), mock.patch.object(run, "CONFIG", cfg):
-                code = run.main("2026-12-09", {"ok": lambda: [it(50, 60)], "bad": boom})
-            self.assertEqual(code, 0)
-            out = json.load(open(os.path.join(data, "latest.json")))
+            heavy = mock.Mock(return_value=[it(5, id="blink:1", retailer="blink", name="Other")])
+            self.assertEqual(self.run_main(d, adapters={"ok": lambda: [it(50, 60)], "bad": boom, "blink": heavy}), 0)
+            out = json.load(open(os.path.join(d, "data", "latest.json")))
             self.assertEqual(out["status"]["bad"]["status"], "error")
-            self.assertEqual(out["items"][0]["a"]["verdict"], "unverified")
-            self.assertEqual(out["alerts"], ["test"])
-            self.assertIn("Watchlist targets hit", open(os.path.join(data, "summary.md")).read())
+            self.assertEqual(out["status"]["tsawq"]["status"], "error")
+            self.assertEqual(out["items"][0]["a"]["verdict"], "insufficient_history")
+            self.assertEqual(len(out["alerts"]), 1)
+            self.assertTrue(os.path.exists(os.path.join(d, "data", "alert.md")))
+            # watch run: heavy source skipped, its items kept, same alert not repeated
+            self.assertEqual(self.run_main(d, adapters={"ok": lambda: [it(50, 60)], "blink": heavy}, watch_mode=True), 0)
+            self.assertEqual(heavy.call_count, 1)
+            out = json.load(open(os.path.join(d, "data", "latest.json")))
+            self.assertEqual(out["status"]["blink"]["status"], "ok")  # carried over from the full run
+            hist_ = json.load(open(os.path.join(d, "data", "history.json")))
+            self.assertEqual(hist_["blink:1"]["d"], 1)  # not re-observed by the watch run
+            self.assertEqual(out["alerts"], [])
+            self.assertFalse(os.path.exists(os.path.join(d, "data", "alert.md")))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,17 @@
+{
+  "protein": {"en": "Protein powder", "ar": "بروتين باودر",
+    "keywords": ["whey", "protein powder", "protein isolate", "casein", "mass gainer", "plant protein", "بروتين"],
+    "exclude": ["shampoo", "conditioner", "hair", "شامبو"]},
+  "creatine": {"en": "Creatine", "ar": "كرياتين", "keywords": ["creatine", "كرياتين"]},
+  "energy": {"en": "Energy drinks", "ar": "مشروبات الطاقة",
+    "keywords": ["energy drink", "red bull", "monster energy", "monster ultra", "rockstar", "power horse", "xl energy", "sting energy", "celsius", "مشروب طاقة", "ريد بول"]},
+  "chicken": {"en": "Chicken breast", "ar": "صدور دجاج",
+    "keywords": ["chicken breast", "breast fillet", "chicken fillet", "صدور دجاج", "صدر دجاج", "فيليه دجاج"]},
+  "gym": {"en": "Gym equipment", "ar": "معدات رياضية", "groups": ["Gym equipment"],
+    "keywords": ["dumbbell", "kettlebell", "barbell", "weight plate", "squat rack", "power rack", "treadmill", "exercise bike", "resistance band", "pull-up", "pull up bar", "yoga mat", "weight bench", "دمبل", "أثقال"]},
+  "electronics": {"en": "Electronics", "ar": "إلكترونيات", "groups": ["Electronics"]},
+  "gaming": {"en": "Gaming", "ar": "ألعاب", "groups": ["Gaming"],
+    "keywords": ["playstation", "ps5", "ps4", "xbox", "nintendo", "switch 2", "gaming", "dualsense", "steam deck", "rog ally", "geforce", "rtx 50", "rtx 40", "بلايستيشن"]},
+  "camping": {"en": "Camping", "ar": "تخييم", "groups": ["Camping & outdoor"],
+    "keywords": [" tent", "camping", "sleeping bag", "camp chair", "cooler box", "خيمة", "تخييم", "كشتة"]}
+}

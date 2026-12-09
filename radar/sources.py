@@ -8,6 +8,7 @@ import json
 import re
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 import urllib.robotparser
 
@@ -26,6 +27,9 @@ def allowed(url):
         try:
             req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": UA})
             rp.parse(_opener.open(req, timeout=30).read().decode("utf8", "ignore").splitlines())
+        except urllib.error.HTTPError as e:
+            # RFC 9309: 4xx (no robots.txt) means no restrictions; 5xx means assume full disallow
+            rp.parse([] if 400 <= e.code < 500 else ["User-agent: *", "Disallow: /"])
         except Exception:
             rp = None  # robots.txt unreachable: treat as "do not crawl"
         _robots[base] = rp
@@ -205,32 +209,190 @@ def sultan_center():
     return list(out.values())
 
 
-# ---------- iHerb Kuwait (public deals page, first page only: paging is disallowed by robots.txt) ----------
+# ---------- iHerb Kuwait (public deals + category pages, first page only: paging is disallowed by robots.txt) ----------
+IHERB_PAGES = {"https://kw.iherb.com/deals": "Supplements", "https://kw.iherb.com/c/creatine": "Creatine",
+               "https://kw.iherb.com/c/whey-protein": "Protein"}
+
+
 def iherb():
-    page = http_get("https://kw.iherb.com/deals",
-                    headers={"Cookie": "ih-preference=store=0&country=KW&language=en-US&currency=KWD"})
-    out, coupons = [], []
-    for cell in page.split('class="product-cell-container')[1:]:
-        m = re.search(r'<a href="(https://kw\.iherb\.com/pr/[^"]+)"[^>]*data-product-id="(\d+)"[^>]*', cell)
-        ci = re.search(r'data-cart-info="([^"]+)"', cell)
-        if not (m and ci):
-            continue
-        li = json.loads(html.unescape(ci.group(1)))["lineItems"][0]
-        img = li.get("iURLMedium", "")
-        cat = re.search(r'itemprop="category"[^>]*content="([^"]*)"', cell)
-        promo = re.search(r'data-promo-code-message="([^"]+)"', cell)
-        if promo:
-            coupons.append(html.unescape(promo.group(1)))
-        it = item("iherb", m.group(2), li["productName"], m.group(1), num(li.get("discountPrice")),
-                  num(li.get("listPrice")), cat.group(1) if cat else "Supplements", img,
-                  'data-is-out-of-stock="false"' in cell, li.get("PartNumber", ""))
-        if it:
-            out.append(it)
+    out, coupons = {}, []
+    for url, cat_default in IHERB_PAGES.items():
+        page = http_get(url, headers={"Cookie": "ih-preference=store=0&country=KW&language=en-US&currency=KWD"})
+        for cell in page.split('class="product-cell-container')[1:]:
+            m = re.search(r'<a href="(https://kw\.iherb\.com/pr/[^"]+)"[^>]*data-product-id="(\d+)"[^>]*', cell)
+            ci = re.search(r'data-cart-info="([^"]+)"', cell)
+            if not (m and ci):
+                continue
+            li = json.loads(html.unescape(ci.group(1)))["lineItems"][0]
+            promo = re.search(r'data-promo-code-message="([^"]+)"', cell)
+            if promo:
+                coupons.append(html.unescape(promo.group(1)))
+            price, lst = num(li.get("discountPrice")), num(li.get("listPrice"))
+            it = item("iherb", m.group(2), li["productName"], m.group(1), price or lst, lst if price else None,
+                      cat_default, li.get("iURLMedium", ""), 'data-is-out-of-stock="false"' in cell, li.get("PartNumber", ""))
+            if it:
+                out[it["id"]] = it
     iherb.promo_messages = coupons
-    return out
+    return list(out.values())
 
 
 iherb.promo_messages = []
+
+
+# ---------- Taw9eel (Magento grocery, server-rendered regular + special price) ----------
+TAW9EEL_PAGES = {
+    "https://www.taw9eel.com/": "Groceries",
+    "https://www.taw9eel.com/home-3/special-promotions-5/offers.html": "Groceries",
+    "https://www.taw9eel.com/groceries-delicious-food-2/meat-poultry.html": "Meat & poultry",
+    "https://www.taw9eel.com/groceries-delicious-food-2/frozen-2/frozen-meat-poultry.html": "Meat & poultry",
+    "https://www.taw9eel.com/beverages-refreshing.html": "Beverages",
+    "https://www.taw9eel.com/jewellery-watches-fashion-1/sports-equipments-supplements.html": "Supplements",
+    "https://www.taw9eel.com/jewellery-watches-fashion-1/sports-equipments.html": "Gym equipment",
+    "https://www.taw9eel.com/outdoor-sports-toys.html": "Camping & outdoor",
+}
+
+
+def taw9eel():
+    out = {}
+    for url, cat in TAW9EEL_PAGES.items():
+        page = http_get(url)
+        for m in re.finditer(r'<h2 class="product-name">\s*<a href="([^"]+)" title="([^"]*)"', page):
+            chunk = page[m.end():m.end() + 1500]
+            pid = re.search(r'id="product-price-(\d+)"[^>]*>([^<]*)<', chunk)
+            if not pid:
+                continue
+            old = re.search(r'id="old-price-\d+"[^>]*>([^<]*)<', chunk)
+            slug = m.group(1).rsplit("/", 1)[-1].replace(".html", "")
+            name_en = slug.replace("-", " ").title()  # English from the URL slug; Arabic title kept as name_ar
+            it = item("taw9eel", pid.group(1), name_en, m.group(1), num(pid.group(2)), num(old.group(1)) if old else None, cat)
+            if it:
+                it["name_ar"] = html.unescape(m.group(2)).strip()
+                out[it["id"]] = it
+    return list(out.values())
+
+
+# ---------- Tilga (marketplace; server-rendered list pages with KWD price and struck-through price) ----------
+TILGA_PAGES = {
+    "https://tilga.com.kw/cat/641/strength-training-in-kuwait/prods/": "Gym equipment",
+    "https://tilga.com.kw/cat/632/fitness-accessories-in-kuwait/prods/": "Gym equipment",
+    "https://tilga.com.kw/cat/1620/vitamins-minerals-supplements/prods/": "Supplements",
+    "https://tilga.com.kw/cat/500/tents-shelters-in-kuwait/prods/": "Camping & outdoor",
+    "https://tilga.com.kw/cat/501/sleeping-bags-mattresses-kuwait/prods/": "Camping & outdoor",
+    "https://tilga.com.kw/cat/503/coolers-in-kuwait/prods/": "Camping & outdoor",
+    "https://tilga.com.kw/cat/71/gaming-consoles-in-kuwait/prods/": "Gaming",
+    "https://tilga.com.kw/cat/72/gaming-controllers-in-kuwait/prods/": "Gaming",
+    "https://tilga.com.kw/cat/140/video-games-in-kuwait/prods/": "Gaming",
+    "https://tilga.com.kw/cat/643/fitness-clothing-in-kuwait/prods/": "Clothing",
+}
+
+
+def _tilga_price(fragment):
+    m = re.search(r'<span class="amt">([\d,]+)</span>(?:\.<span class="dec">(\d+)</span>)?', fragment or "")
+    return num(m.group(1) + "." + (m.group(2) or "0")) if m else None
+
+
+def tilga():
+    out = {}
+    for url, cat in TILGA_PAGES.items():
+        page = http_get(url)
+        for li in re.findall(r'<li class="item p\d+">(.*?)</li>', page, re.S):
+            link = re.search(r'href="(/prod/(\d+)/)" class="nm">([^<]+)</a>', li)
+            blk = li.partition('<span class="price_blk">')[2]
+            if not (link and blk):
+                continue
+            cur = re.search(r'<span class="price[^"]*">(.*?)</span></span>', blk, re.S)
+            was = re.search(r'<del class="price">(.*?)</del>', blk, re.S)
+            img = re.search(r'<img src="([^"]+)"', li)
+            it = item("tilga", link.group(2), link.group(3), "https://tilga.com.kw" + link.group(1),
+                      _tilga_price(cur.group(1) if cur else ""), _tilga_price(was.group(1)) if was else None, cat,
+                      img.group(1) if img else "")
+            if it:
+                out[it["id"]] = it
+    return list(out.values())
+
+
+def tilga_product(url):
+    page = http_get(url)
+    for raw in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page, re.S):
+        d = json.loads(raw)
+        if d.get("@type") == "Product":
+            offers = d["offers"] if isinstance(d["offers"], list) else [d["offers"]]
+            o = min(offers, key=lambda o: num(o.get("price")) or 1e9)
+            pid = re.search(r"/prod/(\d+)", url).group(1)
+            return item("tilga", pid, d.get("name"), url, num(o.get("price")), None, "", "", "InStock" in str(o.get("availability", "InStock")))
+    return None
+
+
+# ---------- Restaurants: Burgan Bank card dining offers (public offers page) ----------
+def burgan_dining():
+    t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " | ", http_get("https://burgan.com/en/rewards/offers/"), flags=re.S)))
+    t = re.sub(r"(\s*\|\s*)+", " | ", t)
+    out = []
+    for m in re.finditer(r"([^|]{2,60}) \| Discount: \|? ?([^|]+?) \|(?: ([^|]*?) \|)? Validity: until (\d{2}/\d{2}/\d{4}) \| Eligibility: ([^|]+)", t):
+        name, disc, cond, until, elig = (x.strip() if x else "" for x in m.groups())
+        d, mo, y = until.split("/")
+        out.append({"source": "burgan", "name": name, "offer": f"{disc} {cond}".strip(), "until": f"{y}-{mo}-{d}",
+                    "eligibility": elig, "url": "https://burgan.com/en/rewards/offers/"})
+    return out
+
+
+# ---------- Flyers / catalogues (ads21, tsawq): listings only, the prices are inside images ----------
+def flyers():
+    """Returns (flyers, errors). Each site may fail on its own (tsawq sometimes answers with a Cloudflare challenge)."""
+    out, errors = [], {}
+    try:
+        out += _ads21()
+    except Exception as e:
+        errors["ads21"] = f"{type(e).__name__}: {str(e)[:120]}"
+    try:
+        out += _tsawq()
+    except Exception as e:
+        errors["tsawq"] = f"{type(e).__name__}: {str(e)[:120]}"
+    seen, uniq = set(), []
+    for f in out:
+        if f["url"] not in seen:
+            seen.add(f["url"])
+            uniq.append(f)
+    return uniq, errors
+
+
+ADS21_PAGES = {"groceries": "Groceries", "electronics": "Electronics", "fashion": "Clothing", "other": "Other"}
+
+
+def _ads21():
+    out = []
+    for slug, cat in ADS21_PAGES.items():
+        out += _ads21_page(f"https://ads21.net/kw/{slug}/", cat)
+    return out
+
+
+def _ads21_page(url, cat):
+    out = []
+    page = http_get(url)
+    for m in re.finditer(r'<article class="card" data-from="([\d-]+)" data-to="([\d-]+)">\s*<a class="card__link" href="([^"]+)" aria-label="([^"]+)"', page):
+        store, _, title = html.unescape(m.group(4)).partition(" – ")
+        out.append({"source": "ads21", "store": store, "title": title, "from": m.group(1), "until": m.group(2), "category": cat,
+                    "url": "https://ads21.net" + m.group(3)})
+    return out
+
+
+def _tsawq():
+    out = []
+    page = http_get("https://tsawq.net/kw/en/home")  # a Cloudflare challenge raises HTTP 403: reported, never bypassed
+    for m in re.finditer(r'<a href="(https://tsawq\.net/kw/en/offers/(\d+)/[^"]+)">\s*<h3>([^<]+)</h3>', page):
+        title = html.unescape(m.group(3)).strip()
+        until = re.search(r"to (\d{1,2} \w+ \d{4})", title)
+        out.append({"source": "tsawq", "store": re.split(r" (?:offers|Offers)", title)[0], "title": title,
+                    "until": dt_parse(until.group(1)) if until else "", "url": html.unescape(m.group(1))})
+    return out
+
+
+def dt_parse(s):
+    import datetime as dt
+    try:
+        return dt.datetime.strptime(s, "%d %B %Y").date().isoformat()
+    except ValueError:
+        return ""
 
 
 def fetch_url(url):
@@ -238,6 +400,8 @@ def fetch_url(url):
     host = urllib.parse.urlsplit(url).netloc
     if "xcite.com" in host:
         return xcite_product(url)
+    if "tilga.com.kw" in host:
+        return tilga_product(url)
     if "/products/" in url:
         return shopify_product(url)
     raise ValueError(f"No single-product adapter for {host}")

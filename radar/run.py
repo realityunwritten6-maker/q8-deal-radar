@@ -96,9 +96,10 @@ ADAPTERS = {
     "sultan": sources.sultan_center,
     "iherb": sources.iherb,
     "taw9eel": sources.taw9eel,
-    "tilga": sources.tilga,
+    "sporter": sources.sporter,
+    "sss": sources.sss,
 }
-HEAVY = {"blink"}  # skipped in --watch runs
+HEAVY = {"blink", "xcite", "sss"}  # many requests: daily only, skipped in --watch runs (watched URLs are still fetched)
 
 
 def run_adapter(key, fn, status):
@@ -182,9 +183,10 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
 
     # coupons: manual + promo text auto-detected on fetched pages
     found = []
-    for msg in sources.iherb.promo_messages:
-        for code in sources.find_coupons(msg):
-            found.append({"retailer": "iherb", "code": code, "note": msg[:120], "source": "https://kw.iherb.com/deals"})
+    for key, fn, src in [("iherb", sources.iherb, "https://kw.iherb.com/deals"), ("sporter", sources.sporter, "https://www.sporter.com/en-kw/discount-hub/")]:
+        for msg in fn.promo_messages:
+            for code in sources.find_coupons(msg):
+                found.append({"retailer": key, "code": code, "note": msg[:120], "source": src})
     for c in found:
         c["first_seen"] = old_coupons.get((c["retailer"], c["code"]), {}).get("first_seen", today)
         c["last_seen"] = today

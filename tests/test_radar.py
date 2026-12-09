@@ -214,6 +214,49 @@ class NoSecretsInFrontend(unittest.TestCase):
                     self.assertNotIn("localStorage.token", text, f)
 
 
+class Adapters(unittest.TestCase):
+    """Offline parser checks with trimmed copies of the live 2026-12-09 page shapes."""
+
+    def test_sporter_next_data(self):
+        nd = {"props": {"pageProps": {"pageData": {"childrenTree": {"1": {"name": "Gym Buddies - Code : GYMBUD"}},
+              "products": {"hits": [{"_source": {"sku": "101532", "name": ["Dymatize ISO 100 - 5 lbs."], "url_key": ["dymatize-iso-100-7165"],
+                           "image": ["/1/0/a.jpg"], "stock": {"is_in_stock": True}, "price_data": {"final_price": 58.15, "price": 69.78}}}]}}}}}
+        page = '<script id="__NEXT_DATA__" type="application/json">' + json.dumps(nd) + "</script>"
+        with mock.patch.object(sources, "http_get", return_value=page):
+            got = sources.sporter()
+        self.assertEqual(len(got), 1)
+        self.assertEqual((got[0]["price"], got[0]["was"], got[0]["url"]), (58.15, 69.78, "https://www.sporter.com/en-kw/dymatize-iso-100-7165/"))
+        self.assertIn("GYMBUD", sources.find_coupons(sources.sporter.promo_messages[0]))
+
+    def test_sss_tiles(self):
+        imp = json.dumps({"item_variant_id": "NBMR530SG-110", "item_brand": "New Balance", "price": 28, "item_original_price": 55, "item_category": "Footwear"})
+        tile = ('<div class="product-tile js-product-tile" data-pid="NBMR530SG-110" data-product-name="Men&#39;s 530 Shoe" '
+                f'data-gtm-enhanced-ecommerce-impression="{sources.html.escape(imp)}"><a href="/new-balance-mens-530-shoe/NBMR530SG-110.html">'
+                '<img src="https://en-kw.sssports.com/i.jpg?sw=400&amp;sh=400"></a></div>')
+        with mock.patch.object(sources, "http_get", return_value=tile):
+            got = sources.sss()
+        self.assertEqual((got[0]["name"], got[0]["price"], got[0]["was"], got[0]["category"]), ("New Balance Men's 530 Shoe", 28, 55, "Clothing"))
+        self.assertTrue(got[0]["image"].endswith("sw=400&sh=400"))
+
+    def test_xcite_search_and_product(self):
+        res = {"results": [{"nbPages": 1, "hits": [{"objectID": "551718", "slug": "jbl-flip-7", "name": "JBL Flip 7", "price": 32.9, "unmodifiedPrice": 59.9,
+                                                     "inStock": True, "categories": {"lvl0": ["Best Deals", "Phones & Personal Audio"]}, "crossLanguage": "جي بي إل - JBL"}]}]}
+        with mock.patch.object(sources, "http_get", return_value=json.dumps(res)):
+            got = sources.xcite()
+        self.assertEqual((got[0]["price"], got[0]["was"], got[0]["category"], got[0]["name_ar"]), (32.9, 59.9, "Phones & Personal Audio", "جي بي إل"))
+        nd = {"props": {"pageProps": {"meta": {"product": {"sku": "551718", "name": "JBL Flip 7", "status": "InStock", "price": {"value": 32.9, "valueUnmodified": 59.9}}}}}}
+        page = '<script id="__NEXT_DATA__" type="application/json">' + json.dumps(nd) + "</script>"
+        with mock.patch.object(sources, "http_get", return_value=page):
+            p = sources.xcite_product("https://www.xcite.com/jbl-flip-7/p")
+        self.assertEqual((p["price"], p["was"], p["url"]), (32.9, 59.9, "https://www.xcite.com/jbl-flip-7/p"))
+
+    def test_contract_blocked_sources_stay_out(self):
+        # Tilga's terms forbid robots and data extraction; balek's forbid automated collection; Talabat's forbid scraping.
+        for k in ("tilga", "balek", "talabat"):
+            self.assertNotIn(k, run.ADAPTERS)
+        self.assertFalse(hasattr(sources, "tilga"))
+
+
 class EndToEnd(unittest.TestCase):
     def run_main(self, d, **kw):
         cfg = os.path.join(d, "cfg")

@@ -6,11 +6,23 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Protein powder / بروتين باودر
 
-- [Ensure Max Protein Milk Chocolate Nutrition Shake 330 Ml 5 1 Free](https://www.taw9eel.com/ensure-max-protein-milk-chocolate-nutrition-shake-330-ml-5-1-free.html) · taw9eel · 7.450 KD · 22.576 KD/L
+- [Cellucor - C4 Whey Protein Powder - Hershey's Cookies & Creme - 46 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68397/) · sporter · 27.800 KD · 0.604 KD/serving
+- [Cellucor - C4 Whey Protein Powder - Vanilla Bean - 46 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68392/) · sporter · 27.800 KD · 0.604 KD/serving
+- [Cellucor - C4 Whey Protein Powder - Hershey's Chocolate - 13 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68393/) · sporter · 9.680 KD · 0.745 KD/serving
+- [Sporter - Mass Gainer - Chocolate - 12lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-55040/) · sporter · 20.800 KD · 3.821 KD/kg
+- [Sporter - High Protein Mass Gainer - Chocolate - 7 lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-66653/) · sporter · 13.270 KD · 4.179 KD/kg
 
 ### Creatine / كرياتين
 
-- [ALLMAX, Creatine, Pharmaceutical Grade, 3.53 oz (100 g)](https://kw.iherb.com/pr/allmax-creatine-pharmaceutical-grade-3-53-oz-100-g/67689) · iherb · 1.587 KD · 15.858 KD/kg
+- [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
+- [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
+- [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
+- [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
+- [Universal Nutrition - Animal Chews Creatine - Grape Flavor - 120 Chewable Tablet](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59466/) · sporter · 11.800 KD
+
+### Energy drinks / مشروبات الطاقة
+
+- [Red Bull Tetris Can Game Handheld Gaming System, Limited-Edition Red Bull x Tetr](https://www.xcite.com/red-bull-tetris-can-game-handheld-gaming-system-limited-edition-red-bull-x-tetris-collaboration-1-55-inch-color-display-tetris-can-game-multicolor/p) · xcite · 15.000 KD
 
 ### Chicken breast / صدور دجاج
 
@@ -22,50 +34,50 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Gym equipment / معدات رياضية
 
-- [Multi-Function 2000LB Smith Machine Power Cage, Home Gym Squat Rack Featuring LA](https://tilga.com.kw/prod/13862843/) · tilga · 368.000 KD · 0.406 KD/kg
-- [Junlan Waist Trainer for Men and Women - Sweat Band for Stomach Working Out](https://tilga.com.kw/prod/12757721/) · tilga · 6.000 KD
-- [Waist Trainer for Women and Men Belly Fat, Neoprene Sauna Sweat Band, Stomach Wr](https://tilga.com.kw/prod/12749229/) · tilga · 5.000 KD
-- [DMoose Fitness Elbow Wraps for Weightlifting (Pair) - 40'' Adjustable Strap for ](https://tilga.com.kw/prod/13862541/) · tilga · 12.000 KD
-- [Grip Strength Trainer, Finger Strength Trainer for Grip Strength Training for Fi](https://tilga.com.kw/prod/12870607/) · tilga · 5.000 KD
+- [Reebok, 4kg Training Dumbbells, 2pcs, RAWT-18004 - Gray](https://www.xcite.com/reebok-4kg-training-dumbbells-2pcs-rawt-18004-gray/p) · xcite · 12.900 KD · 3.225 KD/kg
+- [Reebok, 5kg Training Dumbbells, 2pcs, RAWT-18005 - Gray](https://www.xcite.com/reebok-5kg-training-dumbbells-2pcs-rawt-18005-gray/p) · xcite · 16.900 KD · 3.380 KD/kg
+- [Reebok, 3kg Training Dumbbells, 2pcs, RAWT-18003 - Gray](https://www.xcite.com/reebok-3kg-training-dumbbells-2pcs-rawt-18003-gray/p) · xcite · 10.900 KD · 3.633 KD/kg
+- [Everlast MMA Powerlock Training Gloves - S](https://en-kw.sssports.com/everlast-mma-powerlock-training-gloves---s/009283583354.html) · sss · 4.500 KD
+- [Speedo Kids' Illusion Swimming Goggles](https://en-kw.sssports.com/speedo-kids-illusion-swimming-goggles/5059937304748.html) · sss · 4.900 KD
 
 ### Electronics / إلكترونيات
 
-- [Beurer Digital Glass Scale, Maximum Weight 150 kg, LCD Display, GS11 - Clear](https://www.xcite.com/beurer-digital-glass-scale-maximum-weight-150-kg-lcd-display-gs11-clear/p) · xcite · 5.900 KD · 0.039 KD/kg
-- [WANSA Chest Freezer, 11.2 CFT, 316 Liters, WC-316DF-X1WM24-C8 - White](https://www.xcite.com/wansa-1lid-chest-freezer-11-2-cft-316-liters-wc-316df-x1wm24-c8-white/p) · xcite · 89.900 KD · 0.284 KD/L
-- [WANSA Top Mount Refrigerator, 22.4CFT, 635 Liters, WRTG-710-NFSC82 - Inox](https://www.xcite.com/wansa-top-mount-refrigerator-25cft-710l-capacity-wrtg-710-nfsc82-inox/p) · xcite · 219.900 KD · 0.346 KD/L
-- [Haier  Double Door Refrigerator, 473L, 17CFT, HRF-672VCFMISKW - Silver](https://www.xcite.com/haier-double-door-refrigerator-473l-17cft-hrf-672vcfmiskw-white/p) · xcite · 169.900 KD · 0.359 KD/L
-- [Wansa Top Mount Refrigerator, 16.9CFT, 479 Liters, WRTG-512-NFSC82D - Silver](https://www.xcite.com/wansa-18-cft-refrigerator-top-freezer-wrtg-512-nfsc82d-inox/p) · xcite · 179.900 KD · 0.376 KD/L
+- [American Tourister Skittle Kids Trolley, 25L, FH0X19411- Light Pink Unicorn](https://www.xcite.com/american-tourister-skittle-kids-trolley-25l-fh0x19411-light-pink-unicorn/p) · xcite · 18.900 KD · 0.000 KD/L
+- [American Tourister Skittle Kids Trolley, 28L, FH0X16411 - Yellow](https://www.xcite.com/american-tourister-skittle-kids-trolley-28l-fh0x16411-yellow/p) · xcite · 18.900 KD · 0.000 KD/L
+- [American Tourister Skittle Kids Trolley, 25L, FH0X96011 - Orange Tiger Pattern](https://www.xcite.com/american-tourister-skittle-kids-trolley-25-liters-fh0x96011-orange-tiger-pattern-1/p) · xcite · 18.900 KD · 0.000 KD/L
+- [American Tourister Skittle Kids Trolley, 25L, FH0X90411 - Pink Butterfly](https://www.xcite.com/american-tourister-skittle-kids-trolley-25-liters-fh0x90411-pink-butterfly/p) · xcite · 18.900 KD · 0.000 KD/L
+- [American Tourister Skittle Kids Trolley, 25L, FH0X06411 - Yellow Bee Pattern](https://www.xcite.com/american-tourister-skittle-kids-trolley-25-liters-fh0x06411-yellow-bee-pattern/p) · xcite · 18.900 KD · 0.000 KD/L
 
 ### Gaming / ألعاب
 
-- [Nintendo Switch Joy-Con 2 Straps (set of 2) Light Blue / Light Red](https://www.xcite.com/nintendo-switch-joy-con-2-straps-set-of-2-light-blue-light-red/p) · xcite · 2.900 KD
-- [Sade Carrier Wireless Gaming Headset](https://www.xcite.com/sade-carrier-wireless-gaming-headset/p) · xcite · 19.900 KD
-- [HyperX Clutch Gladiate Wired Gaming RGB Controller For Xbox & PC](https://www.xcite.com/hyperx-clutch-gladiate-wired-gaming-rgb-controller-for-xbox-7d6h2aa-clear/p) · xcite · 7.900 KD
-- [Tomtoc ArmorCase-A05 Nintendo Switch Controller Case Ink Splash](https://www.blink.com.kw/products/armorcase-a05-ns-controller-case-ink-splash) · blink · 1.900 KD
-- [Forsa GMS-WT-5-6 RGB Gaming Mousepad - PUBG](https://www.blink.com.kw/products/forsa-gms-wt-5-6-rgb-gaming-mousepad-pubg) · blink · 2.900 KD
+- [BenQ TK700 4K HDR 3200L Gaming Projector](https://www.xcite.com/benq-tk700-4k-hdr-3200l-gaming-projector/p) · xcite · 259.800 KD · 0.081 KD/L
+- [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
+- [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
+- [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
+- [NBA Bounce (PS5)](https://www.xcite.com/nba-bounce-ps5/p) · xcite · 3.900 KD
 
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [Fresh Kuwaiti Sweet Corn 1 Kg Approx 3](https://www.taw9eel.com/fresh-kuwaiti-sweet-corn-1-kg-approx-3.html) · taw9eel · 0.390 KD · 0.130 KD/kg
-- [Hatb Axia 100 Natural Firewood Low Smoke 9 10 Kg](https://www.taw9eel.com/hatb-axia-100-natural-firewood-low-smoke-9-10-kg.html) · taw9eel · 2.900 KD · 0.290 KD/kg
+- [Naturehike Cooler Box 38L - Green](https://www.xcite.com/naturehike-cooler-box-38l-green/p) · xcite · 7.900 KD · 0.208 KD/L
+- [Naturehike Lingdu 36H Outdoor Antibacterial Cooler Box, 22L - Beige](https://www.xcite.com/naturehike-lingdu-36h-outdoor-antibacterial-cooler-box-22l-beige/p) · xcite · 6.900 KD · 0.314 KD/L
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
 - [90000Mah Portable Power Station With 4 Usb Ports Car Starter And Led Bulb](https://www.taw9eel.com/90000mah-portable-power-station-with-4-usb-ports-car-starter-and-led-bulb.html) · taw9eel · 47.950 KD · 0.533 KD/L
 
-## 📰 New flyers / عروض جديدة (58)
+## 📰 New flyers / عروض جديدة (64)
 
+- [Sabsah Hypermarket – Sabsah Hypermarket – Coolest Winter (9 – 15 December 2026)](https://ads21.net/kw/sabsah-hypermarket/coolest-winter/) until 2026-12-15
 - [Salwa Co-operative Society – Salwa Co-operative Society – Vegetable & Fruit Festival (9 December 20](https://ads21.net/kw/salwa-coop/vegetable-fruit-festival-3/) until 2026-12-09
+- [Costo Supermarket – Costo Supermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival/) until 2026-12-15
+- [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals/) until 2026-12-15
+- [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals-1/) until 2026-12-15
+- [Salmiya Co-Operative Society – Salmiya Co-Operative Society – One Day Offer - Hammoud Al Nasser (9 De](https://ads21.net/kw/salmiya-co-operative-society/one-day-offer-hammoud-al-nasser-47/) until 2026-12-09
+- [Grand Hypermarket – Grand Hypermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/grand-hypermarket/16th-anniversary-festival/) until 2026-12-15
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mahboula Block 03 (9 – 13 December 202](https://ads21.net/kw/nesto/mega-shopping-thoofan-mahboula-block-03/) until 2026-12-13
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mahboula Block 01, Block 02 (9 – 13 De](https://ads21.net/kw/nesto/mega-shopping-thoofan-mahboula-block-01-block-02/) until 2026-12-13
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mirqab Block 09 (9 – 14 December 2026)](https://ads21.net/kw/nesto/mega-shopping-thoofan-mirqab-block-09/) until 2026-12-14
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Fahaheel Block 07, Farwaniya Block 01,](https://ads21.net/kw/nesto/mega-shopping-thoofan-fahaheel-block-07-farwaniya-block-01-04-06-jahra-block-04/) until 2026-12-14
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Fahaheel Block 08, Block 07 & Khan Mal](https://ads21.net/kw/nesto/mega-shopping-thoofan-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-14
-- [Nesto – Nesto – MEGA SHOPPING THOOFAN - Hawally Block 07 (9 – 14 December 2026](https://ads21.net/kw/nesto/mega-shopping-thoofan-hawally-block-07/) until 2026-12-14
-- [Nesto – Nesto – MEGA SHOPPING THOOFAN - Farwaniya Block 04 (9 – 14 December 20](https://ads21.net/kw/nesto/mega-shopping-thoofan-farwaniya-block-04/) until 2026-12-14
-- [Nesto – Nesto – FRESH SAMAK (8 – 9 December 2026)](https://ads21.net/kw/nesto/fresh-samak-11/) until 2026-12-09
-- [Grand Hypermarket – Grand Hypermarket – GRAND DEALS (7 – 13 December 2026)](https://ads21.net/kw/grand-hypermarket/grand-deals-6/) until 2026-12-13
-- [Grand Hypermarket – Grand Hypermarket – GRAND DEALS - Khaitan (7 – 13 December 2026)](https://ads21.net/kw/grand-hypermarket/grand-deals-khaitan-2/) until 2026-12-13
-- [Metro Hypermarket – Metro Hypermarket – WINTER SALE (6 – 11 December 2026)](https://ads21.net/kw/metro-hypermarket/winter-sale/) until 2026-12-11
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -78,14 +90,27 @@ _Price history is still building. A discount is compared with prices we actually
 - Kateh: 15% Dine In (Burgan cards, until 2026-12-31)
 - Leila Mn Lebnan: 15% Dine In (Burgan cards, until 2026-12-31)
 
+## 🏷️ Coupons / كوبونات
+
+- sporter: `DADPOWER` Stressful Dad - Code : DADPOWER
+- sporter: `BRINBOST` Student Brain Overload - Code : BRINBOST
+- sporter: `MUMBOST` Always Tired Mums - Code : MUMBOST
+- sporter: `GYMBUD` Gym Buddies - Code : GYMBUD
+- sporter: `FITGEEK` Fitness Geek - Code: FITGEEK
+- sporter: `CHILL` Weekend Mode - Code : CHILL
+- sporter: `BOSS` CEO Mode - Code : BOSS
+- sporter: `ICON` Strong Independent Woman - Code: ICON
+- sporter: `GLP1` GLP-1 Companion - Code: GLP1
+
 ## Sources / المصادر
 
-- xcite: ok (178)
+- xcite: ok (4069)
 - blink: ok (10000)
 - sultan: ok (183)
-- iherb: ok (135)
-- taw9eel: ok (248)
-- tilga: ok (177)
-- flyers: ok (58)
+- iherb: ok (134)
+- taw9eel: ok (244)
+- sporter: ok (269)
+- sss: ok (1155)
+- flyers: ok (64)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)

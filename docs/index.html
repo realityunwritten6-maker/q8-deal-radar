@@ -92,7 +92,7 @@ const T = {
     also:"Also at",cheapest:"Cheapest incl. delivery",watchbtn:"☆ Watch",target:"Target price (KD)?",alerts:"Watchlist alerts",best:"Best genuine deals",
     bigclaims:"Biggest claimed discounts (not verified yet)",fake:"Misleading discounts",
     nohist:"Price history is still building. After 14 days a discount is compared with prices we actually saw. A discount is only called misleading after 90 days of well-covered history, because a store may have charged its 'was' price before tracking began.",
-    addwatch:"Add to watchlist",query:"Keywords (e.g. creatine monohydrate)",url:"or product URL (Xcite, Tilga or a Shopify store)",add:"Add",remove:"Remove",now:"Now",hit:"🎯 Target hit",nomatch:"No match today",
+    addwatch:"Add to watchlist",query:"Keywords (e.g. creatine monohydrate)",url:"or product URL (Xcite or a Shopify store)",add:"Add",remove:"Remove",now:"Now",hit:"🎯 Target hit",nomatch:"No match today",
     synced:"Saved. Takes effect at the next run (within ~5 minutes).",local:"Saved on this device only: the sync service is not set up.",
     retailer:"Store",status:"Status",items:"Items",coverage:"Coverage",code:"Code",note:"Note",auto:"Auto-found",manual:"Added by you",expires:"Expires",until:"until",
     nocoupons:"No coupon codes found. Codes appear when a tracked page shows one, or when you add one to config/coupons.json.",
@@ -110,7 +110,7 @@ const T = {
     also:"متوفر أيضاً لدى",cheapest:"الأرخص مع التوصيل",watchbtn:"☆ تابع",target:"السعر المستهدف (د.ك)؟",alerts:"تنبيهات المتابعة",best:"أفضل العروض الحقيقية",
     bigclaims:"أكبر الخصومات المعلنة (غير مؤكدة بعد)",fake:"خصومات مضللة",
     nohist:"سجل الأسعار ما زال قيد البناء. بعد 14 يوماً يُقارن الخصم بالأسعار التي رصدناها فعلاً. ولا يوصف الخصم بأنه مضلل إلا بعد 90 يوماً من الرصد المنتظم، لأن المتجر ربما طبّق السعر 'قبل الخصم' قبل بدء التتبع.",
-    addwatch:"أضف إلى قائمة المتابعة",query:"كلمات البحث (مثل creatine monohydrate)",url:"أو رابط المنتج (إكسايت أو تيلقا أو متجر Shopify)",add:"أضف",remove:"حذف",now:"الآن",hit:"🎯 تم بلوغ الهدف",nomatch:"لا توجد نتيجة اليوم",
+    addwatch:"أضف إلى قائمة المتابعة",query:"كلمات البحث (مثل creatine monohydrate)",url:"أو رابط المنتج (إكسايت أو متجر Shopify)",add:"أضف",remove:"حذف",now:"الآن",hit:"🎯 تم بلوغ الهدف",nomatch:"لا توجد نتيجة اليوم",
     synced:"تم الحفظ، ويُطبَّق في التشغيل القادم (خلال 5 دقائق تقريباً).",local:"تم الحفظ على هذا الجهاز فقط: خدمة المزامنة غير مفعّلة.",
     retailer:"المتجر",status:"الحالة",items:"المنتجات",coverage:"التغطية",code:"الكود",note:"ملاحظة",auto:"تم العثور عليه تلقائياً",manual:"أضفته أنت",expires:"ينتهي",until:"حتى",
     nocoupons:"لم يُعثر على أكواد خصم. تظهر الأكواد عندما تعرضها صفحة متتبَّعة أو عندما تضيفها في config/coupons.json.",
@@ -121,10 +121,11 @@ const T = {
     fl_was_never_charged:"السعر 'قبل الخصم' لم يُطبَّق خلال 90+ يوماً",fl_was_not_seen_yet:"السعر 'قبل الخصم' لم يُرصد خلال التتبع (ربما قبله)",fl_raised_before_sale:"رُفع السعر قبل التخفيض",fl_permanent_sale:"'تخفيض' دائم",fl_implausible:"خصم غير منطقي (سعر مؤقت؟)",
     g_Electronics:"إلكترونيات",g_Gaming:"ألعاب",g_Groceries:"بقالة",g_Supplements:"مكملات",g_Clothing:"ملابس","g_Camping & outdoor":"تخييم","g_Gym equipment":"معدات رياضية",g_Other:"أخرى"}
 };
-const UNTRACKED = [["Balek","بالك","Aggregator, 100+ stores","Terms of use forbid automated collection without written permission"],["Tsawq","تسوق","Flyers","Cloudflare bot challenge (not bypassed)"],
-  ["Talabat","طلبات","Restaurants, groceries","403 bot wall"],["Deliveroo","ديليفرو","Restaurants","Cloudflare 403 challenge; /api/ disallowed"],["Lulu, Carrefour, Grand Hyper","لولو، كارفور، جراند","Groceries","403 or connection refused"],
-  ["Jarir, Best, Eureka","جرير، بست، يوريكا","Electronics","403, or prices only via a client-side API"],["Max, Centrepoint, H&M, Namshi, 6thStreet, Boutiqaat","ماكس، سنتربوينت، إتش آند إم، نمشي، 6th Street، بوتيكات","Clothing","403, refused, or client-side API"],
-  ["Sporter, Sun & Sand Sports","سبورتر، صن آند ساند","Supplements, gym","403 / redirect loop (bot protection)"],["Ezoutdoors","إيز أوتدورز","Camping","Mostly 4x4 parts; prices in unclear currency"]];
+const UNTRACKED = [["Balek","بالك","Aggregator","Contract: terms forbid automated collection without written permission"],["Talabat","طلبات","Restaurants, groceries","Contract: terms forbid robots, crawlers and scraping"],
+  ["Tilga","تيلقا","Marketplace","Contract: terms forbid data mining, robots and extraction tools (removed)"],["Tsawq, Centrepoint, H&M","تسوق، سنتربوينت، إتش آند إم","Flyers, clothing","Bot wall: Cloudflare/Akamai challenge for every client (not bypassed)"],
+  ["Jarir, Max","جرير، ماكس","Electronics, clothing","Pages reachable, but terms of use could not be read automatically: not added until checked"],["Deliveroo","ديليفرو","Restaurants","Menus need a location API that robots.txt disallows"],
+  ["Lulu, Carrefour, Grand Hyper, Namshi","لولو، كارفور، جراند، نمشي","Groceries, clothing","Unreachable during testing (server errors or timeouts)"],["Best, Eureka, Boutiqaat, 6thStreet","بست، يوريكا، بوتيكات، 6th Street","Electronics, beauty","Prices only via client-side APIs; not benchmarked yet"],
+  ["Energy drinks","مشروبات الطاقة","Groceries","No permitted source lists them (Sporter Kuwait's category is empty)"]];
 const safeGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
 let lang = safeGet("lang") || "en", tab = location.hash.slice(1) || "today", D = null, shown = 60, sha = null, offline = false, chip = null, installEvt = null;

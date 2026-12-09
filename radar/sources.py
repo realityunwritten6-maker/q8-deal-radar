@@ -162,17 +162,40 @@ def _xcite_items(page):
     return out
 
 
-def xcite():
-    items = {}
-    for path in ["/", "/flyer"]:
-        for it in _xcite_items(http_get("https://www.xcite.com" + path)):
-            items[it["id"]] = it
-    return list(items.values())
+XCITE_CATS = ["Best Deals", "Promotions", "Gaming", "Health, Gym & Personal Care", "Outdoor & Travel"]
+
+
+def _xcite_search(params):
+    body = {"requests": [{"indexName": "xcite_prod_kw_en_main", "params": params}], "operation": "search"}
+    return json.loads(http_get("https://www.xcite.com/api/algolia/proxy", json.dumps(body).encode(),
+                               {"Content-Type": "application/json"}))["results"][0]
+
+
+def xcite(max_pages=12):
+    """Category listings from the JSON search endpoint the xcite.com pages call (the list itself is client-rendered)."""
+    out = {}
+    for cat in XCITE_CATS:
+        for page in range(max_pages):
+            r = _xcite_search({"query": "", "hitsPerPage": 250, "page": page, "facetFilters": [[f"categories.lvl0:{cat}"]]})
+            for h in r["hits"]:
+                lvl = (h.get("categories") or {}).get("lvl0") or [cat]
+                it = item("xcite", h.get("objectID") or h["slug"], h.get("name"), f"https://www.xcite.com/{h['slug']}/p",
+                          num(h.get("price")), num(h.get("unmodifiedPrice")), next((c for c in lvl if c not in ("Best Deals", "Promotions")), lvl[0]),
+                          h.get("thumbnail_url") or h.get("image_url") or "", h.get("inStock", True))
+                if it:
+                    it["name_ar"] = (h.get("crossLanguage") or "").rsplit(" - ", 1)[0]
+                    out.setdefault(it["id"], it)
+            if page + 1 >= r.get("nbPages", 0):
+                break
+    return list(out.values())
 
 
 def xcite_product(url):
-    its = [i for i in _xcite_items(http_get(url)) if url.rstrip("/").endswith(i["url"].split("xcite.com")[-1].rstrip("/"))]
-    return its[0] if its else None
+    p = (_next_data(http_get(url)).get("props", {}).get("pageProps", {}).get("meta") or {}).get("product")
+    if not p or not isinstance(p.get("price"), dict):
+        return None
+    return item("xcite", p.get("sku") or p.get("ctId"), p.get("name"), url, num(p["price"].get("value")), num(p["price"].get("valueUnmodified")),
+                p.get("ctName") or "", "", str(p.get("status", "InStock")).lower() != "outofstock")
 
 
 # ---------- The Sultan Center (public JSON used by its own web homepage) ----------
@@ -271,56 +294,71 @@ def taw9eel():
     return list(out.values())
 
 
-# ---------- Tilga (marketplace; server-rendered list pages with KWD price and struck-through price) ----------
-TILGA_PAGES = {
-    "https://tilga.com.kw/cat/641/strength-training-in-kuwait/prods/": "Gym equipment",
-    "https://tilga.com.kw/cat/632/fitness-accessories-in-kuwait/prods/": "Gym equipment",
-    "https://tilga.com.kw/cat/1620/vitamins-minerals-supplements/prods/": "Supplements",
-    "https://tilga.com.kw/cat/500/tents-shelters-in-kuwait/prods/": "Camping & outdoor",
-    "https://tilga.com.kw/cat/501/sleeping-bags-mattresses-kuwait/prods/": "Camping & outdoor",
-    "https://tilga.com.kw/cat/503/coolers-in-kuwait/prods/": "Camping & outdoor",
-    "https://tilga.com.kw/cat/71/gaming-consoles-in-kuwait/prods/": "Gaming",
-    "https://tilga.com.kw/cat/72/gaming-controllers-in-kuwait/prods/": "Gaming",
-    "https://tilga.com.kw/cat/140/video-games-in-kuwait/prods/": "Gaming",
-    "https://tilga.com.kw/cat/643/fitness-clothing-in-kuwait/prods/": "Clothing",
+# Tilga removed: its terms forbid "any use of data mining, robots, or similar data gathering and extraction tools".
+
+
+# ---------- Sporter (supplements; server-rendered Next.js data, KWD) ----------
+SPORTER_PAGES = {  # path: (category, pages of 24)
+    "sport-supplements/protein/": ("Supplements", 5),
+    "sport-supplements/creatine/": ("Creatine", 2),
+    "sport-supplements/energy-endurance/": ("Supplements", 2),
+    "healthy-food/snacks-drinks/protein-bars/": ("Supplements", 1),
+    "discount-hub/": ("Supplements", 3),
 }
 
 
-def _tilga_price(fragment):
-    m = re.search(r'<span class="amt">([\d,]+)</span>(?:\.<span class="dec">(\d+)</span>)?', fragment or "")
-    return num(m.group(1) + "." + (m.group(2) or "0")) if m else None
-
-
-def tilga():
-    out = {}
-    for url, cat in TILGA_PAGES.items():
-        page = http_get(url)
-        for li in re.findall(r'<li class="item p\d+">(.*?)</li>', page, re.S):
-            link = re.search(r'href="(/prod/(\d+)/)" class="nm">([^<]+)</a>', li)
-            blk = li.partition('<span class="price_blk">')[2]
-            if not (link and blk):
-                continue
-            cur = re.search(r'<span class="price[^"]*">(.*?)</span></span>', blk, re.S)
-            was = re.search(r'<del class="price">(.*?)</del>', blk, re.S)
-            img = re.search(r'<img src="([^"]+)"', li)
-            it = item("tilga", link.group(2), link.group(3), "https://tilga.com.kw" + link.group(1),
-                      _tilga_price(cur.group(1) if cur else ""), _tilga_price(was.group(1)) if was else None, cat,
-                      img.group(1) if img else "")
-            if it:
-                out[it["id"]] = it
+def sporter():
+    out, promos = {}, []
+    for path, (cat, pages) in SPORTER_PAGES.items():
+        for p in range(1, pages + 1):
+            pd = _next_data(http_get(f"https://www.sporter.com/en-kw/{path}" + (f"?p={p}" if p > 1 else "")))["props"]["pageProps"]["pageData"]
+            if p == 1 and path == "discount-hub/":
+                promos += [v["name"] for v in pd.get("childrenTree", {}).values()]
+            hits = pd["products"]["hits"]
+            for h in hits:
+                src, pr = h["_source"], h["_source"]["price_data"]
+                first = lambda v: v[0] if isinstance(v, list) else v
+                it = item("sporter", src["sku"], first(src["name"]), f"https://www.sporter.com/en-kw/{first(src['url_key'])}/",
+                          num(pr.get("final_price")), num(pr.get("price")), cat,
+                          "https://www.sporter.com/media/catalog/product" + first(src.get("image") or [""]) if src.get("image") else "",
+                          (src.get("stock") or {}).get("is_in_stock", True))
+                if it:
+                    out.setdefault(it["id"], it)
+            if len(hits) < 24:
+                break
+    sporter.promo_messages = promos
     return list(out.values())
 
 
-def tilga_product(url):
-    page = http_get(url)
-    for raw in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page, re.S):
-        d = json.loads(raw)
-        if d.get("@type") == "Product":
-            offers = d["offers"] if isinstance(d["offers"], list) else [d["offers"]]
-            o = min(offers, key=lambda o: num(o.get("price")) or 1e9)
-            pid = re.search(r"/prod/(\d+)", url).group(1)
-            return item("tilga", pid, d.get("name"), url, num(o.get("price")), None, "", "", "InStock" in str(o.get("availability", "InStock")))
-    return None
+sporter.promo_messages = []
+
+
+# ---------- Sun & Sand Sports (sportswear, gym equipment; server-rendered tiles with analytics JSON, KWD) ----------
+SSS_PAGES = {"/sale": ("Clothing", 8), "/equipment": ("Gym equipment", 5)}  # path: (default category, pages of 96)
+SSS_CATS = {"clothing": "Clothing", "footwear": "Clothing", "accessories": "Clothing", "equipment": "Gym equipment"}
+
+
+def sss():
+    out, base = {}, "https://en-kw.sssports.com"
+    for path, (cat, pages) in SSS_PAGES.items():
+        for p in range(pages):
+            page = http_get(f"{base}{path}?start={p * 96}&sz=96")
+            tiles = page.split('class="product-tile')[1:]
+            for t in tiles:
+                imp = re.search(r'data-gtm-enhanced-ecommerce-impression="([^"]+)"', t)
+                link = re.search(r'href="(/[^"]+\.html)"', t)
+                if not (imp and link):
+                    continue
+                d = json.loads(html.unescape(imp.group(1)))
+                img = re.search(r'<img[^>]+(?:data-src|src)="(https://[^"]+)"', t)
+                it = item("sss", d.get("item_variant_id") or d.get("item_id"), f"{d.get('item_brand', '')} {html.unescape(re.search(r'data-product-name="([^"]*)"', t).group(1))}".strip(),
+                          base + link.group(1), num(d.get("price")), num(d.get("item_original_price")),
+                          SSS_CATS.get(str(d.get("item_category", "")).lower(), cat), html.unescape(img.group(1)) if img else "")
+                if it:
+                    out.setdefault(it["id"], it)
+            if len(tiles) < 96:
+                break
+    return list(out.values())
 
 
 # ---------- Restaurants: Burgan Bank card dining offers (public offers page) ----------
@@ -400,8 +438,6 @@ def fetch_url(url):
     host = urllib.parse.urlsplit(url).netloc
     if "xcite.com" in host:
         return xcite_product(url)
-    if "tilga.com.kw" in host:
-        return tilga_product(url)
     if "/products/" in url:
         return shopify_product(url)
     raise ValueError(f"No single-product adapter for {host}")

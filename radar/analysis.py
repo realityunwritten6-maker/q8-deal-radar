@@ -177,14 +177,14 @@ def tag(it, interests):
     for k, rule in interests.items():
         if any(x in text for x in rule.get("exclude", [])):
             continue
-        if any(x in text for x in rule.get("keywords", [])) or it.get("group") in rule.get("groups", []):
+        if any(x in text for x in rule.get("keywords", [])) or it.get("group") in rule.get("groups", []) or it.get("category") in rule.get("categories", []):
             tags.append(k)
     return tags
 
 
 GROUPS = {"gaming": "Gaming", "camping & outdoor": "Camping & outdoor", "gym equipment": "Gym equipment",
           "supplements": "Supplements", "creatine": "Supplements", "protein": "Supplements", "clothing": "Clothing",
-          "meat & poultry": "Groceries", "beverages": "Groceries", "groceries": "Groceries", "hot deals": "Groceries"}
+          "energy drinks": "Groceries", "meat & poultry": "Groceries", "beverages": "Groceries", "groceries": "Groceries", "hot deals": "Groceries"}
 
 
 def group(it, retailers):

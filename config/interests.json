@@ -3,7 +3,7 @@
     "keywords": ["whey", "protein powder", "protein isolate", "casein", "mass gainer", "plant protein", "بروتين"],
     "exclude": ["shampoo", "conditioner", "hair", "شامبو"]},
   "creatine": {"en": "Creatine", "ar": "كرياتين", "keywords": ["creatine", "كرياتين"]},
-  "energy": {"en": "Energy drinks", "ar": "مشروبات الطاقة",
+  "energy": {"en": "Energy drinks", "ar": "مشروبات الطاقة", "categories": ["Energy drinks"],
     "keywords": ["energy drink", "red bull", "monster energy", "monster ultra", "rockstar", "power horse", "xl energy", "sting energy", "celsius", "مشروب طاقة", "ريد بول"]},
   "chicken": {"en": "Chicken breast", "ar": "صدور دجاج",
     "keywords": ["chicken breast", "breast fillet", "chicken fillet", "صدور دجاج", "صدر دجاج", "فيليه دجاج"]},

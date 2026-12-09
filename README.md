@@ -6,22 +6,30 @@ A private, personal deal tracker for Kuwait. A GitHub Actions job checks permitt
 
 | Source | Categories | Result | Reliability | Notes |
 |---|---|---|---|---|
-| Xcite | Electronics, gaming | ✔ 178 items | High | Homepage deal carousels and weekly flyer. Watchlist URLs are fetched directly. |
+| Xcite | Electronics, gaming, gym, outdoor | ✔ 4,069 items | High | Best Deals, Promotions, Gaming, Health/Gym and Outdoor, from the JSON search its own pages use. Daily only. |
 | Blink | Electronics, gaming | ✔ 10,000 items | High | Public Shopify feed. Too large for the 4-hour check, so it runs daily only. |
 | Sultan Center | Groceries | ✔ 183 items | Medium | Homepage sections only (Salmiya prices). |
 | iHerb Kuwait | Protein, creatine, supplements | ✔ 135 items | Medium | First page of Deals, Creatine and Whey. Later pages are disallowed by robots.txt. |
 | Taw9eel | Groceries, chicken, supplements, gym, outdoor | ✔ 248 items | Medium | First page of 8 categories. Arabic names; English names come from the URL. |
-| Tilga | Gym, supplements, camping, gaming, fitness clothing | ✔ 177 items | Medium | Marketplace of US imports. Prices include import costs. |
+| Sporter | Protein, creatine, pre-workout, bars | ✔ 269 items + coupon codes | High | Server-rendered page data. Coupon codes from the Discount Hub. |
+| Sun & Sand Sports | Sportswear, shoes, gym equipment | ✔ 1,155 items | High | Sale and equipment listings. Daily only. |
+| Tilga | – | ✖ Removed | – | Its terms forbid data mining, robots and extraction tools. |
 | ads21.net flyers | Groceries, electronics, fashion | ✔ 58 flyers | Links only | Prices are inside images, so there is no per-item price history. Listed in the Flyers tab with expiry dates. |
 | Burgan Bank offers | Restaurants | ✔ 33 offers | Links only | Card dining discounts. They apply only if you pay with a Burgan card. |
 | tsawq.net | Flyers | ✖ HTTP 403 | – | Cloudflare bot challenge. It is reported, not bypassed. |
 | balek.net | Aggregator | ✖ Not integrated | – | Its terms forbid automated collection without written permission. |
 
-**Not tracked** (403 bot walls, connection refused, client-side-only APIs, or robots.txt): Talabat, Deliveroo, Lulu, Carrefour, Grand Hyper, Jarir, Best, Eureka, Max, Centrepoint, H&M, Namshi, 6thStreet, Boutiqaat, Sporter, Sun & Sand Sports.
+**Not tracked**, with the reason for each in [BENCHMARK.md](BENCHMARK.md):
+- contract: Talabat, Balek, Tilga;
+- bot wall: Tsawq, Centrepoint, H&M;
+- terms not readable yet: Max, Jarir;
+- robots.txt: Deliveroo menus;
+- unreachable: Lulu, Carrefour, Grand Hyper, Namshi;
+- client-side API not benchmarked: Best, Eureka, Boutiqaat, 6thStreet.
 
 **Coverage gaps, stated plainly:**
-- **Energy drinks:** 0 products. No permitted source lists them. Taw9eel's drink subpages return no products, and its search is disallowed by robots.txt. Grocery flyers in the Flyers tab may still show them.
-- **Clothing:** weak. Only Tilga fitness clothing and fashion flyers. The big fashion chains block automated access.
+- **Energy drinks:** about 1 product. Sporter Kuwait's energy-drinks category is empty, Taw9eel's drink subpages return no products, and its search is disallowed by robots.txt. Grocery flyers in the Flyers tab may still show them.
+- **Clothing:** sportswear and shoes only (Sun & Sand Sports), plus fashion flyers. Max may be added once you confirm its terms allow automated access.
 - **Restaurants:** card offers only. Delivery apps block automated access.
 - **Delivery fees:** published by Blink only. The other stores show "unknown". Real fees appear at checkout.
 
@@ -60,7 +68,7 @@ To test: open the Actions tab, then **Watchlist check**, then **Run workflow**, 
 
 ## Deploy (free: GitHub + Cloudflare)
 
-Cost: €0. GitHub Actions on a private repo uses about 510 of the 2,000 free minutes a month. Cloudflare Pages uses about 210 of 500 free builds a month. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
+Cost: €0. GitHub Actions on a private repo uses about 600 of the 2,000 free minutes a month (the full daily run takes ~7 minutes). Cloudflare Pages uses about 210 of 500 free builds a month. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
 
 ### 1. GitHub (5 min)
 1. Create a **private** repository, for example `q8-deal-radar`, with no README.

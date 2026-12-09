@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b5cad">
+<title>Q8 Deal Radar</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--text:#191919;--muted:#5f6670;--line:#e2e6eb;--accent:#0b5cad;--accent-soft:#e6f0fb;
+--good:#0a7d1c;--good-bg:#e3f6e6;--warn:#8a5a00;--warn-bg:#fff3d6;--bad:#b3261e;--bad-bg:#fde7e6;--spark:#257de0}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--card:#191919;--text:#efefef;--muted:#a3a3a3;--line:#2c2c2c;--accent:#62a8f5;--accent-soft:#1d2a3a;
+--good:#5fd36f;--good-bg:#12301a;--warn:#fbb315;--warn-bg:#352a0e;--bad:#ff8a80;--bad-bg:#3a1513;--spark:#338ced}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px 14px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h1{font-size:18px;margin:0;flex:1}
+h1 small{font-weight:400;color:var(--muted);font-size:12px;margin-inline-start:6px}
+button,select,input{font:inherit;color:inherit}
+button{background:var(--accent-soft);border:1px solid transparent;border-radius:8px;padding:7px 11px;cursor:pointer;min-height:36px}
+button.primary{background:var(--accent);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:2px}
+nav button{white-space:nowrap;background:transparent;border-color:var(--line)}
+nav button[aria-selected=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{max-width:1200px;margin:0 auto;padding:12px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters input,.filters select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:38px}
+.filters input[type=search]{flex:1 1 220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.card .row{display:flex;gap:10px;align-items:flex-start}
+.card img{width:64px;height:64px;object-fit:contain;border-radius:8px;background:#fff;flex:none}
+.name{font-weight:600;font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.name a{color:inherit;text-decoration:none}.name a:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:12px}
+.price{font-size:19px;font-weight:700}
+.was{color:var(--muted);text-decoration:line-through;font-size:13px;margin-inline-start:6px}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
+.b-genuine,.b-good{background:var(--good-bg);color:var(--good)}
+.b-unverified,.b-minor{background:var(--warn-bg);color:var(--warn)}
+.b-misleading{background:var(--bad-bg);color:var(--bad)}
+.b-none{background:var(--accent-soft);color:var(--muted)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:1px 10px;font-size:12px}
+.facts dt{color:var(--muted)}.facts dd{margin:0}
+.spark{width:100%;height:40px;display:block}
+.cmp{font-size:12px;border-top:1px dashed var(--line);padding-top:6px}
+.cmp a{color:var(--accent)}
+.actions{display:flex;gap:6px;margin-top:auto}
+.actions button{font-size:13px;padding:5px 9px;min-height:32px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.panel h2{font-size:16px;margin:0 0 8px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.ok{color:var(--good)}.err{color:var(--bad)}.muted{color:var(--muted)}
+.tip{position:fixed;pointer-events:none;background:var(--text);color:var(--bg);font-size:12px;padding:4px 7px;border-radius:6px;z-index:9;display:none}
+code{background:var(--accent-soft);padding:1px 5px;border-radius:4px}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+.more{display:block;margin:12px auto}
+label.inline{display:flex;flex-direction:column;gap:4px;font-size:13px;margin-bottom:8px}
+label.inline input{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>📡 <span data-t="title"></span><small id="updated"></small></h1>
+    <button id="lang" aria-label="Language">العربية</button>
+  </div>
+  <nav role="tablist" id="tabs"></nav>
+</header>
+<main id="main"><div class="empty" data-t="loading"></div></main>
+<div class="tip" id="tip" role="tooltip"></div>
+<script>
+const T = {
+  en: {title:"Q8 Deal Radar",loading:"Loading…",today:"Today",deals:"All deals",compare:"Compare",watch:"Watchlist",coupons:"Coupons",sources:"Sources",settings:"Settings",
+    search:"Search products…",allcat:"All categories",allret:"All retailers",allv:"All ratings",sort_score:"Best value",sort_pct:"Biggest % off",sort_low:"Lowest price",
+    genuine:"Genuine · 90-day low",good:"Genuine discount",minor:"Small discount",misleading:"Misleading",unverified:"Unverified (new)",none:"No discount",
+    claimed:"Retailer claims",real:"Real vs 30-day typical",typical:"30-day typical",low90:"90-day low",tracked:"Tracked",days:"days",delivery:"Delivery",total:"Total",unknown:"unknown",free:"free",
+    also:"Also at",cheapest:"Cheapest incl. delivery",watchbtn:"☆ Watch",open:"Open",target:"Target price (KD)?",alerts:"Target price reached",best:"Best genuine deals",
+    bigclaims:"Biggest claimed discounts (not yet verified)",fake:"Misleading discounts spotted",nohist:"Price history is still building. A discount is rated genuine or misleading after 14 days of tracking. Until then the retailer's own claim is shown as unverified.",
+    addwatch:"Add to watchlist",query:"Keywords (e.g. airpods pro)",url:"or product URL (Xcite or a Shopify store)",add:"Add",remove:"Remove",now:"Now",hit:"🎯 Target hit",nomatch:"No match today",
+    synced:"Saved to GitHub. Takes effect at the next update.",local:"Saved on this device only. Add a GitHub token in Settings to sync with the daily job.",
+    retailer:"Retailer",status:"Status",items:"Items",coverage:"Coverage",code:"Code",note:"Note",auto:"Auto-found",manual:"Added by you",expires:"Expires",
+    nocoupons:"No coupon codes found today. Codes appear here when a tracked page shows one, or when you add one.",addcoupon:"Add coupon",
+    untracked:"Not tracked (blocked or not permitted)",repo:"GitHub repository (owner/name)",token:"GitHub fine-grained token (contents: read/write, actions: write, this repo only)",save:"Save",
+    runnow:"Run update now",ran:"Update started. Refresh in ~5 minutes.",tokennote:"The token is stored only in this browser (localStorage). Never share it.",
+    showmore:"Show more",cat_Electronics:"Electronics",cat_Groceries:"Groceries",cat_Supplements:"Supplements & health",cat_Fashion:"Fashion",cat_Other:"Other",
+    whyreal:"Compared with the price this retailer actually charged over the last 30 days",fl_was_never_charged:"'Was' price never charged in 90 days",fl_raised_before_sale:"Price raised before the sale",fl_permanent_sale:"Always 'on sale'",fl_implausible:"Implausible discount (placeholder price?)"},
+  ar: {title:"رادار عروض الكويت",loading:"جارٍ التحميل…",today:"اليوم",deals:"كل العروض",compare:"مقارنة",watch:"قائمة المتابعة",coupons:"الكوبونات",sources:"المصادر",settings:"الإعدادات",
+    search:"ابحث عن منتج…",allcat:"كل الفئات",allret:"كل المتاجر",allv:"كل التقييمات",sort_score:"أفضل قيمة",sort_pct:"أكبر نسبة خصم",sort_low:"أقل سعر",
+    genuine:"حقيقي · أقل سعر في 90 يوماً",good:"خصم حقيقي",minor:"خصم بسيط",misleading:"مضلل",unverified:"غير مؤكد (جديد)",none:"بدون خصم",
+    claimed:"خصم يدّعيه المتجر",real:"الخصم الفعلي مقابل سعر 30 يوماً",typical:"السعر المعتاد (30 يوماً)",low90:"أقل سعر (90 يوماً)",tracked:"مدة التتبع",days:"يوم",delivery:"التوصيل",total:"الإجمالي",unknown:"غير معروف",free:"مجاني",
+    also:"متوفر أيضاً لدى",cheapest:"الأرخص مع التوصيل",watchbtn:"☆ تابع",open:"افتح",target:"السعر المستهدف (د.ك)؟",alerts:"تم بلوغ السعر المستهدف",best:"أفضل العروض الحقيقية",
+    bigclaims:"أكبر الخصومات المعلنة (غير مؤكدة بعد)",fake:"خصومات مضللة",nohist:"سجل الأسعار ما زال قيد البناء. يُقيَّم الخصم كحقيقي أو مضلل بعد 14 يوماً من التتبع، وحتى ذلك الحين يظهر ادعاء المتجر كغير مؤكد.",
+    addwatch:"أضف إلى قائمة المتابعة",query:"كلمات البحث (مثل airpods pro)",url:"أو رابط المنتج (إكسايت أو متجر Shopify)",add:"أضف",remove:"حذف",now:"الآن",hit:"🎯 تم بلوغ الهدف",nomatch:"لا توجد نتيجة اليوم",
+    synced:"تم الحفظ في GitHub، ويُطبَّق في التحديث القادم.",local:"تم الحفظ على هذا الجهاز فقط. أضف رمز GitHub في الإعدادات للمزامنة.",
+    retailer:"المتجر",status:"الحالة",items:"المنتجات",coverage:"التغطية",code:"الكود",note:"ملاحظة",auto:"تم العثور عليه تلقائياً",manual:"أضفته أنت",expires:"ينتهي",
+    nocoupons:"لم يُعثر على أكواد خصم اليوم. تظهر الأكواد هنا عندما تعرضها صفحة متتبَّعة أو عندما تضيفها أنت.",addcoupon:"أضف كوبون",
+    untracked:"غير متتبَّع (محجوب أو غير مسموح)",repo:"مستودع GitHub (المالك/الاسم)",token:"رمز GitHub محدود الصلاحيات (contents و actions لهذا المستودع فقط)",save:"حفظ",
+    runnow:"شغّل التحديث الآن",ran:"بدأ التحديث. حدّث الصفحة بعد 5 دقائق تقريباً.",tokennote:"يُخزَّن الرمز في هذا المتصفح فقط. لا تشاركه مع أحد.",
+    showmore:"عرض المزيد",cat_Electronics:"إلكترونيات",cat_Groceries:"بقالة",cat_Supplements:"مكملات وصحة",cat_Fashion:"أزياء",cat_Other:"أخرى",
+    whyreal:"مقارنة بالسعر الذي طبّقه المتجر فعلياً خلال آخر 30 يوماً",fl_was_never_charged:"السعر 'قبل الخصم' لم يُطبَّق خلال 90 يوماً",fl_raised_before_sale:"رُفع السعر قبل التخفيض",fl_permanent_sale:"'تخفيض' دائم",fl_implausible:"خصم غير منطقي (سعر مؤقت؟)"}
+};
+const UNTRACKED = [["Talabat","طلبات","Restaurants, groceries","403 bot wall"],["Lulu Hypermarket","لولو","Groceries","403 bot wall"],["Carrefour Kuwait","كارفور","Groceries","connection refused"],
+  ["Jarir","جرير","Electronics","403 bot wall, /api disallowed"],["Best Al-Yousifi","بست","Electronics","prices load from a separate API; not verified"],["Eureka","يوريكا","Electronics","prices load client-side; no public feed found"],
+  ["Max / Centrepoint","ماكس / سنتربوينت","Fashion","403 bot wall"],["H&M","إتش آند إم","Fashion","403 bot wall"],["Namshi / 6thStreet","نمشي / 6th Street","Fashion","connection refused / client-side"],
+  ["Boutiqaat","بوتيكات","Beauty, fashion","prices load from separate API; not verified"],["Grand Hyper","جراند هايبر","Groceries","connection refused"],["Deliveroo","ديليفرو","Restaurants","not tested"]];
+let lang = localStorage.lang || "en", tab = location.hash.slice(1) || "today", D = null, shown = 60;
+const $ = s => document.querySelector(s), t = k => T[lang][k] ?? k;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const kd = p => p == null ? "–" : (lang === "ar" ? p.toFixed(3) + " د.ك" : p.toFixed(3) + " KD");
+const cfg = () => ({repo: localStorage.repo || "", token: localStorage.token || ""});
+const local = () => JSON.parse(localStorage.watch || "[]");
+const catOf = i => { const r = D.retailers[i.retailer] || {}; const c = r.category || "Other"; return ["Electronics","Groceries","Supplements","Fashion"].includes(c) ? c : "Other"; };
+const rname = k => { const r = (D.retailers || {})[k] || {}; return lang === "ar" ? (r.name_ar || r.name || k) : (r.name || k); };
+
+async function gh(path, opts = {}) {
+  const {repo, token} = cfg();
+  const r = await fetch(`https://api.github.com/repos/${repo}/${path}`, {...opts, headers: {Authorization: `Bearer ${token}`, Accept: opts.raw ? "application/vnd.github.raw" : "application/vnd.github+json", ...(opts.headers || {})}});
+  if (!r.ok) throw new Error(`GitHub ${r.status}`);
+  return opts.raw ? r.json() : (r.status === 204 ? null : r.json());
+}
+async function load() {
+  try { const r = await fetch("data/latest.json", {cache: "no-store"}); if (!r.ok) throw 0; D = await r.json(); }
+  catch { if (cfg().token) D = await gh("contents/docs/data/latest.json", {raw: true}); }
+  if (!D) { $("#main").innerHTML = `<div class="panel">${esc(t("loading"))} — data/latest.json not found. ${esc(t("settings"))}: GitHub token.</div>`; tab = "settings"; }
+  render();
+}
+function badge(a) { const ic = {genuine:"✅",good:"✅",minor:"➖",misleading:"⚠️",unverified:"⏳",none:"•"}[a.verdict]; return `<span class="badge b-${a.verdict}">${ic} ${esc(t(a.verdict))}</span>`; }
+function spark(i) {
+  const h = (i.hist || []).slice(); if (h.length < 2) return "";
+  const today = D.date; if (h[h.length - 1][0] !== today) h.push([today, i.price]);
+  const xs = h.map(p => Date.parse(p[0])), ys = h.map(p => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs) || x0 + 1, y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const W = 260, H = 40, px = x => 4 + (x - x0) / (x1 - x0 || 1) * (W - 8), py = y => H - 6 - (y - y0) / (y1 - y0 || 1) * (H - 12);
+  let d = ""; h.forEach((p, k) => { const X = px(xs[k]), Y = py(p[1]); d += k ? `H${X.toFixed(1)}V${Y.toFixed(1)}` : `M${X.toFixed(1)},${Y.toFixed(1)}`; });
+  const pts = h.map((p, k) => `<circle cx="${px(xs[k]).toFixed(1)}" cy="${py(p[1]).toFixed(1)}" r="9" fill="transparent" data-tip="${esc(p[0] + " · " + kd(p[1]))}"/>`).join("");
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(h.map(p => p[0] + " " + p[1]).join(", "))}"><path d="${d}" fill="none" stroke="var(--spark)" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${px(xs[xs.length-1])}" cy="${py(ys[ys.length-1])}" r="3" fill="var(--spark)"/>${pts}</svg>`;
+}
+function card(i) {
+  const a = i.a, del = i.delivery;
+  const flags = a.flags.map(f => `<div class="meta err">⚠️ ${esc(t("fl_" + f))}</div>`).join("");
+  const cmp = (i.compare || []).length ? `<div class="cmp">${i.cheapest ? `<b class="ok">✔ ${esc(t("cheapest"))}</b><br>` : ""}${esc(t("also"))}: ${i.compare.map(c => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(rname(c.retailer))} ${kd(c.price)}</a>`).join(" · ")}</div>` : "";
+  return `<article class="card"><div class="row">${i.image ? `<img loading="lazy" src="${esc(i.image)}" alt="">` : ""}<div>
+    <div class="name"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a></div>
+    <div class="meta">${esc(rname(i.retailer))} · ${esc(i.category)}${i.in_stock ? "" : " · out of stock"}</div></div></div>
+    <div><span class="price">${kd(i.price)}</span>${i.was ? `<span class="was">${kd(i.was)}</span>` : ""}</div>
+    <div>${badge(a)}</div>
+    <dl class="facts">${a.claimed_pct ? `<dt>${esc(t("claimed"))}</dt><dd>${a.claimed_pct}%</dd>` : ""}
+      ${a.real_pct != null ? `<dt title="${esc(t("whyreal"))}">${esc(t("real"))}</dt><dd>${a.real_pct}% (${esc(t("typical"))} ${kd(a.ref)})</dd><dt>${esc(t("low90"))}</dt><dd>${kd(a.low90)}</dd>` : ""}
+      <dt>${esc(t("delivery"))}</dt><dd>${del == null ? esc(t("unknown")) : del === 0 ? esc(t("free")) : kd(del)}</dd>
+      ${del != null ? `<dt>${esc(t("total"))}</dt><dd>${kd(i.price + del)}</dd>` : ""}
+      <dt>${esc(t("tracked"))}</dt><dd>${a.tracked_days} ${esc(t("days"))}</dd></dl>
+    ${flags}${spark(i)}${cmp}
+    <div class="actions"><button data-watch="${esc(i.id)}">${esc(t("watchbtn"))}</button></div></article>`;
+}
+function filtered() {
+  const q = ($("#q")?.value || "").toLowerCase().split(/\s+/).filter(Boolean), c = $("#cat")?.value, r = $("#ret")?.value, v = $("#ver")?.value, s = $("#sort")?.value || "score";
+  let xs = D.items.filter(i => (!c || catOf(i) === c) && (!r || i.retailer === r) && (!v || i.a.verdict === v) && q.every(w => i.name.toLowerCase().includes(w)));
+  if (tab === "deals" && !v) xs = xs.filter(i => i.was || i.a.verdict !== "none");
+  if (tab === "compare") xs = xs.filter(i => (i.compare || []).length);
+  const key = {score: i => -(i.a.score || 0), pct: i => -(i.a.real_pct ?? i.a.claimed_pct), low: i => i.price}[s];
+  return xs.sort((x, y) => key(x) - key(y));
+}
+function filters() {
+  const st = {...(window._f || {})};
+  const cats = [...new Set(D.items.map(catOf))], rets = [...new Set(D.items.map(i => i.retailer))];
+  return `<div class="filters"><input type="search" id="q" placeholder="${esc(t("search"))}" aria-label="${esc(t("search"))}" value="${esc(st.q || "")}">
+  <select id="cat" aria-label="category"><option value="">${esc(t("allcat"))}</option>${cats.map(c => `<option value="${c}" ${st.cat === c ? "selected" : ""}>${esc(t("cat_" + c))}</option>`).join("")}</select>
+  <select id="ret" aria-label="retailer"><option value="">${esc(t("allret"))}</option>${rets.map(r => `<option value="${esc(r)}" ${st.ret === r ? "selected" : ""}>${esc(rname(r))}</option>`).join("")}</select>
+  <select id="ver" aria-label="rating"><option value="">${esc(t("allv"))}</option>${["genuine","good","minor","misleading","unverified","none"].map(v => `<option value="${v}" ${st.ver === v ? "selected" : ""}>${esc(t(v))}</option>`).join("")}</select>
+  <select id="sort" aria-label="sort">${["score","pct","low"].map(s => `<option value="${s}" ${st.sort === s ? "selected" : ""}>${esc(t("sort_" + s))}</option>`).join("")}</select></div>`;
+}
+function listView() {
+  const xs = filtered();
+  return filters() + `<div class="meta" style="margin-bottom:8px">${xs.length} ${esc(t("items"))}</div>` +
+    (xs.length ? `<div class="grid">${xs.slice(0, shown).map(card).join("")}</div>${xs.length > shown ? `<button class="more" id="more">${esc(t("showmore"))}</button>` : ""}` : `<div class="empty">–</div>`);
+}
+function todayView() {
+  const its = D.items.filter(i => i.in_stock && !i.a.flags.includes("implausible")), hits = D.watch.filter(w => w.hit);
+  const real = its.filter(i => ["genuine","good"].includes(i.a.verdict)).sort((a, b) => b.a.score - a.a.score);
+  const mis = its.filter(i => i.a.verdict === "misleading").sort((a, b) => b.a.claimed_pct - a.a.claimed_pct);
+  const claims = its.filter(i => i.a.verdict === "unverified").sort((a, b) => b.a.claimed_pct - a.a.claimed_pct);
+  let h = "";
+  if (hits.length) h += `<div class="panel"><h2>🎯 ${esc(t("alerts"))}</h2>${hits.map(w => `<div>${esc(w.label || w.query || w.id)}: <b>${kd(w.best.price)}</b> · ${esc(rname(w.best.retailer))} (${esc(t("target"))} ${kd(+w.target)})</div>`).join("")}</div>`;
+  if (real.length) h += `<div class="panel"><h2>✅ ${esc(t("best"))}</h2></div><div class="grid">${real.slice(0, 12).map(card).join("")}</div>`;
+  else h += `<div class="panel"><p class="muted">⏳ ${esc(t("nohist"))}</p></div><div class="panel"><h2>⏳ ${esc(t("bigclaims"))}</h2></div><div class="grid">${claims.slice(0, 12).map(card).join("")}</div>`;
+  if (mis.length) h += `<div class="panel" style="margin-top:12px"><h2>⚠️ ${esc(t("fake"))}</h2></div><div class="grid">${mis.slice(0, 6).map(card).join("")}</div>`;
+  return h;
+}
+function watchView() {
+  const server = D.watch || [], loc = local();
+  const row = (w, src) => `<tr><td>${esc(w.label || w.query || w.id || w.url)}</td><td>${w.target ? kd(+w.target) : "–"}</td>
+    <td>${w.best ? `${kd(w.best.price)} · ${esc(rname(w.best.retailer))}` : (w.matches ? esc(t("nomatch")) : "…")}${w.error ? `<div class="err">${esc(w.error)}</div>` : ""}</td>
+    <td>${w.hit ? esc(t("hit")) : ""}</td><td><button data-unwatch="${esc(src + "|" + (w.id || w.query || w.url))}">${esc(t("remove"))}</button></td></tr>`;
+  return `<div class="panel"><h2>${esc(t("addwatch"))}</h2><form id="wf"><label class="inline">${esc(t("query"))}<input name="query"></label>
+    <label class="inline">${esc(t("url"))}<input name="url" type="url"></label><label class="inline">${esc(t("target"))}<input name="target" inputmode="decimal"></label>
+    <button class="primary">${esc(t("add"))}</button> <span id="wmsg" class="muted"></span></form></div>
+    <div class="panel" style="overflow-x:auto"><table><thead><tr><th>${esc(t("watch"))}</th><th>${esc(t("target"))}</th><th>${esc(t("now"))}</th><th></th><th></th></tr></thead>
+    <tbody>${server.map(w => row(w, "s")).join("")}${loc.filter(l => !server.some(s => (s.id || s.query) === (l.id || l.query))).map(w => row(w, "l")).join("")}</tbody></table></div>`;
+}
+function couponsView() {
+  const cs = D.coupons || [];
+  return `<div class="panel"><h2>🏷️ ${esc(t("coupons"))}</h2>${cs.length ? `<table><thead><tr><th>${esc(t("retailer"))}</th><th>${esc(t("code"))}</th><th>${esc(t("note"))}</th><th></th></tr></thead><tbody>
+    ${cs.map(c => `<tr><td>${esc(rname(c.retailer))}</td><td><code>${esc(c.code)}</code></td><td>${esc(c.note || "")}${c.expires ? ` · ${esc(t("expires"))} ${esc(c.expires)}` : ""}</td><td class="muted">${esc(c.auto ? t("auto") + " " + (c.last_seen || "") : t("manual"))}</td></tr>`).join("")}</tbody></table>`
+    : `<p class="muted">${esc(t("nocoupons"))}</p>`}<p class="muted">config/coupons.json</p></div>`;
+}
+function sourcesView() {
+  const rs = D.retailers || {};
+  return `<div class="panel" style="overflow-x:auto"><h2>${esc(t("sources"))}</h2><table><thead><tr><th>${esc(t("retailer"))}</th><th>${esc(t("status"))}</th><th>${esc(t("items"))}</th><th>${esc(t("delivery"))}</th><th>${esc(t("coverage"))}</th></tr></thead><tbody>
+    ${Object.entries(D.status).map(([k, s]) => `<tr><td>${esc(rname(k))}</td><td class="${s.status === "ok" ? "ok" : "err"}">${s.status === "ok" ? "✔" : "✖"} ${esc(s.status)}${s.error ? `<div class="meta">${esc(s.error)}</div>` : ""}</td><td>${s.count}</td>
+    <td>${esc((rs[k] || {}).delivery_note || "")}</td><td class="meta">${esc((rs[k] || {}).coverage || "")}</td></tr>`).join("")}</tbody></table></div>
+    <div class="panel" style="overflow-x:auto"><h2>${esc(t("untracked"))}</h2><table><tbody>${UNTRACKED.map(u => `<tr><td>${esc(lang === "ar" ? u[1] : u[0])}</td><td>${esc(u[2])}</td><td class="meta">${esc(u[3])}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function settingsView() {
+  const c = cfg();
+  return `<div class="panel"><h2>${esc(t("settings"))}</h2><form id="sf"><label class="inline">${esc(t("repo"))}<input name="repo" value="${esc(c.repo)}" placeholder="yourname/q8-deal-radar" autocomplete="off"></label>
+  <label class="inline">${esc(t("token"))}<input name="token" type="password" value="${esc(c.token)}" autocomplete="off"></label><p class="muted">${esc(t("tokennote"))}</p>
+  <button class="primary">${esc(t("save"))}</button></form><p><button id="runnow">${esc(t("runnow"))}</button> <span id="rmsg" class="muted"></span></p></div>`;
+}
+function render() {
+  document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = t(e.dataset.t));
+  $("#lang").textContent = lang === "ar" ? "English" : "العربية";
+  const tabs = D ? ["today","deals","compare","watch","coupons","sources","settings"] : ["settings"];
+  $("#tabs").innerHTML = tabs.map(k => `<button role="tab" aria-selected="${k === tab}" data-tab="${k}">${esc(t(k))}</button>`).join("");
+  if (D) $("#updated").textContent = D.date;
+  const views = {today: todayView, deals: listView, compare: listView, watch: watchView, coupons: couponsView, sources: sourcesView, settings: settingsView};
+  $("#main").innerHTML = D || tab === "settings" ? (views[tab] || todayView)() : $("#main").innerHTML;
+}
+async function saveWatch(mutator) {
+  const {repo, token} = cfg();
+  if (repo && token) {
+    try {
+      const f = await gh("contents/config/watchlist.json");
+      const cur = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g, "")), c => c.charCodeAt(0))));
+      const next = mutator(cur);
+      const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(next, null, 1) + "\n")));
+      await gh("contents/config/watchlist.json", {method: "PUT", body: JSON.stringify({message: "watchlist: update from dashboard", content: b64, sha: f.sha})});
+      D.watch = next.map(w => ({...w, ...(D.watch.find(s => (s.id || s.query) === (w.id || w.query)) || {})}));
+      return t("synced");
+    } catch (e) { alert(e.message); }
+  }
+  localStorage.watch = JSON.stringify(mutator(local())); return t("local");
+}
+document.addEventListener("click", async e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.id === "lang") { lang = localStorage.lang = lang === "en" ? "ar" : "en"; render(); }
+  else if (b.dataset.tab) { tab = b.dataset.tab; location.hash = tab; shown = 60; render(); }
+  else if (b.id === "more") { shown += 60; render(); }
+  else if (b.dataset.watch) {
+    const i = D.items.find(x => x.id === b.dataset.watch), v = prompt(t("target"), i.price.toFixed(3)); if (v === null) return;
+    const msg = await saveWatch(ws => [...ws.filter(w => w.id !== i.id), {label: i.name.slice(0, 80), id: i.id, url: i.url, target: +v || null}]);
+    b.textContent = "★"; alert(msg);
+  } else if (b.dataset.unwatch) {
+    const key = b.dataset.unwatch.slice(2);
+    await saveWatch(ws => ws.filter(w => (w.id || w.query || w.url) !== key));
+    D.watch = D.watch.filter(w => (w.id || w.query || w.url) !== key); render();
+  } else if (b.id === "runnow") {
+    try { await gh("actions/workflows/update.yml/dispatches", {method: "POST", body: JSON.stringify({ref: "main"})}); $("#rmsg").textContent = t("ran"); } catch (er) { $("#rmsg").textContent = er.message; }
+  }
+});
+document.addEventListener("submit", async e => {
+  e.preventDefault(); const f = new FormData(e.target);
+  if (e.target.id === "sf") { localStorage.repo = f.get("repo").trim(); localStorage.token = f.get("token").trim(); if (!D) load(); else alert("✔"); }
+  if (e.target.id === "wf") {
+    const w = {label: f.get("query") || f.get("url"), query: f.get("query").trim() || undefined, url: f.get("url").trim() || undefined, target: +f.get("target") || null};
+    if (!w.query && !w.url) return;
+    $("#wmsg").textContent = await saveWatch(ws => [...ws, w]); if (!D.watch.includes(w)) D.watch.push(w); render();
+  }
+});
+document.addEventListener("input", e => { if (["q","cat","ret","ver","sort"].includes(e.target.id)) { window._f = {q: $("#q").value, cat: $("#cat").value, ret: $("#ret").value, ver: $("#ver").value, sort: $("#sort").value}; shown = 60; const p = e.target.selectionStart; render(); if (e.target.id === "q") { $("#q").focus(); $("#q").setSelectionRange(p, p); } } });
+const tip = $("#tip");
+document.addEventListener("pointerover", e => { const d = e.target.dataset?.tip; if (d) { tip.textContent = d; tip.style.display = "block"; } });
+document.addEventListener("pointermove", e => { if (tip.style.display === "block") { tip.style.left = (e.clientX + 10) + "px"; tip.style.top = (e.clientY - 30) + "px"; } });
+document.addEventListener("pointerout", e => { if (e.target.dataset?.tip) tip.style.display = "none"; });
+render(); load();
+</script>
+</body>
+</html>

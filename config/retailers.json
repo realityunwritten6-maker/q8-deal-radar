@@ -1,0 +1,32 @@
+{
+  "xcite": {
+    "name": "Xcite (Alghanim)", "name_ar": "إكسايت", "category": "Electronics", "enabled": true,
+    "site": "https://www.xcite.com",
+    "delivery_fee": 0, "free_over": null,
+    "delivery_note": "Product pages state 'FREE Next-Day delivery'. Check at checkout.",
+    "delivery_source": "https://www.xcite.com (product page shipping box, checked 2026-12-09)",
+    "coverage": "Homepage deal carousels + weekly flyer (server-rendered). Full catalogue is client-side search, not tracked. Watchlist URLs are fetched directly."
+  },
+  "blink": {
+    "name": "Blink", "name_ar": "بلينك", "category": "Electronics", "enabled": true,
+    "site": "https://www.blink.com.kw",
+    "delivery_fee": 1, "free_over": null,
+    "delivery_note": "Next-day or 2-working-day: 1 KWD. Same-day 1.5, express 2-5 KWD.",
+    "delivery_source": "https://www.blink.com.kw/policies/shipping-policy (checked 2026-12-09)",
+    "coverage": "Full catalogue via public Shopify products.json feed (up to 10,000 products)."
+  },
+  "sultan": {
+    "name": "The Sultan Center", "name_ar": "مركز سلطان", "category": "Groceries", "enabled": true,
+    "site": "https://www.sultan-center.com",
+    "delivery_fee": null, "free_over": null,
+    "delivery_note": "Fee depends on area and slot; not published. Shown at checkout.",
+    "coverage": "Homepage sections (Hot Deals, Fresh, Snacks, etc., ~150-250 products). Prices for Salmiya sub-store."
+  },
+  "iherb": {
+    "name": "iHerb Kuwait", "name_ar": "آي هيرب الكويت", "category": "Supplements", "enabled": true,
+    "site": "https://kw.iherb.com",
+    "delivery_fee": null, "free_over": null,
+    "delivery_note": "Shipping fee and free-shipping threshold are shown in cart; not published in a fetchable page.",
+    "coverage": "First page of the public Deals page (48 products). Further pages are disallowed by robots.txt."
+  }
+}

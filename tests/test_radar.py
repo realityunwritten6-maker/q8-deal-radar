@@ -1,7 +1,10 @@
 import datetime as dt
+import gzip
+import io
 import json
 import os
 import tempfile
+import time
 import unittest
 from unittest import mock
 
@@ -249,6 +252,41 @@ class Adapters(unittest.TestCase):
         with mock.patch.object(sources, "http_get", return_value=page):
             p = sources.xcite_product("https://www.xcite.com/jbl-flip-7/p")
         self.assertEqual((p["price"], p["was"], p["url"]), (32.9, 59.9, "https://www.xcite.com/jbl-flip-7/p"))
+
+    def test_best_occ_api_and_visit_window(self):
+        res = {"pagination": {"totalPages": 1}, "products": [{"code": "16-AM0029NE", "nameEn": "HP OMEN Gaming Laptop", "url": "/All-Categories/HP-OMEN/p/16-AM0029NE",
+               "price": {"value": 549.9}, "wasPrice": 699.9, "stock": {"stockLevelStatus": "inStock"}, "images": [{"format": "product", "url": "/medias/a.jpg"}]}]}
+        inside, outside = time.struct_time((2026, 12, 10, 4, 17, 0, 3, 344, 0)), time.struct_time((2026, 12, 10, 8, 50, 0, 3, 344, 0))
+        with mock.patch.object(sources, "http_get", return_value=json.dumps(res)) as get, mock.patch.object(sources.time, "gmtime", return_value=inside):
+            got = sources.best()
+        self.assertEqual((got[0]["price"], got[0]["was"], got[0]["url"], got[0]["image"]),
+                         (549.9, 699.9, "https://best.com.kw/All-Categories/HP-OMEN/p/16-AM0029NE", "https://mrflex.best.com.kw/medias/a.jpg"))
+        self.assertEqual(get.call_count, len(sources.BEST_CATS))
+        with mock.patch.object(sources, "http_get") as get, mock.patch.object(sources.time, "gmtime", return_value=outside):
+            self.assertRaises(RuntimeError, sources.best)  # robots.txt Visit-time 0400-0845 UTC
+            get.assert_not_called()
+
+    def test_sultan_search_merges_with_widgets(self):
+        widgets = {"widgets": [], "widgetList": [{"widgetType": "homepage-hot-deals", "product": [{"sku": "1", "name": "Rice", "price": "3.1", "spclprice": "2.45", "is_in_stock": 1}]}]}
+        search = {"products": {"product_list": [{"sku": "2", "name": "Chicken Breast", "product_measurement": "1 kg", "price": "1.99", "spclprice": "", "is_in_stock": 1}]}}
+        def fake(url, data=None, headers=None):
+            if data is None:
+                return ""
+            if url.endswith("/search"):
+                return json.dumps(search if json.loads(data)["search_data"] == "chicken breast" else {"products": None})
+            return json.dumps(widgets)
+        with mock.patch.object(sources, "http_get", side_effect=fake):
+            got = {i["id"]: i for i in sources.sultan_center()}
+        self.assertEqual((got["sultan:1"]["price"], got["sultan:1"]["was"], got["sultan:1"]["category"]), (2.45, 3.1, "Groceries"))
+        self.assertEqual((got["sultan:2"]["name"], got["sultan:2"]["category"]), ("Chicken Breast 1 kg", "Meat & poultry"))
+
+    def test_http_get_decodes_gzip(self):
+        class Resp(io.BytesIO):
+            headers = {"Content-Encoding": "gzip"}
+            def __enter__(self): return self
+            def __exit__(self, *a): pass
+        with mock.patch.object(sources, "allowed", return_value=True), mock.patch.object(sources._opener, "open", return_value=Resp(gzip.compress("سعر 1.750 KD".encode()))):
+            self.assertEqual(sources.http_get("https://example.com/x"), "سعر 1.750 KD")
 
     def test_contract_blocked_sources_stay_out(self):
         # Tilga's terms forbid robots and data extraction; balek's forbid automated collection; Talabat's forbid scraping.

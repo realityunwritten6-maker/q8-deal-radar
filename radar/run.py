@@ -4,6 +4,7 @@ Usage (from the repo root):
   python -m radar.run --watch   quick run for immediate watchlist alerts (skips the 10,000-product Blink crawl,
                                 fetches watched URLs directly, keeps yesterday's Blink items in the dashboard)
 """
+import concurrent.futures
 import datetime as dt
 import json
 import os
@@ -98,8 +99,9 @@ ADAPTERS = {
     "taw9eel": sources.taw9eel,
     "sporter": sources.sporter,
     "sss": sources.sss,
+    "best": sources.best,
 }
-HEAVY = {"blink", "xcite", "sss"}  # many requests: daily only, skipped in --watch runs (watched URLs are still fetched)
+HEAVY = {"blink", "xcite", "sss", "best"}  # many requests: daily only, skipped in --watch runs (watched URLs are still fetched)
 
 
 def run_adapter(key, fn, status):
@@ -131,10 +133,12 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
             if it["retailer"] in HEAVY:
                 items[it["id"]] = it
         status.update({k: v for k, v in prev.get("status", {}).items() if k in HEAVY})
-    for key, fn in adapters.items():
-        if not retailers.get(key, {}).get("enabled", True) or (watch_mode and key in HEAVY):
-            continue
-        for it in run_adapter(key, fn, status):
+    todo = {k: fn for k, fn in adapters.items() if retailers.get(k, {}).get("enabled", True) and not (watch_mode and k in HEAVY)}
+    # Each adapter talks to its own host and http_get throttles per host, so adapters can run side by side.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        results = {k: pool.submit(run_adapter, k, fn, status) for k, fn in todo.items()}
+    for k in todo:  # merge in a fixed order so runs stay reproducible
+        for it in results[k].result():
             items[it["id"]] = it
 
     # Custom Shopify stores added in config/retailers.json with "shopify": "https://..."

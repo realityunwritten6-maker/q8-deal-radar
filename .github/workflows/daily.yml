@@ -2,7 +2,7 @@ name: Daily deal update
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # 06:17 Kuwait time (UTC+3)
+    - cron: "17 4 * * *"   # 07:17 Kuwait time; inside the 04:00-08:45 UTC visit window Best asks for
   workflow_dispatch: {}      # "Full refresh" button in the dashboard / Actions tab
 
 permissions:

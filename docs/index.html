@@ -124,8 +124,9 @@ const T = {
 const UNTRACKED = [["Balek","بالك","Aggregator","Contract: terms forbid automated collection without written permission"],["Talabat","طلبات","Restaurants, groceries","Contract: terms forbid robots, crawlers and scraping"],
   ["Tilga","تيلقا","Marketplace","Contract: terms forbid data mining, robots and extraction tools (removed)"],["Tsawq, Centrepoint, H&M","تسوق، سنتربوينت، إتش آند إم","Flyers, clothing","Bot wall: Cloudflare/Akamai challenge for every client (not bypassed)"],
   ["Jarir, Max","جرير، ماكس","Electronics, clothing","Pages reachable, but terms of use could not be read automatically: not added until checked"],["Deliveroo","ديليفرو","Restaurants","Menus need a location API that robots.txt disallows"],
-  ["Lulu, Carrefour, Grand Hyper, Namshi","لولو، كارفور، جراند، نمشي","Groceries, clothing","Unreachable during testing (server errors or timeouts)"],["Best, Eureka, Boutiqaat, 6thStreet","بست، يوريكا، بوتيكات، 6th Street","Electronics, beauty","Prices only via client-side APIs; not benchmarked yet"],
-  ["Energy drinks","مشروبات الطاقة","Groceries","No permitted source lists them (Sporter Kuwait's category is empty)"]];
+  ["Lulu, Carrefour, Grand Hyper, Namshi","لولو، كارفور، جراند، نمشي","Groceries, clothing","Unreachable during testing (server errors or timeouts)"],["Eureka, Boutiqaat, 6thStreet","يوريكا، بوتيكات، 6th Street","Electronics, beauty","Prices only via client-side APIs; not benchmarked yet"],
+  ["ads21 flyer images (wowdeals)","صور نشرات ads21 (wowdeals)","Supermarket flyers","Contract: terms allow personal browser viewing only, so flyer images are not OCR'd (links still shown)"],
+  ["Energy drinks","مشروبات الطاقة","Groceries","No permitted source lists Monster or Red Bull (Sporter Kuwait's category is empty, Sultan has none)"]];
 const safeGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
 let lang = safeGet("lang") || "en", tab = location.hash.slice(1) || "today", D = null, shown = 60, sha = null, offline = false, chip = null, installEvt = null;

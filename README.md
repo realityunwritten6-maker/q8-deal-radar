@@ -2,17 +2,18 @@
 
 A private, personal deal tracker for Kuwait. A GitHub Actions job checks permitted public retailer pages each morning and your watchlist every 4 hours. It keeps price history and judges whether each discount is genuine. The results go to a dashboard that you can install on your phone, protected by Cloudflare Access. Everything runs on free tiers.
 
-## What is tracked, and how reliable it is (live run 2026-12-09)
+## What is tracked, and how reliable it is (live run 2026-12-10)
 
 | Source | Categories | Result | Reliability | Notes |
 |---|---|---|---|---|
-| Xcite | Electronics, gaming, gym, outdoor | ✔ 4,069 items | High | Best Deals, Promotions, Gaming, Health/Gym and Outdoor, from the JSON search its own pages use. Daily only. |
+| Xcite | Electronics, gaming, gym, outdoor | ✔ 4,070 items | High | Best Deals, Promotions, Gaming, Health/Gym and Outdoor, from the JSON search its own pages use. Daily only. |
 | Blink | Electronics, gaming | ✔ 10,000 items | High | Public Shopify feed. Too large for the 4-hour check, so it runs daily only. |
-| Sultan Center | Groceries | ✔ 183 items | Medium | Homepage sections only (Salmiya prices). |
+| Sultan Center | Groceries, chicken, camping | ✔ 297 items | Medium | Homepage sections plus searches for chicken breast, chicken fillet, tent and camping (Salmiya prices). |
 | iHerb Kuwait | Protein, creatine, supplements | ✔ 135 items | Medium | First page of Deals, Creatine and Whey. Later pages are disallowed by robots.txt. |
 | Taw9eel | Groceries, chicken, supplements, gym, outdoor | ✔ 248 items | Medium | First page of 8 categories. Arabic names; English names come from the URL. |
 | Sporter | Protein, creatine, pre-workout, bars | ✔ 269 items + coupon codes | High | Server-rendered page data. Coupon codes from the Discount Hub. |
-| Sun & Sand Sports | Sportswear, shoes, gym equipment | ✔ 1,155 items | High | Sale and equipment listings. Daily only. |
+| Sun & Sand Sports | Sportswear, shoes, gym equipment | ✔ 1,156 items | High | Sale and equipment listings. Daily only. |
+| Best Al-Yousifi | Gaming | ✔ 926 items | High | Public product API. Its robots.txt asks for 10 s between requests and visits between 04:00 and 08:45 UTC only, so it runs in the daily job at 04:17 UTC and is skipped at other times. Daily only. |
 | Tilga | – | ✖ Removed | – | Its terms forbid data mining, robots and extraction tools. |
 | ads21.net flyers | Groceries, electronics, fashion | ✔ 58 flyers | Links only | Prices are inside images, so there is no per-item price history. Listed in the Flyers tab with expiry dates. |
 | Burgan Bank offers | Restaurants | ✔ 33 offers | Links only | Card dining discounts. They apply only if you pay with a Burgan card. |
@@ -20,15 +21,15 @@ A private, personal deal tracker for Kuwait. A GitHub Actions job checks permitt
 | balek.net | Aggregator | ✖ Not integrated | – | Its terms forbid automated collection without written permission. |
 
 **Not tracked**, with the reason for each in [BENCHMARK.md](BENCHMARK.md):
-- contract: Talabat, Balek, Tilga;
+- contract: Talabat, Balek, Tilga, and OCR of ads21/wowdeals flyer images (their terms allow personal browser viewing only);
 - bot wall: Tsawq, Centrepoint, H&M;
 - terms not readable yet: Max, Jarir;
 - robots.txt: Deliveroo menus;
 - unreachable: Lulu, Carrefour, Grand Hyper, Namshi;
-- client-side API not benchmarked: Best, Eureka, Boutiqaat, 6thStreet.
+- client-side API not benchmarked: Eureka, Boutiqaat, 6thStreet (aivi).
 
 **Coverage gaps, stated plainly:**
-- **Energy drinks:** about 1 product. Sporter Kuwait's energy-drinks category is empty, Taw9eel's drink subpages return no products, and its search is disallowed by robots.txt. Grocery flyers in the Flyers tab may still show them.
+- **Energy drinks (Monster, Red Bull):** no permitted source. Sporter Kuwait's energy-drinks category is empty, Sultan Center does not list them, Taw9eel's search is disallowed by robots.txt and Talabat's terms forbid it. Grocery flyers in the Flyers tab may still show them.
 - **Clothing:** sportswear and shoes only (Sun & Sand Sports), plus fashion flyers. Max may be added once you confirm its terms allow automated access.
 - **Restaurants:** card offers only. Delivery apps block automated access.
 - **Delivery fees:** published by Blink only. The other stores show "unknown". Real fees appear at checkout.
@@ -68,7 +69,7 @@ To test: open the Actions tab, then **Watchlist check**, then **Run workflow**, 
 
 ## Deploy (free: GitHub + Cloudflare)
 
-Cost: €0. GitHub Actions on a private repo uses about 600 of the 2,000 free minutes a month (the full daily run takes ~7 minutes). Cloudflare Pages uses about 210 of 500 free builds a month. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
+Cost: €0. GitHub Actions on a private repo uses about 400-450 of the 2,000 free minutes a month (the full daily run takes about 3.5 minutes and starts at 07:17 Kuwait time). Cloudflare Pages uses about 210 of 500 free builds a month. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
 
 ### 1. GitHub (5 min)
 1. Create a **private** repository, for example `q8-deal-radar`, with no README.
@@ -159,7 +160,7 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 ## Good-citizen rules built in
 
 - Every URL is checked against the site's robots.txt before it is fetched. If robots.txt cannot be read, the site is skipped.
-- Requests to the same site are at least 1.5 seconds apart, the full job runs once a day, and the watch job fetches only your watched URLs.
+- Requests to the same site are at least 1.5 seconds apart, or longer if robots.txt sets a `Crawl-delay`. A robots.txt `Visit-time` window is respected (Best). Different sites are fetched in parallel. The full job runs once a day, and the watch job fetches only your watched URLs.
 - The user agent honestly identifies the tool: `Q8DealRadar/1.0 (personal non-commercial price tracker)`.
 - There are no logins, no CAPTCHA or bot-wall bypassing, and no paid proxies. If a retailer starts blocking the job, that source shows as `error` on the Sources tab and the other sources keep working.
 

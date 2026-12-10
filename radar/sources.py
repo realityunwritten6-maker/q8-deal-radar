@@ -2,6 +2,7 @@
 {retailer, id, name, url, price, was, category, image, in_stock, model}
 Only public pages/feeds that robots.txt allows are fetched (checked in http_get).
 """
+import gzip
 import html
 import http.cookiejar
 import json
@@ -41,16 +42,18 @@ def allowed(url):
 def http_get(url, data=None, headers=None):
     if not allowed(url):
         raise PermissionError(f"robots.txt disallows {url}")
-    host = urllib.parse.urlsplit(url).netloc
-    wait = DELAY - (time.time() - _last.get(host, 0))
+    parts = urllib.parse.urlsplit(url)
+    host, rp = parts.netloc, _robots.get(f"{parts.scheme}://{parts.netloc}")
+    wait = max(DELAY, (rp.crawl_delay(UA) if rp else None) or 0) - (time.time() - _last.get(host, 0))  # honour robots.txt Crawl-delay
     if wait > 0:
         time.sleep(wait)
-    h = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8,ar;q=0.5"}
+    h = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8,ar;q=0.5", "Accept-Encoding": "gzip"}
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h)
     try:
         with _opener.open(req, timeout=40) as r:
-            return r.read().decode("utf8", "ignore")
+            raw = r.read()
+            return (gzip.decompress(raw) if r.headers.get("Content-Encoding") == "gzip" else raw).decode("utf8", "ignore")
     finally:
         _last[host] = time.time()
 
@@ -199,6 +202,9 @@ def xcite_product(url):
 
 
 # ---------- The Sultan Center (public JSON used by its own web homepage) ----------
+SULTAN_QUERIES = {"chicken breast": "Meat & poultry", "chicken fillet": "Meat & poultry", "tent": "Camping & outdoor", "camping": "Camping & outdoor"}
+
+
 def sultan_center():
     base = "https://www.sultan-center.com"
     http_get(base + "/")  # sets XSRF-TOKEN + session cookies
@@ -217,6 +223,13 @@ def sultan_center():
     rest = [i for i in ids if i != "homepage-hot-deals"]
     for k in range(0, len(rest), 3):
         lists += call(",".join(rest[k:k + 3])).get("widgetList", [])
+    for term in SULTAN_QUERIES:  # search endpoint found with Chrome DevTools; homepage widgets show only ~10 items each
+        body = {"customerId": "", "delivery_type": "home_delivery", "currentpage": 1, "filters": [], "sortType": "position", "currency": "KD",
+                "substoreId": "45", "store": 1, "sortOrder": "asc", "search_data": term, "pagesize": 60, "area": "Salmiya", "deviceId": "q8radar",
+                "is_web": 1, "store_type": "ecom", "latitude": "", "longitude": ""}
+        r = json.loads(http_get(base + "/mobile/api/search", json.dumps(body).encode(),
+                                {"Content-Type": "application/json", "X-XSRF-TOKEN": tok, "X-Requested-With": "XMLHttpRequest"}))
+        lists.append({"widgetType": SULTAN_QUERIES[term], "product": (r.get("products") or {}).get("product_list") or []})
     out = {}
     for w in lists:
         cat = (w.get("widgetType") or w.get("widgetCode") or "Groceries").strip()
@@ -357,6 +370,31 @@ def sss():
                 if it:
                     out.setdefault(it["id"], it)
             if len(tiles) < 96:
+                break
+    return list(out.values())
+
+
+# ---------- Best Al-Yousifi (SAP Commerce OCC API behind best.com.kw; its robots.txt sets Crawl-delay 10, visits 04:00-08:45 UTC) ----------
+BEST_CATS = {"gaming-nn": "Gaming"}
+
+
+def best(max_pages=12):
+    now = time.gmtime()
+    if not 400 <= now.tm_hour * 100 + now.tm_min < 845:  # the API host's robots.txt asks for visits between 04:00 and 08:45 UTC only
+        raise RuntimeError("outside the visit window in Best's robots.txt (04:00-08:45 UTC); skipped")
+    out, api = {}, "https://mrflex.best.com.kw/occ/v2/best/products/search"
+    for code, cat in BEST_CATS.items():
+        for page in range(max_pages):
+            r = json.loads(http_get(f"{api}?query=:relevance:category:{code}&pageSize=100&currentPage={page}&fields=FULL&lang=en&curr=KWD"))
+            for p in r.get("products", []):
+                img = next((i["url"] for i in p.get("images", []) if i.get("format") == "product"), "")
+                it = item("best", p["code"], p.get("nameEn") or p.get("name"), "https://best.com.kw" + p["url"],
+                          num((p.get("price") or {}).get("value")), num(p.get("wasPrice")), cat,
+                          "https://mrflex.best.com.kw" + img if img.startswith("/") else img,
+                          (p.get("stock") or {}).get("stockLevelStatus") != "outOfStock", p["code"])
+                if it:
+                    out.setdefault(it["id"], it)
+            if page + 1 >= (r.get("pagination") or {}).get("totalPages", 0):
                 break
     return list(out.values())
 

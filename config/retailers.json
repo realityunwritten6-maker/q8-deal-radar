@@ -84,5 +84,17 @@
     "free_over": null,
     "delivery_note": "Fee not published on a fetchable page; shown at checkout.",
     "coverage": "First 768 of ~10,000 sale items (sportswear, shoes, accessories) and all ~390 equipment items. Data from server-rendered product tiles."
+  },
+  "best": {
+    "name": "Best Al-Yousifi",
+    "name_ar": "بست اليوسفي",
+    "category": "Electronics",
+    "enabled": true,
+    "reliability": "high",
+    "site": "https://best.com.kw/",
+    "delivery_fee": null,
+    "free_over": null,
+    "delivery_note": "Fee not published on a fetchable page; shown at checkout.",
+    "coverage": "Gaming category (~930 products) from the product API behind best.com.kw. Its robots.txt asks for 10 s between requests and visits between 04:00 and 08:45 UTC only, so it runs in the morning job."
   }
 }

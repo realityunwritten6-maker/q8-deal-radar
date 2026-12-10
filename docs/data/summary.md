@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-09
+# Q8 Deal Radar · 2026-12-10
 
 ## ✅ Best genuine deals / أفضل العروض الحقيقية
 
@@ -26,11 +26,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.150 KD · 1.150 KD/kg
+- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 0.850 KD · 0.850 KD/kg
+- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
+- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.200 KD · 1.200 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
-- [Al Mutaheda Frozen Chicken Breast 500G](https://www.taw9eel.com/al-mutaheda-frozen-chicken-breast-500g.html) · taw9eel · 0.750 KD · 1.500 KD/kg
-- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.520 KD · 1.520 KD/kg
-- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 3.550 KD · 1.775 KD/kg
+- [Sadia Chicken Breast Cubes 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-cubes-750-g) · sultan · 1.190 KD · 1.587 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -53,25 +53,25 @@ _Price history is still building. A discount is compared with prices we actually
 - [BenQ TK700 4K HDR 3200L Gaming Projector](https://www.xcite.com/benq-tk700-4k-hdr-3200l-gaming-projector/p) · xcite · 259.800 KD · 0.081 KD/L
 - [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
 - [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
+- [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
 - [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
-- [NBA Bounce (PS5)](https://www.xcite.com/nba-bounce-ps5/p) · xcite · 3.900 KD
 
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [Naturehike Cooler Box 38L - Green](https://www.xcite.com/naturehike-cooler-box-38l-green/p) · xcite · 7.900 KD · 0.208 KD/L
+- [Fresh Kuwaiti Sweet Corn 1 Kg Approx 3](https://www.taw9eel.com/fresh-kuwaiti-sweet-corn-1-kg-approx-3.html) · taw9eel · 0.390 KD · 0.130 KD/kg
 - [Naturehike Lingdu 36H Outdoor Antibacterial Cooler Box, 22L - Beige](https://www.xcite.com/naturehike-lingdu-36h-outdoor-antibacterial-cooler-box-22l-beige/p) · xcite · 6.900 KD · 0.314 KD/L
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
 - [90000Mah Portable Power Station With 4 Usb Ports Car Starter And Led Bulb](https://www.taw9eel.com/90000mah-portable-power-station-with-4-usb-ports-car-starter-and-led-bulb.html) · taw9eel · 47.950 KD · 0.533 KD/L
 
-## 📰 New flyers / عروض جديدة (64)
+## 📰 New flyers / عروض جديدة (65)
 
 - [Sabsah Hypermarket – Sabsah Hypermarket – Coolest Winter (9 – 15 December 2026)](https://ads21.net/kw/sabsah-hypermarket/coolest-winter/) until 2026-12-15
-- [Salwa Co-operative Society – Salwa Co-operative Society – Vegetable & Fruit Festival (9 December 20](https://ads21.net/kw/salwa-coop/vegetable-fruit-festival-3/) until 2026-12-09
 - [Costo Supermarket – Costo Supermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival/) until 2026-12-15
 - [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals/) until 2026-12-15
 - [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals-1/) until 2026-12-15
-- [Salmiya Co-Operative Society – Salmiya Co-Operative Society – One Day Offer - Hammoud Al Nasser (9 De](https://ads21.net/kw/salmiya-co-operative-society/one-day-offer-hammoud-al-nasser-47/) until 2026-12-09
+- [The Sultan Center – The Sultan Center – Big Brands Bigger Savings (9 – 15 December 2026)](https://ads21.net/kw/the-sultan-center/big-brands-bigger-savings-3/) until 2026-12-15
+- [The Sultan Center – The Sultan Center – Great Outdoor Deals (9 – 15 December 2026)](https://ads21.net/kw/the-sultan-center/great-outdoor-deals-2/) until 2026-12-15
 - [Grand Hypermarket – Grand Hypermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/grand-hypermarket/16th-anniversary-festival/) until 2026-12-15
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mahboula Block 03 (9 – 13 December 202](https://ads21.net/kw/nesto/mega-shopping-thoofan-mahboula-block-03/) until 2026-12-13
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mahboula Block 01, Block 02 (9 – 13 De](https://ads21.net/kw/nesto/mega-shopping-thoofan-mahboula-block-01-block-02/) until 2026-12-13
@@ -104,13 +104,14 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- xcite: ok (4069)
-- blink: ok (10000)
-- sultan: ok (183)
-- iherb: ok (134)
-- taw9eel: ok (244)
+- iherb: ok (136)
+- taw9eel: ok (250)
 - sporter: ok (269)
-- sss: ok (1155)
-- flyers: ok (64)
+- xcite: ok (4070)
+- sultan: ok (297)
+- blink: ok (10000)
+- best: ok (926)
+- sss: ok (1156)
+- flyers: ok (65)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)

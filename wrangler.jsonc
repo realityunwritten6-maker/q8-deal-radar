@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers (free plan). Every request runs worker/index.js first: the Access check guards
+  // the page, the data files and /api/*. Static files come from docs/.
+  "name": "q8-deal-radar",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "assets": { "directory": "./docs", "binding": "ASSETS", "run_worker_first": true }
+}

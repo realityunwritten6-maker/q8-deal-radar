@@ -251,6 +251,9 @@ class AccessCheck(unittest.TestCase):
         self.assertFalse(ca.protected(404, ""))
         self.assertFalse(ca.protected(302, "https://evil.example/cloudflareaccess.com"))
         self.assertEqual(len([u for u in ca.urls("p") if ".p.pages.dev" in u]), 3)  # random deployment hash, branch alias, branch alias data
+        w = ca.urls("q8.me.workers.dev")
+        self.assertIn("https://q8.me.workers.dev/data/history.json", w)
+        self.assertEqual(len([u for u in w if "-q8.me.workers.dev" in u]), 2)  # preview URLs
 
 
 class NoSecretsInFrontend(unittest.TestCase):
@@ -273,6 +276,8 @@ class SecurityHeaders(unittest.TestCase):
         spec = importlib.util.spec_from_file_location("csp", path); csp = importlib.util.module_from_spec(spec); spec.loader.exec_module(csp)
         with open(os.path.join(csp.DOCS, "_headers"), encoding="utf8") as f:
             self.assertEqual(f.read(), csp.headers(), "index.html changed: run python3 scripts/csp.py")
+        with open(csp.WORKER, encoding="utf8") as f:
+            self.assertEqual(f.read(), csp.worker_module(), "run python3 scripts/csp.py")
         self.assertIn("frame-ancestors 'none'", csp.headers())
         self.assertNotIn("'unsafe-eval'", csp.headers())
 

@@ -1,8 +1,9 @@
-"""Verify that Cloudflare Access protects production AND preview/per-deployment URLs of the Pages project.
+"""Verify that Cloudflare Access protects production AND preview URLs.
 
-Usage: python scripts/check_access.py <project-name> [custom-domain]
+Usage: python scripts/check_access.py <pages-project-name | worker host like q8-deal-radar.you.workers.dev> [custom-domain]
 Passes only when every URL answers like Access does for a signed-out visitor: a redirect to
-<team>.cloudflareaccess.com, or 401/403. Any 200, 404 or other answer means the URL is not behind Access.
+<team>.cloudflareaccess.com, or 401/403. Any 200, 404 or other answer means the URL is not behind Access,
+except a 404 on a workers.dev preview URL (preview URLs switched off: nothing is served there).
 Run daily by .github/workflows/daily.yml; exit code 1 opens a security issue.
 """
 import secrets
@@ -33,6 +34,10 @@ def protected(status, location):
 
 
 def urls(project, domain=None):
+    if project.endswith(".workers.dev"):  # Worker: <name>.<account>.workers.dev; previews are <alias>-<name>.<account>.workers.dev
+        out = [f"https://{project}{p}" for p in ("/", "/data/latest.json", "/data/history.json", "/api/watchlist", "/api/prices")]
+        out += [f"https://{secrets.token_hex(4)}-{project}/", f"https://preview-{project}/data/latest.json"]
+        return out + ([f"https://{domain}/", f"https://{domain}/data/latest.json"] if domain else [])
     base = f"{project}.pages.dev"
     out = [
         f"https://{base}/",                                   # production
@@ -56,7 +61,8 @@ def main(argv):
     for u in urls(argv[1], argv[2] if len(argv) > 2 else None):
         try:
             status, loc = probe(u)
-            ok = protected(status, loc)
+            preview = u.split("/")[2].endswith("-" + argv[1])  # workers.dev preview URL, not the main host
+            ok = protected(status, loc) or (status == 404 and preview)
         except Exception as e:  # DNS failure etc. counts as not verified
             status, loc, ok = type(e).__name__, "", False
         bad += not ok

@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { verifyAccess, resetCertCache } from "../lib/access.js";
 import { cleanWatchlist, cleanPrices, codec } from "../lib/github.js";
 import { onRequest as middleware } from "../functions/_middleware.js";
+import worker from "../worker/index.js";
 
 const TEAM = "myteam.cloudflareaccess.com", AUD = "aud-tag-123";
 const env = { ACCESS_TEAM_DOMAIN: TEAM, ACCESS_AUD: AUD, ALLOWED_EMAIL: "me@example.com" };
@@ -75,4 +76,29 @@ test("manual price validation", () => {
 test("base64 codec round-trips large Arabic text", () => {
   const s = "حليب ".repeat(40000);
   assert.equal(codec.unb64(codec.b64(s)), s);
+});
+
+test("worker: login required everywhere; logged-in requests get files with security headers and reach the API", async () => {
+  const ASSETS = { fetch: async (r) => new Response("asset " + new URL(r.url).pathname) };
+  const wenv = { ...env, ASSETS, GITHUB_REPO: "o/r", GITHUB_TOKEN: "x" };
+  const get = (path, t, init = {}) => worker.fetch(req(t, init, path), wenv);
+  for (const p of ["/", "/data/latest.json", "/api/watchlist", "/api/prices"]) assert.equal((await get(p, null)).status, 401, p);
+  const t = await token();
+  const page = await get("/", t);
+  assert.equal(page.status, 200);
+  assert.match(page.headers.get("Content-Security-Policy"), /frame-ancestors 'none'/);
+  assert.equal(page.headers.get("X-Frame-Options"), "DENY");
+  assert.equal(page.headers.get("Cache-Control"), null);
+  assert.equal((await get("/data/latest.json", t)).headers.get("Cache-Control"), "no-cache");
+  const calls = [];
+  globalThis.fetch = async (u, init) => { if (String(u).includes("/certs")) return certsFetch(); calls.push(String(u)); return new Response(JSON.stringify({ sha: "s", content: codec.b64("[]") })); };
+  try {
+    const api = await get("/api/watchlist", t);
+    assert.equal(api.status, 200);
+    assert.deepEqual(await api.json(), { sha: "s", watch: [] });
+    assert.equal(api.headers.get("Cache-Control"), "no-store");
+    assert.equal(calls[0], "https://api.github.com/repos/o/r/contents/config/watchlist.json");
+    assert.equal((await get("/api/watchlist", t, { method: "DELETE", headers: { Origin: "https://q8.pages.dev", "Content-Type": "application/json" } })).status, 405);
+    assert.equal((await get("/api/nope", t)).status, 404);
+  } finally { globalThis.fetch = certsFetch; }
 });

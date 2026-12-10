@@ -133,7 +133,10 @@ Create a **fine-grained** personal access token (Settings → Developer settings
 
 This token is stored only as an encrypted Cloudflare secret. The page never sees it: the browser calls `/api/...` and the Cloudflare Function adds the token on the server. A test (`NoSecretsInFrontend`) fails the build if any token pattern, `api.github.com` or `localStorage.token` appears in `docs/`.
 
-### 3. Cloudflare Pages (5 min)
+### 3. Cloudflare (Workers or Pages)
+**Workers (current deployment, `q8-deal-radar.<account>.workers.dev`):** `wrangler.jsonc` makes Cloudflare run `worker/index.js` before every request. It applies the same Access check as the Pages middleware to the page, the data files and `/api/*`, and answers 401 until Access is configured. Preview URLs are switched off (`preview_urls: false`). Set the variables below under the Worker's Settings → Variables and Secrets. `keep_vars` stops deploys from wiping them. For the daily outside-in check, set `PAGES_PROJECT` to the full workers.dev host.
+
+**Pages (alternative):**
 1. Go to dash.cloudflare.com → Workers & Pages → Create → Pages → **Connect to Git** and choose the repository.
 2. Framework preset: **None**. Build command: *(empty)*. Build output directory: **`docs`**. The `functions/` folder at the repo root is picked up automatically.
 3. Under Settings → Variables and Secrets, for **both Production and Preview**:
@@ -242,7 +245,7 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 | `radar/run.py` | Full run (`python -m radar.run`) or watch run (`--watch`) |
 | `config/*.json` | Retailers, interests, watchlist, manual coupons |
 | `docs/` | The dashboard (static PWA) and `data/` |
-| `functions/`, `lib/` | Cloudflare Pages Functions: Access check on every path (fails closed), watchlist and price saving, run buttons |
+| `wrangler.jsonc`, `worker/`, `functions/`, `lib/` | Cloudflare Worker entry + Pages Functions: Access check on every path (fails closed), watchlist and price saving, run buttons |
 | `.github/workflows/daily.yml`, `watch.yml` | Schedules |
 | `scripts/check_access.py` | Access exposure check |
 | `scripts/csp.py` | Writes `docs/_headers` (Content-Security-Policy and other security headers). Re-run after editing `index.html`; a test fails otherwise. |

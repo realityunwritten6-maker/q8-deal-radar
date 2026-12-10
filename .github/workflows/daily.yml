@@ -72,7 +72,7 @@ jobs:
           gh label create deal-alert --color b3261e --force >/dev/null 2>&1 || true
           gh issue create --title "🚨 Deal alert · $(TZ=Asia/Kuwait date '+%F %H:%M')" --label deal-alert --body-file docs/data/alert.md
           if [ -n "$NTFY_TOPIC" ]; then curl -fsS -H "Title: Q8 Deal Radar alert" -H "Priority: high" --data-binary @docs/data/alert.md "https://ntfy.sh/$NTFY_TOPIC" >/dev/null || echo "ntfy failed"; fi
-      - name: Verify Cloudflare Access protects production and previews
+      - name: Verify the login protects production and previews
         if: vars.PAGES_PROJECT != ''
         env:
           GH_TOKEN: ${{ github.token }}
@@ -80,7 +80,7 @@ jobs:
           if ! python scripts/check_access.py "${{ vars.PAGES_PROJECT }}" ${{ vars.CUSTOM_DOMAIN }} > access.txt 2>&1; then
             cat access.txt
             gh label create security --color b3261e --force >/dev/null 2>&1 || true
-            gh issue create --title "⚠️ Dashboard reachable without Cloudflare Access" --label security --body-file access.txt
+            gh issue create --title "⚠️ Dashboard reachable without login" --label security --body-file access.txt
             exit 1
           fi
           cat access.txt

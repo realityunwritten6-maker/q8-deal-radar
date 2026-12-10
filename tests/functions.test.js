@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { verifyAccess, resetCertCache } from "../lib/access.js";
 import { cleanWatchlist, cleanPrices, codec } from "../lib/github.js";
-import { onRequest as middleware } from "../functions/api/_middleware.js";
+import { onRequest as middleware } from "../functions/_middleware.js";
 
 const TEAM = "myteam.cloudflareaccess.com", AUD = "aud-tag-123";
 const env = { ACCESS_TEAM_DOMAIN: TEAM, ACCESS_AUD: AUD, ALLOWED_EMAIL: "me@example.com" };
@@ -20,7 +20,7 @@ async function token(claims = {}, key = privateKey) {
   const sig = Buffer.from(await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(h + "." + p))).toString("base64url");
   return `${h}.${p}.${sig}`;
 }
-const req = (t, init = {}) => new Request("https://q8.pages.dev/api/watchlist", { ...init, headers: { ...(t ? { "Cf-Access-Jwt-Assertion": t } : {}), ...(init.headers || {}) } });
+const req = (t, init = {}, path = "/api/watchlist") => new Request("https://q8.pages.dev" + path, { ...init, headers: { ...(t ? { "Cf-Access-Jwt-Assertion": t } : {}), ...(init.headers || {}) } });
 
 test("valid Access token accepted", async () => {
   resetCertCache();
@@ -47,6 +47,10 @@ test("middleware: 401 without token, 403 for cross-site write, passes same-origi
   const ok = await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://q8.pages.dev", "Content-Type": "application/json" } })));
   assert.equal(ok.status, 200);
   assert.equal(ok.headers.get("Cache-Control"), "no-store");
+  for (const p of ["/", "/index.html", "/data/latest.json", "/data/history.json", "/manifest.webmanifest"]) {
+    assert.equal((await middleware(ctx(req(null, {}, p)))).status, 401, p);  // static files fail closed too
+    assert.equal((await middleware(ctx(req(await token(), {}, p)))).status, 200, p);
+  }
 });
 
 test("watchlist validation", () => {

@@ -117,7 +117,7 @@ To test: open the Actions tab, then **Watchlist check**, then **Run workflow**, 
 
 ## Deploy (free: GitHub + Cloudflare)
 
-Cost: €0. GitHub Actions on a private repo uses about 450-550 of the 2,000 free minutes a month (the full daily run takes about 3 minutes and starts at 07:17 Kuwait time; a backup check at 09:47 costs under a minute when the first run succeeded). Cloudflare Pages uses about 210 of 500 free builds a month. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
+Cost: €0. GitHub Actions on a private repo uses about 450-550 of the 2,000 free minutes a month (the full daily run takes about 3 minutes and starts at 07:17 Kuwait time; a backup check at 09:47 costs under a minute when the first run succeeded). Cloudflare Pages uses about 210 of 500 free builds a month. Every request, static files included, passes through a Pages Function that checks your Access token: a heavy day is a few hundred of the 100,000 free daily Function requests. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
 
 ### 1. GitHub (5 min)
 1. Create a **private** repository, for example `q8-deal-radar`, with no README.
@@ -242,7 +242,7 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 | `radar/run.py` | Full run (`python -m radar.run`) or watch run (`--watch`) |
 | `config/*.json` | Retailers, interests, watchlist, manual coupons |
 | `docs/` | The dashboard (static PWA) and `data/` |
-| `functions/api/`, `lib/` | Cloudflare Pages Functions: Access check, watchlist and price saving, run buttons |
+| `functions/`, `lib/` | Cloudflare Pages Functions: Access check on every path (fails closed), watchlist and price saving, run buttons |
 | `.github/workflows/daily.yml`, `watch.yml` | Schedules |
 | `scripts/check_access.py` | Access exposure check |
 | `scripts/csp.py` | Writes `docs/_headers` (Content-Security-Policy and other security headers). Re-run after editing `index.html`; a test fails otherwise. |

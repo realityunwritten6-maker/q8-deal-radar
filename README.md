@@ -160,7 +160,7 @@ The "Enable access policy" toggle in Pages covers **preview deployments only**. 
 3. Policy: **Allow**, Include → **Emails** → your email. Under Login methods, use **One-time PIN**, which is free and needs no setup.
 4. Copy the **Application Audience (AUD) tag** into the `ACCESS_AUD` variable.
 
-Defence in depth: even if Access were misconfigured, every `/api/*` call independently checks the Access JWT. It checks the signature against your team's public keys, plus the issuer, audience, expiry and email. With no valid token it returns 401, and it refuses cross-site writes.
+Defence in depth: even if Access were misconfigured, every request (the page, `data/*.json` and `/api/*`) independently checks the Access JWT, so the site answers 401 until Access is set up. It checks the signature against your team's public keys, plus the issuer, audience, expiry and email. With no valid token it returns 401, and it refuses cross-site writes.
 
 ### 5. Verify that it is really protected
 ```

@@ -3,10 +3,10 @@ export default [
  [
   "/*",
   {
-   "Content-Security-Policy": "default-src 'self'; script-src 'self' 'sha256-EH3SJvqFjfvgAbkzvz7g11V17VBFgGP72xAnoq4brpI=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+   "Content-Security-Policy": "default-src 'self'; script-src 'self' 'sha256-UJQ4wCuTi6J0AoMk4tVUAifZwdTgy+C+rkWG22BqGdE=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
    "X-Content-Type-Options": "nosniff",
    "X-Frame-Options": "DENY",
-   "Referrer-Policy": "no-referrer",
+   "Referrer-Policy": "same-origin",
    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
    "Strict-Transport-Security": "max-age=31536000",
    "Cross-Origin-Opener-Policy": "same-origin"

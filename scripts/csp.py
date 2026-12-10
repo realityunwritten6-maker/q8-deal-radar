@@ -17,7 +17,7 @@ def headers():
             f"  Content-Security-Policy: {csp}\n"
             "  X-Content-Type-Options: nosniff\n"
             "  X-Frame-Options: DENY\n"
-            "  Referrer-Policy: no-referrer\n"
+            "  Referrer-Policy: same-origin\n"
             "  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()\n"
             "  Strict-Transport-Security: max-age=31536000\n"
             "  Cross-Origin-Opener-Policy: same-origin\n"

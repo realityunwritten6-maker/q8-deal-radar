@@ -1,5 +1,5 @@
 {
-  // Cloudflare Workers (free plan). Every request runs worker/index.js first: the Access check guards
+  // Cloudflare Workers (free plan). Every request runs worker/index.js first: password login guards
   // the page, the data files and /api/*. Static files come from docs/.
   "name": "q8-deal-radar",
   "main": "worker/index.js",
@@ -7,5 +7,8 @@
   "workers_dev": true,
   "preview_urls": false,
   "keep_vars": true,
-  "assets": { "directory": "./docs", "binding": "ASSETS", "run_worker_first": true }
+  "assets": { "directory": "./docs", "binding": "ASSETS", "run_worker_first": true },
+  // Counts failed logins (brute-force protection). SQLite-backed Durable Objects are on the Workers Free plan.
+  "durable_objects": { "bindings": [{ "name": "LOGIN_GUARD", "class_name": "LoginGuard" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LoginGuard"] }]
 }

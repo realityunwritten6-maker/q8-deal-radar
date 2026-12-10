@@ -1,57 +1,120 @@
-// Tests for the Cloudflare Pages Functions (run: node --test tests/functions.test.js). No dependencies.
+// Tests for the Worker's login, session guard and API functions (run: node --test tests/functions.test.js). No dependencies.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { verifyAccess, resetCertCache } from "../lib/access.js";
 import { cleanWatchlist, cleanPrices, codec } from "../lib/github.js";
 import { onRequest as middleware } from "../functions/_middleware.js";
+import { checkPassword, configured, LIMITS, LoginGuard, makeHash, makeSession, validSession, COOKIE } from "../lib/auth.js";
 import worker from "../worker/index.js";
 
-const TEAM = "myteam.cloudflareaccess.com", AUD = "aud-tag-123";
-const env = { ACCESS_TEAM_DOMAIN: TEAM, ACCESS_AUD: AUD, ALLOWED_EMAIL: "me@example.com" };
-const enc = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
-const { publicKey, privateKey } = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
-const other = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
-const jwk = { ...(await crypto.subtle.exportKey("jwk", publicKey)), kid: "k1" };
-const certsFetch = async () => new Response(JSON.stringify({ keys: [jwk] }));
-globalThis.fetch = certsFetch;
+const PASSWORD = "correct horse battery staple";
+const HASH = await makeHash(PASSWORD);
+const env = { AUTH_PASSWORD_HASH: HASH, SESSION_SECRET: "s".repeat(40) };
+const ORIGIN = "https://q8.example.workers.dev";
+const req = (cookie, init = {}, path = "/api/watchlist") => new Request(ORIGIN + path, { ...init, headers: { ...(cookie ? { Cookie: `${COOKIE}=${cookie}` } : {}), ...(init.headers || {}) } });
 
-async function token(claims = {}, key = privateKey) {
-  const now = Math.floor(Date.now() / 1000);
-  const h = enc({ alg: "RS256", kid: "k1" }), p = enc({ aud: [AUD], iss: `https://${TEAM}`, email: "me@example.com", exp: now + 600, iat: now, ...claims });
-  const sig = Buffer.from(await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(h + "." + p))).toString("base64url");
-  return `${h}.${p}.${sig}`;
+// In-memory stand-in for the Durable Object binding.
+function guardBinding() {
+  const store = new Map(), obj = new LoginGuard({ storage: { get: async (k) => store.get(k), put: async (k, v) => store.set(k, v), delete: async (k) => store.delete(k) } });
+  return { idFromName: () => "id", get: () => ({ fetch: (url, init) => obj.fetch(new Request(url, init)) }) };
 }
-const req = (t, init = {}, path = "/api/watchlist") => new Request("https://q8.pages.dev" + path, { ...init, headers: { ...(t ? { "Cf-Access-Jwt-Assertion": t } : {}), ...(init.headers || {}) } });
+const ASSETS = { fetch: async (r) => new Response("asset " + new URL(r.url).pathname) };
+const wenv = () => ({ ...env, ASSETS, LOGIN_GUARD: guardBinding(), GITHUB_REPO: "o/r", GITHUB_TOKEN: "x" });
+const loginReq = (password, ip = "1.1.1.1", origin = ORIGIN) => new Request(ORIGIN + "/login", { method: "POST", body: new URLSearchParams({ password }), headers: { Origin: origin, "Content-Type": "application/x-www-form-urlencoded", "CF-Connecting-IP": ip } });
 
-test("valid Access token accepted", async () => {
-  resetCertCache();
-  assert.equal((await verifyAccess(req(await token()), env, certsFetch)).email, "me@example.com");
+test("password hash and session signing", async () => {
+  assert.ok(configured(env));
+  assert.equal(await checkPassword(PASSWORD, env), true);
+  for (const bad of ["", "correct horse battery stapl", null, undefined, "x".repeat(2000)]) assert.equal(await checkPassword(bad, env), false);
+  const s = await makeSession(env);
+  assert.equal(await validSession(req(s), env), true);
+  assert.equal(await validSession(req(s.slice(0, -2) + "AA"), env), false);                        // forged signature
+  assert.equal(await validSession(req(s), { ...env, SESSION_SECRET: "t".repeat(40) }), false);       // rotated secret
+  assert.equal(await validSession(req(s), { ...env, AUTH_PASSWORD_HASH: await makeHash("another long password") }), false); // password changed
+  assert.equal(await validSession(req(s), env, Date.now() + 31 * 86400e3), false);                  // expired after 30 days
+  assert.equal(await validSession(req(await makeSession(env, 0)), env), false);
 });
 
-test("missing, forged, expired, wrong audience, wrong issuer, wrong email are rejected", async () => {
-  for (const t of [null, await token({}, other.privateKey), await token({ exp: 1 }), await token({ aud: ["x"] }), await token({ iss: "https://evil.cloudflareaccess.com" }), await token({ email: "x@y.z" }), "a.b.c"]) {
-    assert.equal(await verifyAccess(req(t), env, certsFetch), null);
+test("misconfiguration fails closed", async () => {
+  for (const bad of [{}, { AUTH_PASSWORD_HASH: HASH }, { SESSION_SECRET: "s".repeat(40) }, { ...env, SESSION_SECRET: "short" },
+    { ...env, AUTH_PASSWORD_HASH: "plaintext-password" }, { ...env, AUTH_PASSWORD_HASH: HASH.replace("100000", "1000") }]) {
+    assert.equal(configured(bad), false);
+    const e = { ...wenv(), ...bad, ...(bad.AUTH_PASSWORD_HASH ? {} : { AUTH_PASSWORD_HASH: undefined }), ...(bad.SESSION_SECRET ? {} : { SESSION_SECRET: undefined }) };
+    for (const p of ["/", "/data/latest.json", "/api/watchlist"]) assert.equal((await worker.fetch(req(null, {}, p), e)).status, 503, p);
+    assert.equal((await worker.fetch(loginReq(PASSWORD), e)).status, 503);
+  }
+  const noGuard = { ...wenv(), LOGIN_GUARD: undefined };
+  assert.equal((await worker.fetch(loginReq(PASSWORD), noGuard)).status, 429); // no limiter: no login
+});
+
+test("every protected route refuses requests without a valid session", async () => {
+  const e = wenv(), forged = (await makeSession(env)).slice(0, -2) + "AA";
+  const paths = ["/", "/index.html", "/data/latest.json", "/data/history.json", "/manifest.webmanifest", "/sw.js", "/receipt.js",
+    "/vendor/tesseract/worker.min.js", "/vendor/tesseract/eng.traineddata.gz", "/icons/icon-192.png", "/_headers", "/nope",
+    "/api/watchlist", "/api/prices", "/api/run", "/api/nope"];
+  for (const p of paths) for (const cookie of [null, forged, "garbage"]) {
+    for (const method of ["GET", "HEAD", "POST", "PUT", "DELETE"]) {
+      const r = await worker.fetch(req(cookie, { method, headers: { Origin: ORIGIN, "Content-Type": "application/json" } }, p), e);
+      assert.ok([401, 403].includes(r.status), `${method} ${p} ${cookie} -> ${r.status}`);
+    }
+    const nav = await worker.fetch(req(cookie, { headers: { "Sec-Fetch-Mode": "navigate" } }, p), e);
+    assert.equal(nav.status, 302, p);
+    assert.equal(nav.headers.get("Location"), "/login");
   }
 });
 
-test("missing configuration fails closed", async () => {
-  assert.equal(await verifyAccess(req(await token()), {}, certsFetch), null);
+test("login: wrong password, cross-site post, rate limit, then a working session", async () => {
+  const e = wenv();
+  assert.equal((await worker.fetch(new Request(ORIGIN + "/login"), e)).status, 200);
+  assert.equal((await worker.fetch(loginReq(PASSWORD, "9.9.9.9", "https://evil.example"), e)).status, 403);
+  for (let i = 0; i < LIMITS.perIp; i++) assert.equal((await worker.fetch(loginReq("wrong password", "2.2.2.2"), e)).status, 401);
+  const locked = await worker.fetch(loginReq(PASSWORD, "2.2.2.2"), e);                // even the right password is refused while locked
+  assert.equal(locked.status, 429);
+  assert.ok(+locked.headers.get("Retry-After") > 0);
+  const ok = await worker.fetch(loginReq(PASSWORD, "3.3.3.3"), e);                   // other IPs are not affected
+  assert.equal(ok.status, 303);
+  const cookie = ok.headers.get("Set-Cookie");
+  assert.match(cookie, new RegExp(`^${COOKIE}=v1\\.`));
+  for (const flag of ["Secure", "HttpOnly", "SameSite=Lax", "Path=/"]) assert.ok(cookie.includes(flag), flag);
+  const value = cookie.split(";")[0].split("=")[1];
+  const page = await worker.fetch(req(value, {}, "/"), e);
+  assert.equal(page.status, 200);
+  assert.match(page.headers.get("Content-Security-Policy"), /frame-ancestors 'none'/);
+  assert.equal(page.headers.get("X-Frame-Options"), "DENY");
+  assert.equal((await worker.fetch(req(value, {}, "/data/latest.json"), e)).headers.get("Cache-Control"), "private, no-cache");
+  const out = await worker.fetch(new Request(ORIGIN + "/logout", { method: "POST", headers: { Origin: ORIGIN, Cookie: `${COOKIE}=${value}` } }), e);
+  assert.equal(out.status, 303);
+  assert.match(out.headers.get("Set-Cookie"), /Max-Age=0/);
+  assert.equal((await worker.fetch(new Request(ORIGIN + "/logout", { method: "POST", headers: { Origin: "https://evil.example" } }), e)).status, 405);
 });
 
-test("middleware: 401 without token, 403 for cross-site write, passes same-origin JSON write", async () => {
-  const next = async () => new Response("ok");
-  const ctx = (r) => ({ request: r, env, data: {}, next });
-  assert.equal((await middleware(ctx(req(null)))).status, 401);
-  const t = await token();
-  assert.equal((await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://evil.example", "Content-Type": "application/json" } })))).status, 403);
-  assert.equal((await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://q8.pages.dev", "Content-Type": "text/plain" } })))).status, 403);
-  const ok = await middleware(ctx(req(t, { method: "PUT", headers: { Origin: "https://q8.pages.dev", "Content-Type": "application/json" } })));
-  assert.equal(ok.status, 200);
-  assert.equal(ok.headers.get("Cache-Control"), "no-store");
-  for (const p of ["/", "/index.html", "/data/latest.json", "/data/history.json", "/manifest.webmanifest"]) {
-    assert.equal((await middleware(ctx(req(null, {}, p)))).status, 401, p);  // static files fail closed too
-    assert.equal((await middleware(ctx(req(await token(), {}, p)))).status, 200, p);
-  }
+test("global limit stops distributed guessing", async () => {
+  const e = wenv();
+  for (let i = 0; i < LIMITS.global; i++) await worker.fetch(loginReq("wrong password", `10.0.${i}.1`), e);
+  assert.equal((await worker.fetch(loginReq(PASSWORD, "4.4.4.4"), e)).status, 429);
+});
+
+test("signed in: API reaches GitHub, cross-site writes refused", async () => {
+  const e = wenv(), s = await makeSession(env), calls = [], real = globalThis.fetch;
+  globalThis.fetch = async (u) => { calls.push(String(u)); return new Response(JSON.stringify({ sha: "s", content: codec.b64("[]") })); };
+  try {
+    const api = await worker.fetch(req(s), e);
+    assert.equal(api.status, 200);
+    assert.deepEqual(await api.json(), { sha: "s", watch: [] });
+    assert.equal(api.headers.get("Cache-Control"), "no-store");
+    assert.equal(calls[0], "https://api.github.com/repos/o/r/contents/config/watchlist.json");
+    assert.equal((await worker.fetch(req(s, { method: "PUT", headers: { Origin: "https://evil.example", "Content-Type": "application/json" } }), e)).status, 403);
+    assert.equal((await worker.fetch(req(s, { method: "PUT", headers: { Origin: ORIGIN, "Content-Type": "text/plain" } }), e)).status, 403);
+    assert.equal((await worker.fetch(req(s, { method: "DELETE", headers: { Origin: ORIGIN, "Content-Type": "application/json" } }), e)).status, 405);
+    assert.equal((await worker.fetch(req(s, {}, "/api/nope"), e)).status, 404);
+  } finally { globalThis.fetch = real; }
+});
+
+test("setup page computes the hash in the browser and never posts the password", async () => {
+  const r = await worker.fetch(new Request(ORIGIN + "/setup"), wenv());
+  const html = await r.text();
+  assert.equal(r.status, 200);
+  assert.ok(!/<form[^>]*action=/.test(html) && !/fetch\(/.test(html), "setup page must not send anything");
+  assert.match(r.headers.get("Content-Security-Policy"), /script-src 'nonce-/);
 });
 
 test("watchlist validation", () => {
@@ -78,27 +141,3 @@ test("base64 codec round-trips large Arabic text", () => {
   assert.equal(codec.unb64(codec.b64(s)), s);
 });
 
-test("worker: login required everywhere; logged-in requests get files with security headers and reach the API", async () => {
-  const ASSETS = { fetch: async (r) => new Response("asset " + new URL(r.url).pathname) };
-  const wenv = { ...env, ASSETS, GITHUB_REPO: "o/r", GITHUB_TOKEN: "x" };
-  const get = (path, t, init = {}) => worker.fetch(req(t, init, path), wenv);
-  for (const p of ["/", "/data/latest.json", "/api/watchlist", "/api/prices"]) assert.equal((await get(p, null)).status, 401, p);
-  const t = await token();
-  const page = await get("/", t);
-  assert.equal(page.status, 200);
-  assert.match(page.headers.get("Content-Security-Policy"), /frame-ancestors 'none'/);
-  assert.equal(page.headers.get("X-Frame-Options"), "DENY");
-  assert.equal(page.headers.get("Cache-Control"), null);
-  assert.equal((await get("/data/latest.json", t)).headers.get("Cache-Control"), "no-cache");
-  const calls = [];
-  globalThis.fetch = async (u, init) => { if (String(u).includes("/certs")) return certsFetch(); calls.push(String(u)); return new Response(JSON.stringify({ sha: "s", content: codec.b64("[]") })); };
-  try {
-    const api = await get("/api/watchlist", t);
-    assert.equal(api.status, 200);
-    assert.deepEqual(await api.json(), { sha: "s", watch: [] });
-    assert.equal(api.headers.get("Cache-Control"), "no-store");
-    assert.equal(calls[0], "https://api.github.com/repos/o/r/contents/config/watchlist.json");
-    assert.equal((await get("/api/watchlist", t, { method: "DELETE", headers: { Origin: "https://q8.pages.dev", "Content-Type": "application/json" } })).status, 405);
-    assert.equal((await get("/api/nope", t)).status, 404);
-  } finally { globalThis.fetch = certsFetch; }
-});

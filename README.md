@@ -1,6 +1,6 @@
 # Q8 Deal Radar · رادار عروض الكويت
 
-A private, personal deal tracker for Kuwait. A GitHub Actions job checks permitted public retailer pages each morning and your watchlist every 4 hours. It keeps price history and judges whether each discount is genuine. The results go to a dashboard that you can install on your phone, protected by Cloudflare Access. Everything runs on free tiers.
+A private, personal deal tracker for Kuwait. A GitHub Actions job checks permitted public retailer pages each morning and your watchlist every 4 hours. It keeps price history and judges whether each discount is genuine. The results go to a dashboard that you can install on your phone, protected by its own password login. Everything runs on free tiers.
 
 ## What is tracked, and how reliable it is (live run 2026-12-10, 05:14 UTC)
 
@@ -56,7 +56,7 @@ How this app stays on the right side of it:
 | Prohibited by the decision | What this app does |
 |---|---|
 | Selling online or via delivery/takeout platforms | Sells nothing and has no cart, ordering or delivery links for energy drinks. Energy-drink cards say "18+, in store only". |
-| Advertising, promoting or marketing on an electronic platform | Nothing is published. The dashboard is behind Cloudflare Access for your email only, so it is your own price notebook, not a public deal site. |
+| Advertising, promoting or marketing on an electronic platform | Nothing is published. The dashboard is behind your own password login, so it is your own price notebook, not a public deal site. |
 | Sponsorship | None. |
 
 Keep it that way: **do not make the dashboard public, share energy-drink deals in groups or channels, or post them on social media**, because that could count as indirect promotion. This is a reading of press reports, not legal advice, and I could not find the full text in the Official Gazette (Kuwait Al-Youm). The two reports also word the definition slightly differently ("non-alcoholic, non-carbonated" vs "non-alcoholic or non-carbonated"). If you need certainty, ask the Ministry's consumer protection department.
@@ -117,7 +117,7 @@ To test: open the Actions tab, then **Watchlist check**, then **Run workflow**, 
 
 ## Deploy (free: GitHub + Cloudflare)
 
-Cost: €0. GitHub Actions on a private repo uses about 450-550 of the 2,000 free minutes a month (the full daily run takes about 3 minutes and starts at 07:17 Kuwait time; a backup check at 09:47 costs under a minute when the first run succeeded). Cloudflare Pages uses about 210 of 500 free builds a month. Every request, static files included, passes through a Pages Function that checks your Access token: a heavy day is a few hundred of the 100,000 free daily Function requests. Cloudflare Zero Trust is free for up to 50 users. Cloudflare may ask for a payment card when you activate the $0 Zero Trust plan; you are not charged. I could not verify this from here.
+Cost: €0. GitHub Actions on a private repo uses about 450-550 of the 2,000 free minutes a month (the full daily run takes about 3 minutes and starts at 07:17 Kuwait time; a backup check at 09:47 costs under a minute when the first run succeeded). Cloudflare Workers Free: every request, static files included, runs the Worker's login check; a heavy day is a few hundred of the 100,000 free daily requests, and the login limiter uses the free SQLite Durable Objects. No Zero Trust, no payment details.
 
 ### 1. GitHub (5 min)
 1. Create a **private** repository, for example `q8-deal-radar`, with no README.
@@ -134,7 +134,7 @@ Create a **fine-grained** personal access token (Settings → Developer settings
 This token is stored only as an encrypted Cloudflare secret. The page never sees it: the browser calls `/api/...` and the Cloudflare Function adds the token on the server. A test (`NoSecretsInFrontend`) fails the build if any token pattern, `api.github.com` or `localStorage.token` appears in `docs/`.
 
 ### 3. Cloudflare (Workers or Pages)
-**Workers (current deployment, `q8-deal-radar.<account>.workers.dev`):** `wrangler.jsonc` makes Cloudflare run `worker/index.js` before every request. It applies the same Access check as the Pages middleware to the page, the data files and `/api/*`, and answers 401 until Access is configured. Preview URLs are switched off (`preview_urls: false`). Set the variables below under the Worker's Settings → Variables and Secrets. `keep_vars` stops deploys from wiping them. For the daily outside-in check, set `PAGES_PROJECT` to the full workers.dev host.
+**Workers (current deployment, `q8-deal-radar.<account>.workers.dev`):** `wrangler.jsonc` makes Cloudflare run `worker/index.js` before every request. It applies the same session check as the Pages middleware to the page, the data files and `/api/*`, and fails closed until the login secrets exist. Preview URLs are switched off (`preview_urls: false`). Set the variables below under the Worker's Settings → Variables and Secrets. `keep_vars` stops deploys from wiping them. For the daily outside-in check, set `PAGES_PROJECT` to the full workers.dev host.
 
 **Pages (alternative):**
 1. Go to dash.cloudflare.com → Workers & Pages → Create → Pages → **Connect to Git** and choose the repository.
@@ -146,24 +146,23 @@ This token is stored only as an encrypted Cloudflare secret. The page never sees
 | `GITHUB_TOKEN` | **Secret** | the token from step 2 |
 | `GITHUB_REPO` | Text | `YOU/q8-deal-radar` |
 | `GITHUB_BRANCH` | Text | `main` |
-| `ACCESS_TEAM_DOMAIN` | Text | `yourteam.cloudflareaccess.com` |
-| `ACCESS_AUD` | Text | the Application Audience (AUD) tag from step 4 |
 | `ALLOWED_EMAIL` | Text | your email |
 
 4. Redeploy so the variables take effect.
 
-### 4. Cloudflare Access: protect production **and** previews (5 min)
-The "Enable access policy" toggle in Pages covers **preview deployments only**. You also need to protect production:
+### 4. Password login (free, no Cloudflare Access or payment details)
+The Worker has its own single-user login. Nothing is served without it: the page, `data/*.json`, the receipt scanner files and `/api/*` all answer 401 (or redirect to `/login`), and everything answers 503 if the login is not configured.
 
-1. In Zero Trust → Access → Applications, choose **Add an application → Self-hosted**.
-2. Add **two** public hostnames to the same application:
-   - `q8-deal-radar.pages.dev` (production)
-   - `*.q8-deal-radar.pages.dev` (every preview and branch URL)
-   - plus your custom domain, if you add one.
-3. Policy: **Allow**, Include → **Emails** → your email. Under Login methods, use **One-time PIN**, which is free and needs no setup.
-4. Copy the **Application Audience (AUD) tag** into the `ACCESS_AUD` variable.
+1. Open `https://<your worker>.workers.dev/setup`. The page runs entirely in your browser and never sends the password anywhere. Enter a passphrase of 14+ characters twice. It shows two values.
+2. In Cloudflare → Workers & Pages → your Worker → Settings → Variables and Secrets, add both as type **Secret**:
+   - `AUTH_PASSWORD_HASH`: PBKDF2-SHA256 (100,000 iterations) with a random salt.
+   - `SESSION_SECRET`: a random key that signs the session cookie.
+3. Log in at `/login`. The session cookie is `__Host-`, `Secure`, `HttpOnly` and `SameSite=Lax`, and lasts 30 days.
 
-Defence in depth: even if Access were misconfigured, every request (the page, `data/*.json` and `/api/*`) independently checks the Access JWT, so the site answers 401 until Access is set up. It checks the signature against your team's public keys, plus the issuer, audience, expiry and email. With no valid token it returns 401, and it refuses cross-site writes.
+- **Brute-force protection:** after 5 wrong passwords from one IP in 15 minutes, that IP is locked for 15 minutes. After 20 wrong passwords from anywhere in an hour, all new logins are paused for up to an hour; devices already logged in are not affected. The failure counter is a SQLite-backed Durable Object, which the Workers Free plan includes. If it is missing, login is refused.
+- **Change the password:** run `/setup` again and replace `AUTH_PASSWORD_HASH`. Every device is logged out, because sessions are bound to the hash.
+- **Log out everywhere:** replace `SESSION_SECRET`.
+- **Log out:** the header button clears the cookie and the browser's HTTP cache.
 
 ### 5. Verify that it is really protected
 ```
@@ -171,12 +170,12 @@ python3 scripts/check_access.py q8-deal-radar            # plus your custom doma
 ```
 This script requests production, `data/latest.json`, `/api/watchlist`, a random preview subdomain and a branch alias, without logging in. Every one must answer with a redirect to `cloudflareaccess.com` or a 401/403. If any URL is open, it exits with code 1.
 
-The site also sends security headers from `docs/_headers`: a Content-Security-Policy that allows only this site's own scripts (the inline script is pinned by hash) plus WebAssembly for the receipt scanner, `frame-ancestors 'none'`, `nosniff`, `no-referrer` (retailer sites never learn your dashboard URL), HSTS and a locked-down Permissions-Policy. After logging in, open the browser's developer tools → Network → the page → Response headers to see them.
+The site also sends security headers from `docs/_headers`: a Content-Security-Policy that allows only this site's own scripts (the inline script is pinned by hash) plus WebAssembly for the receipt scanner, `frame-ancestors 'none'`, `nosniff`, `Referrer-Policy: same-origin` (retailer sites never learn your dashboard URL; same-origin form posts keep their Origin header for the CSRF check), HSTS and a locked-down Permissions-Policy. After logging in, open the browser's developer tools → Network → the page → Response headers to see them.
 
 To run this check automatically every day, set the repository variable `PAGES_PROJECT` (Settings → Secrets and variables → Actions → Variables) to `q8-deal-radar`. The daily job then opens a `security` issue if anything becomes reachable without login.
 
 ### 6. Install on your Samsung
-Open the `pages.dev` URL in **Samsung Internet** or **Chrome** and log in with the emailed PIN. Then use menu → **Add page to → Home screen** (Samsung Internet) or **Install app** (Chrome), or tap the **Install app** button in the header when it appears. The app opens full-screen. It keeps the last data for offline use and shows a banner when that data is cached or older than 30 hours. When your Access session expires, opening the app sends you to the login page again.
+Open the `workers.dev` URL in **Samsung Internet** or **Chrome** and log in with your password. Then use menu → **Add page to → Home screen** (Samsung Internet) or **Install app** (Chrome), or tap the **Install app** button in the header when it appears. The app opens full-screen. It keeps the last data for offline use and shows a banner when that data is cached or older than 30 hours. When your 30-day session expires, opening the app sends you to the login page again.
 
 ## My prices: in-store prices and receipts
 
@@ -184,7 +183,7 @@ The **My prices** tab records prices from physical shops and co-ops, which no we
 
 - **Type one in:** product with size, store, price, optional was-price, date and note.
 - **Scan a receipt:** take a photo; text recognition runs **on your phone** with Tesseract.js (Apache-2.0), served from this site (`docs/vendor/tesseract/`, about 4.8 MB downloaded once, only when you first scan). The photo never leaves the phone. Each line it finds is shown with a tick box and editable name and price. Nothing is saved until you press **Save selected**. Tick "Receipt has Arabic names" for bilingual receipts.
-- Entries are saved to `config/manual_prices.json` in your private repo by the `/api/prices` function (the same Access-protected, server-side token as the watchlist). The next watch run (started automatically by that commit) adds them to the price history, so the same verdicts and charts apply.
+- Entries are saved to `config/manual_prices.json` in your private repo by the `/api/prices` function (the same login-protected, server-side token as the watchlist). The next watch run (started automatically by that commit) adds them to the price history, so the same verdicts and charts apply.
 - If the server function is not set up, entries stay on that phone only, and the tab says so.
 
 Measured on a synthetic Kuwaiti co-op receipt (8 items): 7/8 prices and names correct, total line correctly ignored, date read; 0.8 s English-only, 1.5-2.3 s with Arabic, 150-180 MB memory. A receipt that is crumpled, curved or poorly lit will do worse, which is why every line is shown for review.
@@ -245,9 +244,9 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 | `radar/run.py` | Full run (`python -m radar.run`) or watch run (`--watch`) |
 | `config/*.json` | Retailers, interests, watchlist, manual coupons |
 | `docs/` | The dashboard (static PWA) and `data/` |
-| `wrangler.jsonc`, `worker/`, `functions/`, `lib/` | Cloudflare Worker entry + Pages Functions: Access check on every path (fails closed), watchlist and price saving, run buttons |
+| `wrangler.jsonc`, `worker/`, `functions/`, `lib/` | Cloudflare Worker entry + Pages Functions: password login and session check on every path (fails closed), watchlist and price saving, run buttons |
 | `.github/workflows/daily.yml`, `watch.yml` | Schedules |
-| `scripts/check_access.py` | Access exposure check |
+| `scripts/check_access.py` | Outside-in check that every URL needs the login |
 | `scripts/csp.py` | Writes `docs/_headers` (Content-Security-Policy and other security headers). Re-run after editing `index.html`; a test fails otherwise. |
 | `docs/receipt.js`, `docs/vendor/tesseract/` | On-device receipt scanning |
 | `config/manual_prices.json` | Your in-store prices (written from the My prices tab) |

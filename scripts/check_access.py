@@ -1,8 +1,8 @@
-"""Verify that Cloudflare Access protects production AND preview URLs.
+"""Verify that the site's login protects production AND preview URLs.
 
 Usage: python scripts/check_access.py <pages-project-name | worker host like q8-deal-radar.you.workers.dev> [custom-domain]
-Passes only when every URL answers like Access does for a signed-out visitor: a redirect to
-<team>.cloudflareaccess.com, or 401/403. Any 200, 404 or other answer means the URL is not behind Access,
+Passes only when every URL answers like the login does for a signed-out visitor: a redirect to this
+site's /login (or to <team>.cloudflareaccess.com), or 401/403. Any 200, 404 or other answer means the URL is open,
 except a 404 on a workers.dev preview URL (preview URLs switched off: nothing is served there).
 Run daily by .github/workflows/daily.yml; exit code 1 opens a security issue.
 """
@@ -20,7 +20,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def probe(url):
     opener = urllib.request.build_opener(NoRedirect)
-    req = urllib.request.Request(url, headers={"User-Agent": "q8-deal-radar-access-check"})
+    req = urllib.request.Request(url, headers={"User-Agent": "q8-deal-radar-access-check", "Accept": "text/html"})
     try:
         r = opener.open(req, timeout=30)
         return r.status, r.headers.get("Location", "")
@@ -29,8 +29,9 @@ def probe(url):
 
 
 def protected(status, location):
-    host = urllib.parse.urlsplit(location).netloc
-    return (status in (301, 302, 303, 307) and host.endswith(".cloudflareaccess.com")) or status in (401, 403)
+    loc = urllib.parse.urlsplit(location)
+    to_login = loc.netloc.endswith(".cloudflareaccess.com") or (not loc.netloc and loc.path == "/login")
+    return (status in (301, 302, 303, 307) and to_login) or status in (401, 403)
 
 
 def urls(project, domain=None):

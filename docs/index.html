@@ -44,6 +44,7 @@ main{max-width:1200px;margin:0 auto;padding:12px}
 .state{font-size:13px;font-weight:600;padding:4px 8px;border-radius:8px;align-self:flex-start}
 .st-now{background:#e3f4e8;color:#14532d}.st-oos{background:#fde8e8;color:#7f1d1d}.st-old{background:#fff4d6;color:#713f12}.st-own{background:var(--accent-soft);color:var(--text)}
 @media (prefers-color-scheme:dark){.st-now{background:#123222;color:#b7ebc6}.st-oos{background:#3a1616;color:#f6c4c4}.st-old{background:#3a2f10;color:#f3dca0}}
+.logout{display:inline;margin:0}
 .was{color:var(--muted);text-decoration:line-through;font-size:13px;margin-inline-start:6px;white-space:nowrap}
 .unit{font-size:13px;color:var(--muted);white-space:nowrap}
 .badges{display:flex;flex-wrap:wrap;gap:4px}
@@ -80,6 +81,7 @@ label.inline input{background:var(--bg);border:1px solid var(--line);border-radi
     <h1>📡 <span data-t="title"></span><small id="updated"></small></h1>
     <button id="install" hidden></button>
     <button id="lang" aria-label="Language">العربية</button>
+    <form method="post" action="/logout" class="logout"><button data-t="logout"></button></form>
   </div>
   <nav role="tablist" id="tabs"></nav>
 </header>
@@ -110,7 +112,7 @@ const T = {
     flyersnote:"Store flyers from ads21 (images, not price-tracked). Open to view.",diningnote:"Restaurant and café card offers published by Burgan, Boubyan, NBK (featured only) and KFH. Each applies only with that bank's eligible card. Warba's site blocks automated access.",
     whyreal:"Compared with the median price this store actually charged over the last 30 days",
     fl_was_never_charged:"Advertised 'was' price not charged in 90+ days",fl_was_not_seen_yet:"'Was' price not seen during tracking (may predate it)",fl_raised_before_sale:"Price raised before the sale",fl_permanent_sale:"Always 'on sale'",fl_implausible:"Implausible discount (placeholder price?)",fl_pack_size_unverified:"Akelny listing for a multipack: the store's price may be for a different pack size. Never used for alerts.",fl_price_outlier:"Far below other stores for the same Akelny product: likely a different pack size. Never used for alerts.",
-    st_now:"In stock now · checked",st_oos:"Out of stock · last listed price, not buyable now",st_old:"Last known price · checked",st_oldnote:"source not checked today",st_own:"In-store price you recorded on",lastprice:"last price",unverified:"unverified",st_unv:"Price not verified · not used for alerts or comparisons",
+    st_now:"In stock now · checked",st_oos:"Out of stock · last listed price, not buyable now",st_old:"Last known price · checked",st_oldnote:"source not checked today",st_own:"In-store price you recorded on",lastprice:"last price",logout:"Log out",unverified:"unverified",st_unv:"Price not verified · not used for alerts or comparisons",
     g_Electronics:"Electronics",g_Gaming:"Gaming",g_Groceries:"Groceries",g_Supplements:"Supplements",g_Clothing:"Clothing","g_Camping & outdoor":"Camping","g_Gym equipment":"Gym equipment",g_Other:"Other"},
   ar: {title:"رادار عروض الكويت",loading:"جارٍ التحميل…",today:"اليوم",foryou:"لك",deals:"كل العروض",compare:"مقارنة",watch:"قائمة المتابعة",flyers:"النشرات",dining:"المطاعم",coupons:"الكوبونات",sources:"المصادر",prices:"أسعاري",
     pricesnote:"سجّل الأسعار التي تراها في المتجر أو على الإيصال. تُضاف إلى سجل الأسعار في التحديث اليومي التالي بجانب أسعار الإنترنت.",
@@ -134,7 +136,7 @@ const T = {
     flyersnote:"نشرات المتاجر من ads21 (صور، بلا تتبع للأسعار). افتحها للعرض.",diningnote:"عروض المطاعم والمقاهي من بنوك برقان وبوبيان والوطني (المميزة فقط) وبيت التمويل. كل عرض ينطبق فقط ببطاقة البنك المؤهلة. موقع بنك وربة يمنع الوصول الآلي.",
     whyreal:"مقارنة بمتوسط السعر الذي طبّقه المتجر فعلياً خلال آخر 30 يوماً",
     fl_was_never_charged:"السعر 'قبل الخصم' لم يُطبَّق خلال 90+ يوماً",fl_was_not_seen_yet:"السعر 'قبل الخصم' لم يُرصد خلال التتبع (ربما قبله)",fl_raised_before_sale:"رُفع السعر قبل التخفيض",fl_permanent_sale:"'تخفيض' دائم",fl_implausible:"خصم غير منطقي (سعر مؤقت؟)",fl_pack_size_unverified:"عرض من أكلني لعبوة متعددة: قد يكون سعر المتجر لحجم عبوة مختلف. لا يُستخدم للتنبيهات.",fl_price_outlier:"أقل بكثير من المتاجر الأخرى لنفس المنتج في أكلني: غالباً حجم عبوة مختلف. لا يُستخدم للتنبيهات.",
-    st_now:"متوفر الآن · فُحص في",st_oos:"غير متوفر · آخر سعر معروض، لا يمكن الشراء الآن",st_old:"آخر سعر معروف · فُحص في",st_oldnote:"لم يُفحص المصدر اليوم",st_own:"سعر سجّلته في المتجر بتاريخ",lastprice:"آخر سعر",unverified:"غير مؤكد",st_unv:"سعر غير مؤكد · لا يُستخدم للتنبيهات أو المقارنات",
+    st_now:"متوفر الآن · فُحص في",st_oos:"غير متوفر · آخر سعر معروض، لا يمكن الشراء الآن",st_old:"آخر سعر معروف · فُحص في",st_oldnote:"لم يُفحص المصدر اليوم",st_own:"سعر سجّلته في المتجر بتاريخ",lastprice:"آخر سعر",logout:"خروج",unverified:"غير مؤكد",st_unv:"سعر غير مؤكد · لا يُستخدم للتنبيهات أو المقارنات",
     g_Electronics:"إلكترونيات",g_Gaming:"ألعاب",g_Groceries:"بقالة",g_Supplements:"مكملات",g_Clothing:"ملابس","g_Camping & outdoor":"تخييم","g_Gym equipment":"معدات رياضية",g_Other:"أخرى"}
 };
 const UNTRACKED = [["Balek","بالك","Aggregator","Contract: terms forbid automated collection without written permission"],["Talabat","طلبات","Restaurants, groceries","Contract: terms forbid robots, crawlers and scraping"],
@@ -161,12 +163,13 @@ const iname = k => { const r = (D.interests || {})[k] || {}; return lang === "ar
 
 async function api(path, opts = {}) {
   const r = await fetch("/api/" + path, {credentials: "same-origin", ...opts, headers: {"Content-Type": "application/json", ...(opts.headers || {})}});
+  if (r.status === 401) { location.href = "/login"; throw Object.assign(new Error("login"), {status: 401}); }  // session expired
   const body = await r.json().catch(() => ({}));
   if (!r.ok) throw Object.assign(new Error(body.error || "HTTP " + r.status), {status: r.status});
   return body;
 }
 async function load() {
-  try { const r = await fetch("data/latest.json", {cache: "no-cache", credentials: "same-origin"}); if (!r.ok) throw 0; D = await r.json(); offline = r.headers.get("x-from-cache") === "1"; }
+  try { const r = await fetch("data/latest.json", {cache: "no-cache", credentials: "same-origin"}); if (r.status === 401) { location.href = "/login"; return; } if (!r.ok) throw 0; D = await r.json(); offline = r.headers.get("x-from-cache") === "1"; }
   catch { offline = true; }
   if (!D) { $("#main").innerHTML = `<div class="panel">${esc(t("offline"))}</div>`; return; }
   render();
@@ -371,6 +374,7 @@ document.addEventListener("click", async e => {
   }
 });
 document.addEventListener("submit", async e => {
+  if (e.target.classList.contains("logout")) return;  // real POST to /logout
   e.preventDefault(); const f = new FormData(e.target);
   if (e.target.id === "wf") {
     const w = {label: (f.get("query") || f.get("url")).trim(), query: f.get("query").trim() || undefined, url: f.get("url").trim() || undefined, target: +f.get("target") || null};

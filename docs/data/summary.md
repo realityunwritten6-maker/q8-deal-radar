@@ -22,7 +22,7 @@ _Price history is still building. A discount is compared with prices we actually
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
-- [Universal Nutrition - Animal Chews Creatine - Grape Flavor - 120 Chewable Tablet](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59466/) · sporter · 11.800 KD
+- [GAINS, Instantized Creatine®, Soluble Creatine Monohydrate, Sour Gummy, 8.14 oz ](https://kw.iherb.com/pr/gains-instantized-creatine-soluble-creatine-monohydrate-sour-gummy-8-14-oz-231-g/161089) · iherb · 9.346 KD · 40.499 KD/kg
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -54,11 +54,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Gaming / ألعاب
 
-- [BenQ TK700 4K HDR 3200L Gaming Projector](https://www.xcite.com/benq-tk700-4k-hdr-3200l-gaming-projector/p) · xcite · 259.800 KD · 0.081 KD/L
 - [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
 - [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
 - [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
 - [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
+- [XBOX EA Sports FC 26, Standard Edition](https://best.com.kw/All-Categories/XBOX-EA-Sports-FC-26%2C-Standard-Edition/p/XBOX-EA-FC26) · best · 6.000 KD
 
 ### Camping / تخييم
 
@@ -113,11 +113,11 @@ _Price history is still building. A discount is compared with prices we actually
 - iherb: ok (136)
 - taw9eel: ok (249)
 - sporter: ok (269)
-- xcite: ok (4072)
-- sultan: ok (297)
+- xcite: ok (4079)
+- sss: ok (1155)
+- sultan: ok (299)
 - blink: ok (10000)
-- sss: ok (1154)
-- best: ok (928)
+- best: ok (926)
 - akelny: ok (318)
 - manual: ok (0)
 - flyers: ok (65)

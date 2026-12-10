@@ -81,6 +81,27 @@ Each card also shows:
 
 Fourteen days of history alone never marks a discount as misleading.
 
+### Current, last-known and doubtful prices
+
+Every card says plainly which kind of price it shows:
+
+| Label | Meaning | Used for alerts, rankings, "cheapest"? |
+|---|---|---|
+| 🟢 In stock now · checked DATE | Seen in stock on today's check. | Yes |
+| ⛔ Out of stock · last listed price | The store lists a price but you cannot buy it. The price is grey and prefixed "last price". Out-of-stock prices are **not stored in history**, so they never become a "lowest price" or a drop. | No |
+| 🕘 Last known price · checked DATE | The source was not checked today (for example Best outside its permitted hours). | No |
+| ⚠️ Price not verified | An Akelny listing whose pack size is in doubt (see below). | No |
+| 🧾 In-store price you recorded on DATE | Your own entry from **My prices**. | Shown, never alerted |
+
+A watchlist "best price" is always an in-stock price checked today.
+
+### Akelny pack sizes cannot trigger alerts
+
+Akelny maps each store's product to one page, and sometimes the store's price is for a different pack (seen: "Red Bull Sugar Free 6 x 250ml" at 0.510 KD, a single can's price). So:
+- Akelny prices never get a discount verdict and never cause drop, "lowest price" or "below usual" alerts.
+- Multipack listings (6 x 250ml, 30 pcs, pack of 4...) and prices under 70% of the other stores' median for the same Akelny page are marked **Price not verified**. They are excluded from alerts, rankings, comparisons and unit prices.
+- Only your own target price can alert on any other Akelny price, and that alert says "confirm the pack size in store".
+
 ## Notifications
 
 | What | When | How you get it |
@@ -209,6 +230,7 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 
 - GitHub's servers are outside Kuwait. A retailer could block or geo-vary those requests even though they worked from the test machine. Check the Sources tab after the first scheduled run.
 - Product names appear as each retailer publishes them: English for Xcite, Blink, Sultan Center and iHerb. The interface itself is bilingual.
+- `latest.json` keeps discounted, watched, compared, tagged or recently changed (30 days) items, which keeps it far below Cloudflare Pages' 25 MiB per-file limit (6 MB today). Price history stays in `history.json` (about 220 KB of repository growth a day after git compression).
 - Retailers change their sites. When an adapter breaks, it shows as `error` on the Sources tab and in the daily issue.
 
 ## Files

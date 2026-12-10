@@ -190,6 +190,55 @@ class Alerts(unittest.TestCase):
         self.assertTrue(any("dropped 20.0%" in r for r in why))
 
 
+class PriceTrust(unittest.TestCase):
+    """Out-of-stock, stale and Akelny pack-size prices never become alerts, rankings or 'cheapest' claims."""
+    def ak(self, price, store, name="Red Bull Sugar Free Energy Drink 6 x 250ml", h=None):
+        x = it(price, id=f"akelny:rb:{store}", retailer="akelny", name=f"{name} · {store}", url="https://akelny.net/kw/products/rb",
+               category="Energy drinks", model=["redbull"])
+        return x, h or hist(0, [(0, price, None)])
+
+    def test_akelny_multipack_never_alerts(self):
+        x, h = self.ak(0.51, "Sultan", h=hist(30, [(30, 2.5, None), (0, 0.51, None)]))  # 80% "drop" = pack-size mix-up
+        an.check_listings([x])
+        x["a"] = an.judge(x, h, T, "medium")
+        self.assertIn("pack_size_unverified", x["a"]["flags"])
+        self.assertEqual(x["a"]["verdict"], "none")
+        w = [{"query": "red bull", "target": 2}]
+        an.check_watch(w, {x["id"]: x}, [x])
+        self.assertIsNone(w[0]["best"])
+        self.assertFalse(w[0]["hit"])
+        self.assertEqual(an.new_alerts(w, {x["id"]: x}, {}, T), [])
+
+    def test_akelny_price_outlier_and_drop_ignored(self):
+        xs = [self.ak(p, s, name="Red Bull 250ml")[0] for p, s in [(0.45, "A"), (0.5, "B"), (0.2, "C")]]
+        an.check_listings(xs)
+        self.assertEqual([("price_outlier" in x.get("checks", [])) for x in xs], [False, False, True])
+        a = xs[0]
+        a["a"] = an.judge(a, hist(30, [(30, 0.6, None), (0, 0.45, None)]), T, "medium")
+        self.assertEqual(a["a"]["verdict"], "none")  # 25% "drop" is not called a discount
+        self.assertEqual(an.exceptional({"query": "red bull"}, a), [])
+        why = an.exceptional({"query": "red bull", "target": 0.5}, a)
+        self.assertEqual(len(why), 1)
+        self.assertIn("confirm the pack size", why[0])
+
+    def test_out_of_stock_not_recorded_or_alerted(self):
+        x = it(5, in_stock=False)
+        x["a"] = an.judge(x, hist(30, [(30, 10, None), (0, 5, None)]), T)
+        self.assertEqual(an.exceptional({"query": "test", "target": 6}, x), [])
+        y = it(7, id="t:2")
+        y["a"] = an.judge(y, hist(0, [(0, 7, None)]), T)
+        w = [{"query": "test", "target": 6}]
+        an.check_watch(w, {"t:1": x, "t:2": y}, [x, y])
+        self.assertEqual(w[0]["best"]["id"], "t:2")  # cheaper out-of-stock item is not "best"
+        self.assertFalse(w[0]["hit"])
+        self.assertEqual([m["available"] for m in w[0]["matches"]], [True, False])
+        z = it(9, id="t:3", model=["abc123"], retailer="r1")
+        z["a"] = an.judge(z, hist(0, [(0, 9, None)]), T)
+        x.update(model=["abc123"], retailer="r2")
+        an.compare([x, z], {})
+        self.assertNotIn("compare", z)  # out-of-stock item is not offered as a cheaper alternative
+
+
 class AccessCheck(unittest.TestCase):
     def test_classification(self):
         import importlib.util
@@ -368,7 +417,9 @@ class EndToEnd(unittest.TestCase):
                 json.dump([{"query": "test", "target": 100}], f)
             boom = mock.Mock(side_effect=RuntimeError("blocked"))
             heavy = mock.Mock(return_value=[it(5, id="blink:1", retailer="blink", name="Other")])
-            self.assertEqual(self.run_main(d, adapters={"ok": lambda: [it(50, 60)], "bad": boom, "blink": heavy}), 0)
+            oos = lambda: [it(40, 60, id="oos:1", retailer="oos", name="Test gone", in_stock=False)]
+            self.assertEqual(self.run_main(d, adapters={"ok": lambda: [it(50, 60)], "bad": boom, "blink": heavy, "oos": oos}), 0)
+            self.assertNotIn("oos:1", json.load(open(os.path.join(d, "data", "history.json"))))  # only payable prices recorded
             out = json.load(open(os.path.join(d, "data", "latest.json")))
             self.assertEqual(out["status"]["bad"]["status"], "error")
             self.assertEqual(out["status"]["tsawq"]["status"], "error")
@@ -399,6 +450,9 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual((out["status"]["best"]["status"], out["status"]["best"]["count"]), ("skipped", 1))
             self.assertIn("best:1", {i["id"] for i in out["items"]})
             self.assertEqual(json.load(open(os.path.join(d, "data", "history.json")))["best:1"]["d"], 1)
+            carried = next(i for i in out["items"] if i["id"] == "best:1")
+            self.assertIn("not_current", carried["a"]["flags"])  # shown as last known price
+            self.assertEqual(carried["checked"], T)
             self.assertIn("manual:co-op-red-bull", {i["id"] for i in out["items"]})
 
 if __name__ == "__main__":

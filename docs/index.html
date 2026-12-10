@@ -40,6 +40,10 @@ main{max-width:1200px;margin:0 auto;padding:12px}
 .name a{color:inherit;text-decoration:none}.name a:hover{text-decoration:underline}
 .meta{color:var(--muted);font-size:13px}
 .price{font-size:19px;font-weight:700;white-space:nowrap}
+.price.old{color:var(--muted);font-weight:600}
+.state{font-size:13px;font-weight:600;padding:4px 8px;border-radius:8px;align-self:flex-start}
+.st-now{background:#e3f4e8;color:#14532d}.st-oos{background:#fde8e8;color:#7f1d1d}.st-old{background:#fff4d6;color:#713f12}.st-own{background:var(--accent-soft);color:var(--text)}
+@media (prefers-color-scheme:dark){.st-now{background:#123222;color:#b7ebc6}.st-oos{background:#3a1616;color:#f6c4c4}.st-old{background:#3a2f10;color:#f3dca0}}
 .was{color:var(--muted);text-decoration:line-through;font-size:13px;margin-inline-start:6px;white-space:nowrap}
 .unit{font-size:13px;color:var(--muted);white-space:nowrap}
 .badges{display:flex;flex-wrap:wrap;gap:4px}
@@ -92,7 +96,7 @@ const T = {
     energynote:"Energy drink: 18+ only. Ministerial Decision 29/2026 allows sale only in co-ops and supermarkets, not via delivery apps.",
     search:"Search products…",allcat:"All categories",allret:"All stores",allv:"All ratings",sort_score:"Best value",sort_pct:"Biggest % off",sort_low:"Lowest price",sort_unit:"Lowest unit price",
     genuine_low:"Genuine · lowest seen",genuine:"Genuine discount",minor:"Small drop",insufficient_history:"Too new to judge",unconfirmed:"Original price not seen yet",misleading:"Misleading (90+ days of evidence)",none:"No discount",
-    conf:"Confidence",conf_low:"low",conf_medium:"medium",conf_high:"high",claimed:"Store claims",real:"Real vs usual price",typical:"usual",atl:"Lowest seen",drop:"Price drop",since:"since",
+    conf:"Confidence",conf_low:"low",conf_medium:"medium",conf_high:"high",claimed:"Store claims",real:"Real vs usual price",typical:"usual",atl:"Lowest in-stock price seen",drop:"Price drop",since:"since",
     tracked:"Tracked",days:"days",seen:"seen on",delivery:"Delivery",total:"Total",unknown:"unknown",free:"free",unit:"Unit price",
     also:"Also at",cheapest:"Cheapest incl. delivery",watchbtn:"☆ Watch",target:"Target price (KD)?",alerts:"Watchlist alerts",best:"Best genuine deals",
     bigclaims:"Biggest claimed discounts (not verified yet)",fake:"Misleading discounts",
@@ -105,7 +109,8 @@ const T = {
     showmore:"Show more",install:"Install app",stale:"Data is older than 30 hours. The last update may have failed: check the Sources tab.",offline:"Showing saved data (offline or signed out).",
     flyersnote:"Store flyers from ads21 (images, not price-tracked). Open to view.",diningnote:"Restaurant and café card offers published by Burgan, Boubyan, NBK (featured only) and KFH. Each applies only with that bank's eligible card. Warba's site blocks automated access.",
     whyreal:"Compared with the median price this store actually charged over the last 30 days",
-    fl_was_never_charged:"Advertised 'was' price not charged in 90+ days",fl_was_not_seen_yet:"'Was' price not seen during tracking (may predate it)",fl_raised_before_sale:"Price raised before the sale",fl_permanent_sale:"Always 'on sale'",fl_implausible:"Implausible discount (placeholder price?)",
+    fl_was_never_charged:"Advertised 'was' price not charged in 90+ days",fl_was_not_seen_yet:"'Was' price not seen during tracking (may predate it)",fl_raised_before_sale:"Price raised before the sale",fl_permanent_sale:"Always 'on sale'",fl_implausible:"Implausible discount (placeholder price?)",fl_pack_size_unverified:"Akelny listing for a multipack: the store's price may be for a different pack size. Never used for alerts.",fl_price_outlier:"Far below other stores for the same Akelny product: likely a different pack size. Never used for alerts.",
+    st_now:"In stock now · checked",st_oos:"Out of stock · last listed price, not buyable now",st_old:"Last known price · checked",st_oldnote:"source not checked today",st_own:"In-store price you recorded on",lastprice:"last price",unverified:"unverified",st_unv:"Price not verified · not used for alerts or comparisons",
     g_Electronics:"Electronics",g_Gaming:"Gaming",g_Groceries:"Groceries",g_Supplements:"Supplements",g_Clothing:"Clothing","g_Camping & outdoor":"Camping","g_Gym equipment":"Gym equipment",g_Other:"Other"},
   ar: {title:"رادار عروض الكويت",loading:"جارٍ التحميل…",today:"اليوم",foryou:"لك",deals:"كل العروض",compare:"مقارنة",watch:"قائمة المتابعة",flyers:"النشرات",dining:"المطاعم",coupons:"الكوبونات",sources:"المصادر",prices:"أسعاري",
     pricesnote:"سجّل الأسعار التي تراها في المتجر أو على الإيصال. تُضاف إلى سجل الأسعار في التحديث اليومي التالي بجانب أسعار الإنترنت.",
@@ -115,7 +120,7 @@ const T = {
     energynote:"مشروب طاقة: لمن هم فوق 18 فقط. القرار الوزاري 29/2026 يسمح ببيعه في الجمعيات والأسواق فقط، وليس عبر تطبيقات التوصيل.",
     search:"ابحث عن منتج…",allcat:"كل الفئات",allret:"كل المتاجر",allv:"كل التقييمات",sort_score:"أفضل قيمة",sort_pct:"أكبر نسبة خصم",sort_low:"أقل سعر",sort_unit:"أقل سعر للوحدة",
     genuine_low:"حقيقي · أقل سعر رصدناه",genuine:"خصم حقيقي",minor:"انخفاض بسيط",insufficient_history:"حديث جداً للحكم",unconfirmed:"السعر الأصلي لم يُرصد بعد",misleading:"مضلل (أدلة 90+ يوماً)",none:"بدون خصم",
-    conf:"الثقة",conf_low:"منخفضة",conf_medium:"متوسطة",conf_high:"عالية",claimed:"خصم يعلنه المتجر",real:"الخصم الفعلي مقابل السعر المعتاد",typical:"المعتاد",atl:"أقل سعر رُصد",drop:"انخفاض السعر",since:"منذ",
+    conf:"الثقة",conf_low:"منخفضة",conf_medium:"متوسطة",conf_high:"عالية",claimed:"خصم يعلنه المتجر",real:"الخصم الفعلي مقابل السعر المعتاد",typical:"المعتاد",atl:"أقل سعر رُصد وهو متوفر",drop:"انخفاض السعر",since:"منذ",
     tracked:"مدة التتبع",days:"يوم",seen:"رُصد في",delivery:"التوصيل",total:"الإجمالي",unknown:"غير معروف",free:"مجاني",unit:"سعر الوحدة",
     also:"متوفر أيضاً لدى",cheapest:"الأرخص مع التوصيل",watchbtn:"☆ تابع",target:"السعر المستهدف (د.ك)؟",alerts:"تنبيهات المتابعة",best:"أفضل العروض الحقيقية",
     bigclaims:"أكبر الخصومات المعلنة (غير مؤكدة بعد)",fake:"خصومات مضللة",
@@ -128,7 +133,8 @@ const T = {
     showmore:"عرض المزيد",install:"ثبّت التطبيق",stale:"البيانات أقدم من 30 ساعة. ربما فشل آخر تحديث: راجع تبويب المصادر.",offline:"تُعرض بيانات محفوظة (بدون اتصال أو انتهت الجلسة).",
     flyersnote:"نشرات المتاجر من ads21 (صور، بلا تتبع للأسعار). افتحها للعرض.",diningnote:"عروض المطاعم والمقاهي من بنوك برقان وبوبيان والوطني (المميزة فقط) وبيت التمويل. كل عرض ينطبق فقط ببطاقة البنك المؤهلة. موقع بنك وربة يمنع الوصول الآلي.",
     whyreal:"مقارنة بمتوسط السعر الذي طبّقه المتجر فعلياً خلال آخر 30 يوماً",
-    fl_was_never_charged:"السعر 'قبل الخصم' لم يُطبَّق خلال 90+ يوماً",fl_was_not_seen_yet:"السعر 'قبل الخصم' لم يُرصد خلال التتبع (ربما قبله)",fl_raised_before_sale:"رُفع السعر قبل التخفيض",fl_permanent_sale:"'تخفيض' دائم",fl_implausible:"خصم غير منطقي (سعر مؤقت؟)",
+    fl_was_never_charged:"السعر 'قبل الخصم' لم يُطبَّق خلال 90+ يوماً",fl_was_not_seen_yet:"السعر 'قبل الخصم' لم يُرصد خلال التتبع (ربما قبله)",fl_raised_before_sale:"رُفع السعر قبل التخفيض",fl_permanent_sale:"'تخفيض' دائم",fl_implausible:"خصم غير منطقي (سعر مؤقت؟)",fl_pack_size_unverified:"عرض من أكلني لعبوة متعددة: قد يكون سعر المتجر لحجم عبوة مختلف. لا يُستخدم للتنبيهات.",fl_price_outlier:"أقل بكثير من المتاجر الأخرى لنفس المنتج في أكلني: غالباً حجم عبوة مختلف. لا يُستخدم للتنبيهات.",
+    st_now:"متوفر الآن · فُحص في",st_oos:"غير متوفر · آخر سعر معروض، لا يمكن الشراء الآن",st_old:"آخر سعر معروف · فُحص في",st_oldnote:"لم يُفحص المصدر اليوم",st_own:"سعر سجّلته في المتجر بتاريخ",lastprice:"آخر سعر",unverified:"غير مؤكد",st_unv:"سعر غير مؤكد · لا يُستخدم للتنبيهات أو المقارنات",
     g_Electronics:"إلكترونيات",g_Gaming:"ألعاب",g_Groceries:"بقالة",g_Supplements:"مكملات",g_Clothing:"ملابس","g_Camping & outdoor":"تخييم","g_Gym equipment":"معدات رياضية",g_Other:"أخرى"}
 };
 const UNTRACKED = [["Balek","بالك","Aggregator","Contract: terms forbid automated collection without written permission"],["Talabat","طلبات","Restaurants, groceries","Contract: terms forbid robots, crawlers and scraping"],
@@ -179,21 +185,31 @@ function spark(i) {
   const pts = h.map((p, k) => `<circle cx="${px(xs[k]).toFixed(1)}" cy="${py(p[1]).toFixed(1)}" r="9" fill="transparent" data-tip="${esc(p[0] + " · " + kd(p[1]))}"/>`).join("");
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(h.map(p => p[0] + " " + p[1]).join(", "))}"><path d="${d}" fill="none" stroke="var(--spark)" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${px(xs[xs.length-1])}" cy="${py(ys[ys.length-1])}" r="3" fill="var(--spark)"/>${pts}</svg>`;
 }
+const BLOCK = ["implausible", "pack_size_unverified", "price_outlier", "not_current"];
+const ok = i => i.in_stock && !i.a.flags.some(f => BLOCK.includes(f));  // a price you can pay now
+function state(i) {
+  if (i.retailer === "manual") return `<div class="state st-own">🧾 ${esc(t("st_own"))} ${esc(i.observed || "")}</div>`;
+  if (!i.in_stock) return `<div class="state st-oos">⛔ ${esc(t("st_oos"))}</div>`;
+  if (i.a.flags.includes("not_current") || (i.checked && D.date && i.checked < D.date)) return `<div class="state st-old">🕘 ${esc(t("st_old"))} ${esc(i.checked || "?")} · ${esc(t("st_oldnote"))}</div>`;
+  if (!ok(i)) return `<div class="state st-old">⚠️ ${esc(t("st_unv"))}</div>`;
+  return `<div class="state st-now">🟢 ${esc(t("st_now"))} ${esc(i.checked || D.date || "")}</div>`;
+}
 function card(i) {
-  const a = i.a, del = i.delivery;
-  const flags = a.flags.map(f => `<div class="meta err">⚠️ ${esc(t("fl_" + f))}</div>`).join("");
+  const a = i.a, del = i.delivery, cur = ok(i) || i.retailer === "manual";
+  const flags = a.flags.filter(f => f !== "not_current").map(f => `<div class="meta err">⚠️ ${esc(t("fl_" + f))}</div>`).join("");
   const unit = (i.unit || []).map(u => `${kd(u.value)}/${esc(u.per)}`).join(" · ");
   const cmp = (i.compare || []).length ? `<div class="cmp">${i.cheapest ? `<b class="ok">✔ ${esc(t("cheapest"))}</b><br>` : ""}${esc(t("also"))}: ${i.compare.map(c => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(rname(c.retailer))} ${kd(c.price)}</a>`).join(" · ")}</div>` : "";
   return `<article class="card"><div class="row">${i.image ? `<img loading="lazy" src="${esc(i.image)}" alt="">` : ""}<div>
     <div class="name">${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(nm(i))}</a>` : esc(nm(i))}</div>
-    <div class="meta">${esc(rname(i.retailer))} · ${esc(i.category)}${i.in_stock ? "" : " · out of stock"}${i.observed ? ` · ${esc(t("seen"))} ${esc(i.observed)}` : ""}${i.note ? ` · ${esc(i.note)}` : ""}</div>
+    <div class="meta">${esc(rname(i.retailer))}${i.store && !i.name.includes(i.store) ? " · " + esc(i.store) : ""} · ${esc(i.category)}${i.note ? ` · ${esc(i.note)}` : ""}</div>
     ${i.category === "Energy drinks" ? `<div class="meta">🔞 ${esc(t("energynote"))}</div>` : ""}</div></div>
-    <div><span class="price">${kd(i.price)}</span>${i.was ? `<span class="was">${kd(i.was)}</span>` : ""}${unit ? ` <span class="unit">· ${unit}</span>` : ""}</div>
+    ${state(i)}
+    <div><span class="price${cur ? "" : " old"}">${cur ? "" : esc(t(i.in_stock && !i.a.flags.includes("not_current") ? "unverified" : "lastprice")) + " "}${kd(i.price)}</span>${i.was ? `<span class="was">${kd(i.was)}</span>` : ""}${unit ? ` <span class="unit">· ${unit}</span>` : ""}</div>
     ${badges(a)}
     <dl class="facts">${a.claimed_pct ? `<dt>${esc(t("claimed"))}</dt><dd>${a.claimed_pct}%</dd>` : ""}
       ${a.real_pct != null ? `<dt title="${esc(t("whyreal"))}">${esc(t("real"))}</dt><dd>${a.real_pct}% (${esc(t("typical"))} ${kd(a.ref)})</dd>` : ""}
       ${a.drop ? `<dt>${esc(t("drop"))}</dt><dd>${a.drop.pct}% (${kd(a.drop.from)})</dd>` : ""}
-      <dt>${esc(t("atl"))}</dt><dd>${kd(a.atl)} · ${esc(a.atl_date)}</dd>
+      ${(i.hist || []).length ? `<dt>${esc(t("atl"))}</dt><dd>${kd(a.atl)} · ${esc(a.atl_date)}</dd>` : ""}
       <dt>${esc(t("delivery"))}</dt><dd>${del == null ? esc(t("unknown")) : del === 0 ? esc(t("free")) : kd(del)}</dd>
       ${del != null ? `<dt>${esc(t("total"))}</dt><dd>${kd(i.price + del)}</dd>` : ""}
       <dt>${esc(t("tracked"))}</dt><dd>${a.tracked_days} ${esc(t("days"))} (${Math.round(a.coverage * 100)}% ${esc(t("seen"))})</dd></dl>
@@ -224,12 +240,12 @@ function grid(xs) {
 function listView() { const xs = filtered(); return filters() + `<div class="meta" style="margin-bottom:8px">${xs.length} ${esc(t("items"))}</div>` + grid(xs); }
 function forYouView() {
   const ks = Object.keys(D.interests || {}); chip = chip && ks.includes(chip) ? chip : ks[0];
-  const xs = D.items.filter(i => (i.tags || []).includes(chip) && i.in_stock && !i.a.flags.includes("implausible"))
+  const xs = D.items.filter(i => (i.tags || []).includes(chip) && ok(i))
     .sort((x, y) => (["genuine_low","genuine"].includes(y.a.verdict) - ["genuine_low","genuine"].includes(x.a.verdict)) || unitKey(x) - unitKey(y) || (y.a.real_pct ?? y.a.claimed_pct) - (x.a.real_pct ?? x.a.claimed_pct));
   return `<div class="chips" role="group">${ks.map(k => `<button data-chip="${esc(k)}" aria-pressed="${k === chip}">${esc(iname(k))} (${D.items.filter(i => (i.tags || []).includes(k)).length})</button>`).join("")}</div>` + grid(xs);
 }
 function todayView() {
-  const its = D.items.filter(i => i.in_stock && !i.a.flags.includes("implausible")), hits = (D.watch || []).filter(w => w.hit);
+  const its = D.items.filter(ok), hits = (D.watch || []).filter(w => w.hit);
   const real = its.filter(i => ["genuine_low","genuine"].includes(i.a.verdict)).sort((a, b) => b.a.score - a.a.score);
   const mis = its.filter(i => i.a.verdict === "misleading").sort((a, b) => b.a.claimed_pct - a.a.claimed_pct);
   const claims = its.filter(i => ["insufficient_history","unconfirmed"].includes(i.a.verdict)).sort((a, b) => b.a.claimed_pct - a.a.claimed_pct);

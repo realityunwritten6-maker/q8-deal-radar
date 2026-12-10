@@ -219,16 +219,23 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
     dining = [d for d in dining if not d.get("until") or d["until"] >= today]
 
     for it in items.values():
-        for k in ("a", "hist", "first", "compare", "cheapest", "tags", "unit", "delivery", "group"):
+        for k in ("a", "hist", "first", "compare", "cheapest", "tags", "unit", "delivery", "group", "checks", "checked"):
             it.pop(k, None)  # derived fields are recomputed (items carried over from the last run have them)
-        if it["retailer"] not in carried | {"manual"} and not (watch_mode and it["retailer"] in HEAVY):  # carried-over items were not observed today
+    an.check_listings(items.values())
+    for it in items.values():
+        observed = it["retailer"] not in carried | {"manual"} and not (watch_mode and it["retailer"] in HEAVY)
+        if observed and it["in_stock"]:  # history holds only prices you could pay: out-of-stock prices are not recorded
             an.record(history, it, today)
+        h = history.get(it["id"])
+        it["checked"] = today if observed else (h or {}).get("seen")
+        if it["retailer"] in carried:
+            it.setdefault("checks", []).append("not_current")  # source skipped today: last known price, not current
         rel = retailers.get(it["retailer"], {}).get("reliability", "medium")
-        it["a"] = an.judge(it, history[it["id"]], today, rel)
+        it["a"] = an.judge(it, h or {"first": today, "h": [[today, it["price"], it["was"]]]}, today, rel)
         it["delivery"] = an.delivery(it, retailers)
         it["group"] = an.group(it, retailers)
         it["tags"] = an.tag(it, interests)
-        if it["group"] in ("Groceries", "Supplements") or it["tags"]:
+        if (it["group"] in ("Groceries", "Supplements") or it["tags"]) and not {"pack_size_unverified", "price_outlier"} & set(it.get("checks", [])):
             it["unit"] = an.unit_prices(it["name"], it["price"]) or an.unit_prices(it.get("name_ar", ""), it["price"])
     an.compare(list(items.values()), retailers)
 
@@ -257,13 +264,19 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
     by_interest = {k: sorted((i for i in all_items if k in i["tags"] and an.rankable(i) and (i["was"] or i["a"]["verdict"] != "none")), key=best_value)
                    for k in interests}
 
+    recent = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
+
+    def changed_recently(pid):  # keeps latest.json well under Cloudflare Pages' 25 MiB per-file limit as history grows
+        h = history.get(pid, {"h": []})["h"]
+        return len(h) > 1 and h[-1][0] >= recent
+
     watched = {m["id"] for w in watch for m in w.get("matches", [])} | {w.get("id") for w in watch}
     # dashboard payload: discounted, price-changed, compared, tagged or watched items (full catalogue stays in history.json)
     all_items = [i for i in all_items if i["was"] or i["a"]["verdict"] != "none" or i.get("compare") or i["id"] in watched or i["retailer"] == "manual"
-                 or i["tags"] and i["group"] not in ("Electronics",) or len(history[i["id"]]["h"]) > 1]
+                 or i["tags"] and i["group"] not in ("Electronics",) or changed_recently(i["id"])]
     for it in all_items:
-        it["hist"] = history[it["id"]]["h"][-90:]
-        it["first"] = history[it["id"]]["first"]
+        it["hist"] = history.get(it["id"], {}).get("h", [])[-90:]
+        it["first"] = history.get(it["id"], {}).get("first", today)
 
     save(os.path.join(DATA, "history.json"), history)
     save(os.path.join(DATA, "coupons_found.json"), found)

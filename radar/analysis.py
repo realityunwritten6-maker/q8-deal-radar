@@ -9,6 +9,14 @@ MIN_OBSERVED = 14     # days before we compare today's price with prices we actu
 MISLEADING_DAYS = 90  # days of history before "was price never charged" can be stated
 MIN_COVERAGE = 0.8    # share of those days on which the item was actually observed
 
+# Akelny lists one product page per item and maps each store's SKU to it, so a store's price can belong to a
+# different pack size (seen: "Red Bull 6 x 250ml" at 0.510 KD, a single can's price). Its prices are shown for
+# comparison but never drive discount verdicts or drop alerts.
+COMPARISON_ONLY = {"akelny"}
+# Items with these flags are never ranked, compared or alerted on.
+NOT_ALERTABLE = {"implausible", "pack_size_unverified", "price_outlier", "not_current"}
+MULTIPACK = re.compile(r"\d\s*[x×]\s*\d|[x×]\s*\d+\b|pack of \d|\b\d+\s*(?:-?pack|pk|pcs|pieces|cans|bottles)\b")
+
 
 def _date(s):
     return dt.date.fromisoformat(s)
@@ -89,6 +97,7 @@ def judge(it, h, today, source_reliability="high"):
          "drop": drop, "flags": [], "confidence": confidence(tracked, coverage, source_reliability)}
     if was and claimed >= 80:
         a["flags"].append("implausible")  # e.g. 0.100 KD placeholder prices
+    a["flags"] += it.get("checks", [])
     if tracked < MIN_OBSERVED:
         a["verdict"] = "insufficient_history" if was else "none"
         a["score"] = 0.0
@@ -117,13 +126,31 @@ def judge(it, h, today, source_reliability="high"):
         v = "minor"
     else:
         v = "none"
+    if it["retailer"] in COMPARISON_ONLY:
+        v = "none"  # a price change may be a different pack size, not a discount
     weight = {"low": 0.6, "medium": 0.85, "high": 1.0}[a["confidence"]]
     a["verdict"], a["score"] = v, round((max(real, 0) + (5 if v == "genuine_low" else 0)) * weight, 2)
     return a
 
 
 def rankable(it):
-    return it["in_stock"] and "implausible" not in it["a"]["flags"]
+    """Buyable now at this price: in stock, observed today, and no doubt about what the price is for."""
+    return it["in_stock"] and not NOT_ALERTABLE & set(it.get("a", {}).get("flags", []) + it.get("checks", []))
+
+
+def check_listings(items):
+    """Flag Akelny listings whose pack size cannot be trusted: multipacks, and prices far below other stores."""
+    by_page = {}
+    for it in items:
+        if it["retailer"] in COMPARISON_ONLY:
+            by_page.setdefault(it["url"], []).append(it)
+            if MULTIPACK.search(it["name"].lower()):
+                it.setdefault("checks", []).append("pack_size_unverified")
+    for its in by_page.values():
+        for it in its:
+            others = [o["price"] for o in its if o is not it]
+            if len(others) >= 1 and it["price"] < 0.7 * statistics.median(others):
+                it.setdefault("checks", []).append("price_outlier")
 
 
 # ---------- unit prices ----------
@@ -208,6 +235,8 @@ def compare(items, retailers):
     """Same model number at 2+ retailers -> each item lists the others; cheapest (incl. known delivery) is flagged."""
     groups = {}
     for it in items:
+        if not rankable(it):
+            continue  # never call an out-of-stock, stale or doubtful price the cheapest
         for tok in it["model"]:
             groups.setdefault(tok, []).append(it)
     for its in groups.values():
@@ -239,9 +268,9 @@ def check_watch(watch, items_by_id, items):
         elif w.get("query"):
             words = w["query"].lower().split()
             matches = [i for i in items if all(x in f"{i['name']} {i.get('name_ar', '')}".lower() for x in words)]
-        w["matches"] = sorted(({"id": m["id"], "price": m["price"], "retailer": m["retailer"]} for m in matches),
-                              key=lambda m: m["price"])[:5]
-        w["best"] = w["matches"][0] if w["matches"] else None
+        w["matches"] = sorted(({"id": m["id"], "price": m["price"], "retailer": m["retailer"], "available": rankable(m)} for m in matches),
+                              key=lambda m: (not m["available"], m["price"]))[:5]
+        w["best"] = w["matches"][0] if w["matches"] and w["matches"][0]["available"] else None  # only a price you can pay now
         w["hit"] = bool(w["best"] and w.get("target") and w["best"]["price"] <= float(w["target"]))
         if w["hit"]:
             hits.append(w)
@@ -251,15 +280,19 @@ def check_watch(watch, items_by_id, items):
 def exceptional(w, it):
     """Reasons a watched product deserves an immediate alert (empty list = no alert)."""
     a, why = it["a"], []
+    if not rankable(it):
+        return []
     if w.get("target") and it["price"] <= float(w["target"]):
         why.append(f"at or below your target {float(w['target']):.3f} KD")
+    if it["retailer"] in COMPARISON_ONLY:
+        return [why[0] + " (price comparison listing: confirm the pack size in store)"] if why else []
     if a.get("drop") and a["drop"]["pct"] >= 15:
         why.append(f"dropped {a['drop']['pct']}% from {a['drop']['from']:.3f} KD")
     if a.get("at_atl") and a.get("drop"):
         why.append(f"lowest price in {a['tracked_days']} days of tracking")
     if a["verdict"] in ("genuine", "genuine_low") and (a["real_pct"] or 0) >= 20:
         why.append(f"{a['real_pct']}% below its usual price")
-    return why if rankable(it) else []
+    return why
 
 
 def new_alerts(watch, items_by_id, sent, today):

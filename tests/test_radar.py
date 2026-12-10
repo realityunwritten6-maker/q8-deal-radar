@@ -201,7 +201,7 @@ class AccessCheck(unittest.TestCase):
         self.assertFalse(ca.protected(200, ""))
         self.assertFalse(ca.protected(404, ""))
         self.assertFalse(ca.protected(302, "https://evil.example/cloudflareaccess.com"))
-        self.assertEqual(len([u for u in ca.urls("p") if ".p.pages.dev" in u]), 2)
+        self.assertEqual(len([u for u in ca.urls("p") if ".p.pages.dev" in u]), 3)  # random deployment hash, branch alias, branch alias data
 
 
 class NoSecretsInFrontend(unittest.TestCase):
@@ -215,6 +215,17 @@ class NoSecretsInFrontend(unittest.TestCase):
                     self.assertIsNone(re.search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}", text), f)
                     self.assertNotIn("api.github.com", text, f)
                     self.assertNotIn("localStorage.token", text, f)
+
+
+class SecurityHeaders(unittest.TestCase):
+    def test_headers_file_matches_page(self):
+        import importlib.util
+        path = os.path.join(os.path.dirname(run.CONFIG), "scripts", "csp.py")
+        spec = importlib.util.spec_from_file_location("csp", path); csp = importlib.util.module_from_spec(spec); spec.loader.exec_module(csp)
+        with open(os.path.join(csp.DOCS, "_headers"), encoding="utf8") as f:
+            self.assertEqual(f.read(), csp.headers(), "index.html changed: run python3 scripts/csp.py")
+        self.assertIn("frame-ancestors 'none'", csp.headers())
+        self.assertNotIn("'unsafe-eval'", csp.headers())
 
 
 class Adapters(unittest.TestCase):
@@ -288,9 +299,57 @@ class Adapters(unittest.TestCase):
         with mock.patch.object(sources, "allowed", return_value=True), mock.patch.object(sources._opener, "open", return_value=Resp(gzip.compress("سعر 1.750 KD".encode()))):
             self.assertEqual(sources.http_get("https://example.com/x"), "سعر 1.750 KD")
 
+    def test_akelny_store_rows(self):
+        flight = ('[{"storeId":"grandhyper","storeName":"Grand Hyper"}],["$","div",null,{"className":"unit","children":"In stock"}]]}]]}],'
+                  '["$","div",null,{"className":"p","children":["$","$L3b",null,{"amount":0.51,"country":"kw"}]}]'
+                  '[{"storeId":"sultan","storeName":"Sultan Center"}],["$","div",null,{"className":"unit","children":"Out of stock"}]]}]]}],'
+                  '["$","div",null,{"className":"p","children":["$","$L3b",null,{"amount":0.5,"country":"kw"}]}]')
+        product = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Red Bull 250ml","image":["https://i/x.jpg"]}</script>'
+                   '<script>self.__next_f.push([1,' + json.dumps(flight) + '])</script>')
+        pages = {"browse": '<a href="/kw/products/red-bull-250ml">x</a><a href="/kw/products/red-bull-250ml">dup</a>', "product": product}
+        with mock.patch.object(sources, "AKELNY_QUERIES", {"red bull": "Energy drinks"}), \
+             mock.patch.object(sources, "http_get", side_effect=lambda u, *a, **k: pages["browse" if "browse" in u else "product"]) as get:
+            got = {i["store"]: i for i in sources.akelny()}
+        self.assertEqual(get.call_count, 2)  # one search page, one product page (duplicate link fetched once)
+        self.assertEqual((got["Grand Hyper"]["price"], got["Grand Hyper"]["in_stock"], got["Grand Hyper"]["category"]), (0.51, True, "Energy drinks"))
+        self.assertEqual((got["Sultan Center"]["price"], got["Sultan Center"]["in_stock"]), (0.5, False))
+        self.assertEqual(got["Grand Hyper"]["name"], "Red Bull 250ml · Grand Hyper")
+
+    def test_bank_offer_parsers(self):
+        page1 = {"next": "https://www.bankboubyan.com/en/api/discounts_v1/?category=1&page=2", "data": [{"company_name_en": "Try Merci", "company_name_ar": "ميرسي",
+                 "description_en": "10%", "condition_description_en": "<ul><li>10% discount</li></ul><p>Terms &amp; Conditions:</p>", "offer_description_en": "",
+                 "validity_to": "2026-12-31", "promo_code": "BBYN10", "cards": [{"name_en": "Visa Platinum"}]}]}
+        page2 = {"next": None, "data": []}
+        with mock.patch.object(sources, "http_get", side_effect=[json.dumps(page1), json.dumps(page2)]):
+            b = sources.boubyan_dining()
+        self.assertEqual((b[0]["name"], b[0]["until"], b[0]["code"], b[0]["offer"]), ("Try Merci", "2026-12-31", "BBYN10", "10% – 10% discount"))
+        kfh = ('<li>Apparel</li><li>Restaurants</li><li>Other Offers</li><h3>Apparel</h3><p>25% Discount on Golden Frog</p><p>Valid until 31-12-2026</p><a>Read more</a>'
+               '<h3>Restaurants</h3><p>15% Discount on Petra</p><p>Valid until 31-12- 2026</p><p>All KFH cards on Petra...</p><a>Read more</a><h3>Other Offers</h3>')
+        with mock.patch.object(sources, "http_get", return_value=kfh):
+            k = sources.kfh_dining()
+        self.assertEqual([(x["name"], x["until"]) for x in k], [("Petra", "2026-12-31")])
+        nbk = "<p>Recently Added</p><h4>GIA</h4><p>Enjoy 10% instant discount when ordering at GIA's store.</p><a>More Offers</a>"
+        with mock.patch.object(sources, "NBK_DINING", ["dining/cafes"]), mock.patch.object(sources, "http_get", return_value=nbk):
+            n = sources.nbk_dining()
+        self.assertEqual((n[0]["name"], n[0]["until"]), ("GIA", None))
+        with mock.patch.object(sources, "NBK_DINING", ["dining"]), mock.patch.object(sources, "http_get", return_value="<p>menu</p>"):
+            self.assertRaises(ValueError, sources.nbk_dining)  # layout change is reported, not parsed into junk
+
+    def test_manual_prices_become_history(self):
+        hist = {}
+        entries = [{"name": "Red Bull 250ml", "store": "Co-op", "price": 0.55, "date": "2026-11-20"},
+                   {"name": "Red Bull 250ml", "store": "Co-op", "price": 0.5, "was": 0.55, "date": "2026-12-09", "source": "receipt"},
+                   {"name": "Future", "store": "Co-op", "price": 1, "date": "2099-01-01"},
+                   {"name": "Bad", "store": "Co-op", "price": "x", "date": "2026-12-01"}, "junk"]
+        got = run.manual_items(entries, hist, "2026-12-10")
+        self.assertEqual(len(got), 1)
+        h = hist[got[0]["id"]]
+        self.assertEqual((h["first"], h["d"], h["h"]), ("2026-11-20", 2, [["2026-11-20", 0.55, None], ["2026-12-09", 0.5, 0.55]]))
+        self.assertEqual((got[0]["price"], got[0]["observed"], got[0]["retailer"]), (0.5, "2026-12-09", "manual"))
+
     def test_contract_blocked_sources_stay_out(self):
         # Tilga's terms forbid robots and data extraction; balek's forbid automated collection; Talabat's forbid scraping.
-        for k in ("tilga", "balek", "talabat"):
+        for k in ("tilga", "balek", "talabat", "grandhyper", "eureka", "aivi", "sweetstore", "lulu"):
             self.assertNotIn(k, run.ADAPTERS)
         self.assertFalse(hasattr(sources, "tilga"))
 
@@ -326,6 +385,21 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(out["alerts"], [])
             self.assertFalse(os.path.exists(os.path.join(d, "data", "alert.md")))
 
+
+    def test_visit_window_skip_keeps_last_items(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "cfg"))
+            with open(os.path.join(d, "cfg", "manual_prices.json"), "w") as f:
+                json.dump([{"name": "Red Bull", "store": "Co-op", "price": 0.5, "date": T}], f)
+            first = mock.Mock(return_value=[it(9, 12, id="best:1", retailer="best", name="Pad")])
+            self.run_main(d, adapters={"best": first})
+            skipped = mock.Mock(side_effect=sources.OutsideVisitWindow("outside window"))
+            self.run_main(d, adapters={"best": skipped})  # e.g. "Full refresh" pressed in the afternoon
+            out = json.load(open(os.path.join(d, "data", "latest.json")))
+            self.assertEqual((out["status"]["best"]["status"], out["status"]["best"]["count"]), ("skipped", 1))
+            self.assertIn("best:1", {i["id"] for i in out["items"]})
+            self.assertEqual(json.load(open(os.path.join(d, "data", "history.json")))["best:1"]["d"], 1)
+            self.assertIn("manual:co-op-red-bull", {i["id"] for i in out["items"]})
 
 if __name__ == "__main__":
     unittest.main()

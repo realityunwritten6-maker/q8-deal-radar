@@ -84,7 +84,12 @@ label.inline input{background:var(--bg);border:1px solid var(--line);border-radi
 <script>
 {
 const T = {
-  en: {title:"Q8 Deal Radar",loading:"Loading…",today:"Today",foryou:"For you",deals:"All deals",compare:"Compare",watch:"Watchlist",flyers:"Flyers",dining:"Restaurants",coupons:"Coupons",sources:"Sources",
+  en: {title:"Q8 Deal Radar",loading:"Loading…",today:"Today",foryou:"For you",deals:"All deals",compare:"Compare",watch:"Watchlist",flyers:"Flyers",dining:"Restaurants",coupons:"Coupons",sources:"Sources",prices:"My prices",
+    pricesnote:"Record prices you see in a shop or on a receipt. They join the price history at the next daily run, next to the online prices.",
+    pname:"Product (with size)",pstore:"Store",pprice:"Price (KD)",pwas:"Was (optional)",pqty:"Size / qty (optional)",pdate:"Date",pnote:"Note (optional)",
+    scan:"Scan a receipt (on this phone)",scanar:"Receipt has Arabic names",scanning:"Reading receipt…",scanned:"Check each line, fix mistakes, then save. Nothing is saved until you tap Save.",
+    scanfail:"Could not read the receipt. Try a sharper, flat photo in good light.",savesel:"Save selected",noentries:"No prices recorded yet.",
+    energynote:"Energy drink: 18+ only. Ministerial Decision 29/2026 allows sale only in co-ops and supermarkets, not via delivery apps.",
     search:"Search products…",allcat:"All categories",allret:"All stores",allv:"All ratings",sort_score:"Best value",sort_pct:"Biggest % off",sort_low:"Lowest price",sort_unit:"Lowest unit price",
     genuine_low:"Genuine · lowest seen",genuine:"Genuine discount",minor:"Small drop",insufficient_history:"Too new to judge",unconfirmed:"Original price not seen yet",misleading:"Misleading (90+ days of evidence)",none:"No discount",
     conf:"Confidence",conf_low:"low",conf_medium:"medium",conf_high:"high",claimed:"Store claims",real:"Real vs usual price",typical:"usual",atl:"Lowest seen",drop:"Price drop",since:"since",
@@ -98,11 +103,16 @@ const T = {
     nocoupons:"No coupon codes found. Codes appear when a tracked page shows one, or when you add one to config/coupons.json.",
     untracked:"Not tracked (blocked, not permitted, or no usable data)",runnow:"Check watchlist now",runfull:"Full refresh",ran:"Started. Results in ~5 minutes.",
     showmore:"Show more",install:"Install app",stale:"Data is older than 30 hours. The last update may have failed: check the Sources tab.",offline:"Showing saved data (offline or signed out).",
-    flyersnote:"Store flyers from ads21 (images, not price-tracked). Open to view.",diningnote:"Card dining offers published by Burgan Bank. They apply only with a Burgan card.",
+    flyersnote:"Store flyers from ads21 (images, not price-tracked). Open to view.",diningnote:"Restaurant and café card offers published by Burgan, Boubyan, NBK (featured only) and KFH. Each applies only with that bank's eligible card. Warba's site blocks automated access.",
     whyreal:"Compared with the median price this store actually charged over the last 30 days",
     fl_was_never_charged:"Advertised 'was' price not charged in 90+ days",fl_was_not_seen_yet:"'Was' price not seen during tracking (may predate it)",fl_raised_before_sale:"Price raised before the sale",fl_permanent_sale:"Always 'on sale'",fl_implausible:"Implausible discount (placeholder price?)",
     g_Electronics:"Electronics",g_Gaming:"Gaming",g_Groceries:"Groceries",g_Supplements:"Supplements",g_Clothing:"Clothing","g_Camping & outdoor":"Camping","g_Gym equipment":"Gym equipment",g_Other:"Other"},
-  ar: {title:"رادار عروض الكويت",loading:"جارٍ التحميل…",today:"اليوم",foryou:"لك",deals:"كل العروض",compare:"مقارنة",watch:"قائمة المتابعة",flyers:"النشرات",dining:"المطاعم",coupons:"الكوبونات",sources:"المصادر",
+  ar: {title:"رادار عروض الكويت",loading:"جارٍ التحميل…",today:"اليوم",foryou:"لك",deals:"كل العروض",compare:"مقارنة",watch:"قائمة المتابعة",flyers:"النشرات",dining:"المطاعم",coupons:"الكوبونات",sources:"المصادر",prices:"أسعاري",
+    pricesnote:"سجّل الأسعار التي تراها في المتجر أو على الإيصال. تُضاف إلى سجل الأسعار في التحديث اليومي التالي بجانب أسعار الإنترنت.",
+    pname:"المنتج (مع الحجم)",pstore:"المتجر",pprice:"السعر (د.ك)",pwas:"السعر السابق (اختياري)",pqty:"الحجم / الكمية (اختياري)",pdate:"التاريخ",pnote:"ملاحظة (اختياري)",
+    scan:"امسح إيصالاً (على هذا الهاتف)",scanar:"الإيصال يحتوي أسماء عربية",scanning:"جارٍ قراءة الإيصال…",scanned:"راجع كل سطر وصحّح الأخطاء ثم احفظ. لا يُحفظ شيء قبل الضغط على حفظ.",
+    scanfail:"تعذّرت قراءة الإيصال. جرّب صورة أوضح ومستوية بإضاءة جيدة.",savesel:"حفظ المحدد",noentries:"لم تُسجّل أي أسعار بعد.",
+    energynote:"مشروب طاقة: لمن هم فوق 18 فقط. القرار الوزاري 29/2026 يسمح ببيعه في الجمعيات والأسواق فقط، وليس عبر تطبيقات التوصيل.",
     search:"ابحث عن منتج…",allcat:"كل الفئات",allret:"كل المتاجر",allv:"كل التقييمات",sort_score:"أفضل قيمة",sort_pct:"أكبر نسبة خصم",sort_low:"أقل سعر",sort_unit:"أقل سعر للوحدة",
     genuine_low:"حقيقي · أقل سعر رصدناه",genuine:"خصم حقيقي",minor:"انخفاض بسيط",insufficient_history:"حديث جداً للحكم",unconfirmed:"السعر الأصلي لم يُرصد بعد",misleading:"مضلل (أدلة 90+ يوماً)",none:"بدون خصم",
     conf:"الثقة",conf_low:"منخفضة",conf_medium:"متوسطة",conf_high:"عالية",claimed:"خصم يعلنه المتجر",real:"الخصم الفعلي مقابل السعر المعتاد",typical:"المعتاد",atl:"أقل سعر رُصد",drop:"انخفاض السعر",since:"منذ",
@@ -116,17 +126,22 @@ const T = {
     nocoupons:"لم يُعثر على أكواد خصم. تظهر الأكواد عندما تعرضها صفحة متتبَّعة أو عندما تضيفها في config/coupons.json.",
     untracked:"غير متتبَّع (محجوب أو غير مسموح أو بلا بيانات صالحة)",runnow:"افحص قائمة المتابعة الآن",runfull:"تحديث كامل",ran:"بدأ التشغيل. النتائج خلال 5 دقائق تقريباً.",
     showmore:"عرض المزيد",install:"ثبّت التطبيق",stale:"البيانات أقدم من 30 ساعة. ربما فشل آخر تحديث: راجع تبويب المصادر.",offline:"تُعرض بيانات محفوظة (بدون اتصال أو انتهت الجلسة).",
-    flyersnote:"نشرات المتاجر من ads21 (صور، بلا تتبع للأسعار). افتحها للعرض.",diningnote:"عروض مطاعم لبطاقات بنك برقان، وتنطبق فقط عند الدفع ببطاقة برقان.",
+    flyersnote:"نشرات المتاجر من ads21 (صور، بلا تتبع للأسعار). افتحها للعرض.",diningnote:"عروض المطاعم والمقاهي من بنوك برقان وبوبيان والوطني (المميزة فقط) وبيت التمويل. كل عرض ينطبق فقط ببطاقة البنك المؤهلة. موقع بنك وربة يمنع الوصول الآلي.",
     whyreal:"مقارنة بمتوسط السعر الذي طبّقه المتجر فعلياً خلال آخر 30 يوماً",
     fl_was_never_charged:"السعر 'قبل الخصم' لم يُطبَّق خلال 90+ يوماً",fl_was_not_seen_yet:"السعر 'قبل الخصم' لم يُرصد خلال التتبع (ربما قبله)",fl_raised_before_sale:"رُفع السعر قبل التخفيض",fl_permanent_sale:"'تخفيض' دائم",fl_implausible:"خصم غير منطقي (سعر مؤقت؟)",
     g_Electronics:"إلكترونيات",g_Gaming:"ألعاب",g_Groceries:"بقالة",g_Supplements:"مكملات",g_Clothing:"ملابس","g_Camping & outdoor":"تخييم","g_Gym equipment":"معدات رياضية",g_Other:"أخرى"}
 };
 const UNTRACKED = [["Balek","بالك","Aggregator","Contract: terms forbid automated collection without written permission"],["Talabat","طلبات","Restaurants, groceries","Contract: terms forbid robots, crawlers and scraping"],
-  ["Tilga","تيلقا","Marketplace","Contract: terms forbid data mining, robots and extraction tools (removed)"],["Tsawq, Centrepoint, H&M","تسوق، سنتربوينت، إتش آند إم","Flyers, clothing","Bot wall: Cloudflare/Akamai challenge for every client (not bypassed)"],
-  ["Jarir, Max","جرير، ماكس","Electronics, clothing","Pages reachable, but terms of use could not be read automatically: not added until checked"],["Deliveroo","ديليفرو","Restaurants","Menus need a location API that robots.txt disallows"],
-  ["Lulu, Carrefour, Grand Hyper, Namshi","لولو، كارفور، جراند، نمشي","Groceries, clothing","Unreachable during testing (server errors or timeouts)"],["Eureka, Boutiqaat, 6thStreet","يوريكا، بوتيكات، 6th Street","Electronics, beauty","Prices only via client-side APIs; not benchmarked yet"],
+  ["Tilga","تيلقا","Marketplace","Contract: terms forbid data mining, robots and extraction tools (removed)"],
+  ["Grand Hyper (direct)","جراند هايبر (مباشرة)","Groceries","Contract: terms allow storing content only on your own device, not on a networked server. Its prices still appear via Akelny"],
+  ["Eureka","يوريكا","Electronics","Contract: terms allow personal browsing only and forbid copying"],["6thStreet / aivi","6th Street / aivi","Clothing","Contract: terms forbid copying content without written consent"],
+  ["Sweet Store","سويت ستور","Sweets","Contract: terms forbid copying the content"],
   ["ads21 flyer images (wowdeals)","صور نشرات ads21 (wowdeals)","Supermarket flyers","Contract: terms allow personal browser viewing only, so flyer images are not OCR'd (links still shown)"],
-  ["Energy drinks","مشروبات الطاقة","Groceries","No permitted source lists Monster or Red Bull (Sporter Kuwait's category is empty, Sultan has none)"]];
+  ["Tsawq, Centrepoint, H&M, Lulu (direct), Warba Bank","تسوق، سنتربوينت، إتش آند إم، لولو (مباشرة)، بنك وربة","Flyers, clothing, groceries, restaurant offers","Bot wall: Cloudflare/Akamai challenge for every client (not bypassed). Lulu prices still appear via Akelny"],
+  ["Jarir, Max","جرير، ماكس","Electronics, clothing","Pages reachable, but terms of use could not be read automatically: not added until checked"],["Deliveroo","ديليفرو","Restaurants","Menus need a location API that robots.txt disallows"],
+  ["Carrefour, Namshi","كارفور، نمشي","Groceries, clothing","Unreachable during testing (server errors or timeouts)"],
+  ["Mirage Hypermarket","ميراج هايبرماركت","Groceries","Allowed, but the shop shows no discounts or was-prices, so there is nothing to judge"],
+  ["Boutiqaat","بوتيكات","Beauty","Allowed, but not a priority category; not added"]];
 const safeGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
 let lang = safeGet("lang") || "en", tab = location.hash.slice(1) || "today", D = null, shown = 60, sha = null, offline = false, chip = null, installEvt = null;
@@ -170,8 +185,9 @@ function card(i) {
   const unit = (i.unit || []).map(u => `${kd(u.value)}/${esc(u.per)}`).join(" · ");
   const cmp = (i.compare || []).length ? `<div class="cmp">${i.cheapest ? `<b class="ok">✔ ${esc(t("cheapest"))}</b><br>` : ""}${esc(t("also"))}: ${i.compare.map(c => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(rname(c.retailer))} ${kd(c.price)}</a>`).join(" · ")}</div>` : "";
   return `<article class="card"><div class="row">${i.image ? `<img loading="lazy" src="${esc(i.image)}" alt="">` : ""}<div>
-    <div class="name"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(nm(i))}</a></div>
-    <div class="meta">${esc(rname(i.retailer))} · ${esc(i.category)}${i.in_stock ? "" : " · out of stock"}</div></div></div>
+    <div class="name">${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(nm(i))}</a>` : esc(nm(i))}</div>
+    <div class="meta">${esc(rname(i.retailer))} · ${esc(i.category)}${i.in_stock ? "" : " · out of stock"}${i.observed ? ` · ${esc(t("seen"))} ${esc(i.observed)}` : ""}${i.note ? ` · ${esc(i.note)}` : ""}</div>
+    ${i.category === "Energy drinks" ? `<div class="meta">🔞 ${esc(t("energynote"))}</div>` : ""}</div></div>
     <div><span class="price">${kd(i.price)}</span>${i.was ? `<span class="was">${kd(i.was)}</span>` : ""}${unit ? ` <span class="unit">· ${unit}</span>` : ""}</div>
     ${badges(a)}
     <dl class="facts">${a.claimed_pct ? `<dt>${esc(t("claimed"))}</dt><dd>${a.claimed_pct}%</dd>` : ""}
@@ -242,7 +258,8 @@ function flyersView() {
 }
 function diningView() {
   const ds = D.dining || [];
-  return `<div class="panel"><p class="muted">${esc(t("diningnote"))}</p><table class="stack"><tbody>${ds.map(d => `<tr><td><b>${esc(d.name)}</b></td><td>${esc(d.offer)}</td><td class="meta">${esc(t("until"))} ${esc(d.until)} · ${esc(d.eligibility || "")}</td></tr>`).join("")}</tbody></table><p><a href="https://burgan.com/en/rewards/offers/" target="_blank" rel="noopener">burgan.com</a></p></div>`;
+  const bank = {burgan: "Burgan", boubyan: "Boubyan", nbk: "NBK", kfh: "KFH"};
+  return `<div class="panel"><p class="muted">${esc(t("diningnote"))}</p><table class="stack"><tbody>${ds.map(d => `<tr><td><b>${esc(lang === "ar" && d.name_ar ? d.name_ar : d.name)}</b><br><span class="meta">${esc(bank[d.source || "burgan"] || d.source)}</span></td><td>${esc(d.offer)}${d.code ? ` · <code>${esc(d.code)}</code>` : ""}</td><td class="meta">${d.until ? esc(t("until")) + " " + esc(d.until) + " · " : ""}${esc(d.eligibility || "")} · <a href="${esc(d.url || "#")}" target="_blank" rel="noopener">↗</a></td></tr>`).join("")}</tbody></table></div>`;
 }
 function couponsView() {
   const cs = D.coupons || [];
@@ -253,11 +270,47 @@ function couponsView() {
 function sourcesView() {
   const rs = D.retailers || {}, r = D.rules || {};
   return `<div class="panel scroll"><h2>${esc(t("sources"))}</h2><p class="meta">${esc(D.generated || "")} · ${esc(D.mode || "")} · min ${r.min_observed}d / misleading ${r.misleading_days}d @ ${Math.round((r.min_coverage || 0) * 100)}%</p><table class="stack"><thead><tr><th>${esc(t("retailer"))}</th><th>${esc(t("status"))}</th><th>${esc(t("items"))}</th><th>${esc(t("delivery"))}</th><th>${esc(t("coverage"))}</th></tr></thead><tbody>
-    ${Object.entries(D.status).map(([k, s]) => `<tr><td>${esc(rname(k))}</td><td class="${s.status === "ok" ? "ok" : "err"}">${s.status === "ok" ? "✔" : "✖"} ${esc(s.status)}${s.error ? `<div class="meta">${esc(s.error)}</div>` : ""}</td><td>${s.count}</td>
+    ${Object.entries(D.status).map(([k, s]) => `<tr><td>${esc(rname(k))}</td><td class="${s.status === "ok" ? "ok" : s.status === "skipped" ? "meta" : "err"}">${s.status === "ok" ? "✔" : s.status === "skipped" ? "⏸" : "✖"} ${esc(s.status)}${s.error ? `<div class="meta">${esc(s.error)}</div>` : ""}</td><td>${s.count}</td>
     <td>${esc((rs[k] || {}).delivery_note || "")}</td><td class="meta">${esc((rs[k] || {}).coverage || "")}</td></tr>`).join("")}</tbody></table></div>
     <div class="panel scroll"><h2>${esc(t("untracked"))}</h2><table class="stack"><tbody>${UNTRACKED.map(u => `<tr><td>${esc(lang === "ar" ? u[1] : u[0])}</td><td>${esc(u[2])}</td><td class="meta">${esc(u[3])}</td></tr>`).join("")}</tbody></table></div>`;
 }
-const VIEWS = {today: todayView, foryou: forYouView, deals: listView, compare: listView, watch: watchView, flyers: flyersView, dining: diningView, coupons: couponsView, sources: sourcesView};
+let P = null, scanRows = [];  // P: {sha, prices} from /api/prices (or this device), scanRows: lines read from a receipt
+const localPrices = () => { try { return JSON.parse(safeGet("prices") || "[]"); } catch { return []; } };
+async function loadPrices() {
+  try { P = await api("prices"); } catch (e) { P = {sha: null, prices: localPrices(), local: true}; }
+  if (tab === "prices") render();
+}
+async function savePrices(add, remove = null) {
+  const next = [...(P.prices || []).filter((e, k) => k !== remove), ...add];
+  if (!P.local) {
+    try { P = await api("prices", {method: "PUT", body: JSON.stringify({sha: P.sha, prices: next})}); return t("synced"); }
+    catch (e) { if (e.status && ![401, 404, 405].includes(e.status)) return e.message; P.local = true; }
+  }
+  safeSet("prices", JSON.stringify(next)); P.prices = next; return t("local");
+}
+function pricesView() {
+  if (!P) { loadPrices(); return `<div class="panel">${esc(t("loading"))}</div>`; }
+  const today = new Date().toISOString().slice(0, 10), stores = [...new Set((P.prices || []).map(e => e.store))];
+  const rows = (P.prices || []).map((e, k) => [e, k]).reverse().slice(0, 200);
+  return `<div class="panel"><h2>${esc(t("prices"))}</h2><p class="muted">${esc(t("pricesnote"))}</p>
+    <form id="pf"><label class="inline">${esc(t("pname"))}<input name="name" required maxlength="120"></label>
+    <label class="inline">${esc(t("pstore"))}<input name="store" required maxlength="60" list="pstores"></label><datalist id="pstores">${stores.map(x => `<option value="${esc(x)}">`).join("")}</datalist>
+    <label class="inline">${esc(t("pprice"))}<input name="price" required inputmode="decimal" pattern="[0-9]+([.,][0-9]{1,3})?"></label>
+    <label class="inline">${esc(t("pwas"))}<input name="was" inputmode="decimal" pattern="[0-9]+([.,][0-9]{1,3})?"></label>
+    <label class="inline">${esc(t("pqty"))}<input name="qty" maxlength="40"></label>
+    <label class="inline">${esc(t("pdate"))}<input name="date" type="date" value="${today}" max="${today}" required></label>
+    <label class="inline">${esc(t("pnote"))}<input name="note" maxlength="200"></label>
+    <button class="primary">${esc(t("add"))}</button> <span id="pmsg" class="muted" role="status"></span></form></div>
+    <div class="panel"><h2>🧾 ${esc(t("scan"))}</h2>
+    <label style="display:flex;gap:8px;align-items:center;margin:8px 0"><input type="checkbox" id="scanar" style="width:auto"> ${esc(t("scanar"))}</label>
+    <input type="file" id="receipt" accept="image/*" capture="environment"> <span id="smsg" class="muted" role="status"></span>
+    ${scanRows.length ? `<p class="muted">${esc(t("scanned"))}</p><form id="sf"><label class="inline">${esc(t("pstore"))}<input name="store" required maxlength="60" list="pstores" value="${esc(scanRows.store || "")}"></label>
+      <label class="inline">${esc(t("pdate"))}<input name="date" type="date" value="${esc(scanRows.date || today)}" max="${today}" required></label>
+      <table class="stack"><tbody>${scanRows.map((r, k) => `<tr><td><input type="checkbox" name="use${k}" checked aria-label="use"></td><td><input name="n${k}" value="${esc(r.name)}" maxlength="120"></td><td><input name="p${k}" value="${r.price.toFixed(3)}" inputmode="decimal" size="7"></td></tr>`).join("")}</tbody></table>
+      <button class="primary">${esc(t("savesel"))}</button></form>` : ""}</div>
+    <div class="panel scroll">${rows.length ? `<table class="stack"><tbody>${rows.map(([e, k]) => `<tr><td>${esc(e.date)}</td><td><b>${esc(e.name)}</b>${e.qty ? ` · ${esc(e.qty)}` : ""}${e.source === "receipt" ? " 🧾" : ""}</td><td>${esc(e.store)}</td><td>${kd(e.price)}${e.was ? ` <span class="was">${kd(e.was)}</span>` : ""}</td><td><button data-delprice="${k}">${esc(t("remove"))}</button></td></tr>`).join("")}</tbody></table>` : `<p class="muted">${esc(t("noentries"))}</p>`}</div>`;
+}
+const VIEWS = {today: todayView, foryou: forYouView, deals: listView, compare: listView, watch: watchView, prices: pricesView, flyers: flyersView, dining: diningView, coupons: couponsView, sources: sourcesView};
 function render() {
   document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.querySelectorAll("[data-t]").forEach(e => e.textContent = t(e.dataset.t));
@@ -295,6 +348,8 @@ document.addEventListener("click", async e => {
     const key = b.dataset.unwatch.slice(2), match = w => (w.id || w.query || w.url) === key;
     if (b.dataset.unwatch[0] === "s") await saveWatch(ws => ws.filter(w => !match(w))); else safeSet("watch", JSON.stringify(local().filter(w => !match(w))));
     D.watch = (D.watch || []).filter(w => !match(w)); render();
+  } else if (b.dataset.delprice) {
+    b.disabled = true; await savePrices([], +b.dataset.delprice); render();
   } else if (b.id === "runnow" || b.id === "runfull") {
     try { await api("run", {method: "POST", body: JSON.stringify({mode: b.id === "runfull" ? "full" : "watch"})}); $("#rmsg").textContent = t("ran"); } catch (er) { $("#rmsg").textContent = er.message; }
   }
@@ -307,7 +362,25 @@ document.addEventListener("submit", async e => {
     const msg = await saveWatch(ws => [...ws, w]);
     if (!(D.watch || []).some(x => (x.query || x.url) === (w.query || w.url))) (D.watch = D.watch || []).push(w);
     render(); $("#wmsg").textContent = msg;
+  } else if (e.target.id === "pf") {
+    const num = k => { const v = String(f.get(k) || "").replace(",", ".").trim(); return v ? Math.round(+v * 1000) / 1000 : undefined; };
+    const entry = {name: f.get("name").trim(), store: f.get("store").trim(), price: num("price"), was: num("was"), qty: f.get("qty").trim() || undefined, date: f.get("date"), note: f.get("note").trim() || undefined, source: "manual"};
+    if (!(entry.price > 0)) return;
+    const msg = await savePrices([entry]); render(); $("#pmsg").textContent = msg;
+  } else if (e.target.id === "sf") {
+    const add = scanRows.map((r, k) => f.get("use" + k) && {name: String(f.get("n" + k)).trim(), store: f.get("store").trim(), price: Math.round(+String(f.get("p" + k)).replace(",", ".") * 1000) / 1000, date: f.get("date"), source: "receipt"}).filter(x => x && x.name && x.price > 0);
+    const msg = await savePrices(add); scanRows = []; render(); $("#smsg").textContent = msg;
   }
+});
+document.addEventListener("change", async e => {
+  if (e.target.id !== "receipt" || !e.target.files[0]) return;
+  const msg = $("#smsg"); msg.textContent = t("scanning");
+  try {
+    const { scanReceipt } = await import("./receipt.js");
+    const r = await scanReceipt(e.target.files[0], $("#scanar").checked, p => { msg.textContent = `${t("scanning")} ${Math.round(p * 100)}%`; });
+    scanRows = r.items; scanRows.date = r.date; render();
+    if (!scanRows.length) $("#smsg").textContent = t("scanfail");
+  } catch (er) { msg.textContent = t("scanfail"); }
 });
 document.addEventListener("input", e => { if (["q","cat","ret","ver","sort"].includes(e.target.id)) { window._f = {q: $("#q").value, cat: $("#cat").value, ret: $("#ret").value, ver: $("#ver").value, sort: $("#sort").value}; shown = 60; const p = e.target.selectionStart; render(); if (e.target.id === "q") { $("#q").focus(); $("#q").setSelectionRange(p, p); } } });
 const tip = $("#tip");

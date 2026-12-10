@@ -96,5 +96,29 @@
     "free_over": null,
     "delivery_note": "Fee not published on a fetchable page; shown at checkout.",
     "coverage": "Gaming category (~930 products) from the product API behind best.com.kw. Its robots.txt asks for 10 s between requests and visits between 04:00 and 08:45 UTC only, so it runs in the morning job."
+  },
+  "akelny": {
+    "name": "Akelny (price comparison)",
+    "name_ar": "أكلني (مقارنة أسعار)",
+    "category": "Groceries",
+    "enabled": true,
+    "reliability": "medium",
+    "site": "https://akelny.net/kw",
+    "delivery_fee": null,
+    "free_over": null,
+    "delivery_note": "Comparison site; each row names the supermarket. Fees depend on that store.",
+    "coverage": "Per-store prices for 7 priority searches (Red Bull, Monster, chicken breast, protein bars, whey, basmati rice, eggs) across Grand Hyper, Lulu, Sultan, City Hyper, Monoprix, Hypermax, Sabah Al Salem Co-op and others. Public pages only (its robots.txt disallows /api). About 90 pages a day. Akelny's cross-store matching occasionally mismatches pack sizes, so check the size before buying."
+  },
+  "manual": {
+    "name": "My entries (store visits, receipts)",
+    "name_ar": "إدخالاتي (زيارات المتاجر والإيصالات)",
+    "category": "",
+    "enabled": true,
+    "reliability": "high",
+    "site": "",
+    "delivery_fee": null,
+    "free_over": null,
+    "delivery_note": "In-store prices you recorded.",
+    "coverage": "Prices you typed in or scanned from a receipt in the Prices tab. Stored in config/manual_prices.json in your private repo."
   }
 }

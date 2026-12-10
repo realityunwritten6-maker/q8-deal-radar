@@ -38,8 +38,10 @@ def urls(project, domain=None):
         f"https://{base}/",                                   # production
         f"https://{base}/data/latest.json",                   # production data
         f"https://{base}/api/watchlist",                      # API
+        f"https://{base}/api/prices",                         # your in-store prices
         f"https://{secrets.token_hex(4)}.{base}/",           # any per-deployment hash URL (wildcard)
         f"https://preview.{base}/",                           # a branch preview alias
+        f"https://preview.{base}/data/latest.json",           # preview data
     ]
     if domain:
         out += [f"https://{domain}/", f"https://{domain}/data/latest.json"]

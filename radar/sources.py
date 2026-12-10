@@ -87,7 +87,7 @@ def item(retailer, pid, name, url, price, was=None, category="", image="", in_st
     return {
         "retailer": retailer, "id": f"{retailer}:{pid}", "name": html.unescape(name or "").strip(),
         "url": url, "price": round(price, 3), "was": round(was, 3) if was else None,
-        "category": category or "", "image": image or "", "in_stock": bool(in_stock),
+        "category": category or "", "image": re.sub(r"^http://", "https://", image or ""), "in_stock": bool(in_stock),
         "model": model_tokens(name, extra_model),
     }
 
@@ -378,10 +378,14 @@ def sss():
 BEST_CATS = {"gaming-nn": "Gaming"}
 
 
+class OutsideVisitWindow(RuntimeError):
+    """The source's robots.txt Visit-time excludes now: skip it and keep its last prices."""
+
+
 def best(max_pages=12):
     now = time.gmtime()
     if not 400 <= now.tm_hour * 100 + now.tm_min < 845:  # the API host's robots.txt asks for visits between 04:00 and 08:45 UTC only
-        raise RuntimeError("outside the visit window in Best's robots.txt (04:00-08:45 UTC); skipped")
+        raise OutsideVisitWindow("outside the visit window in Best's robots.txt (04:00-08:45 UTC); kept the last prices")
     out, api = {}, "https://mrflex.best.com.kw/occ/v2/best/products/search"
     for code, cat in BEST_CATS.items():
         for page in range(max_pages):
@@ -399,6 +403,38 @@ def best(max_pages=12):
     return list(out.values())
 
 
+# ---------- Akelny: Kuwait supermarket price comparison (public search + product pages) ----------
+# robots.txt disallows /api, so only the server-rendered pages are read. Terms forbid scraping "for commercial
+# purposes" and bots beyond "reasonable use": this is personal, non-commercial and capped at ~90 pages a day.
+AKELNY_QUERIES = {"red bull": "Energy drinks", "monster energy": "Energy drinks", "chicken breast": "Meat & poultry",
+                  "protein bar": "Supplements", "whey protein": "Protein", "basmati rice": "Groceries", "eggs": "Groceries"}
+AKELNY_ROW = re.compile(r'"storeId":"([\w-]+)","storeName":"([^"]+)"\}.*?"unit","children":"([^"]+)".*?"amount":([\d.]+)', re.S)
+
+
+def _akelny_flight(page):
+    return "".join(json.loads('"' + c + '"') for c in re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', page, re.S))
+
+
+def akelny(per_query=12):
+    base, out = "https://akelny.net", {}
+    for q, cat in AKELNY_QUERIES.items():
+        page = http_get(f"{base}/kw/browse?q={urllib.parse.quote(q)}")
+        for slug in list(dict.fromkeys(re.findall(r'href="/kw/products/([^"?#]+)"', page)))[:per_query]:
+            url = f"{base}/kw/products/{slug}"
+            p = http_get(url)
+            ld = next((json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@type":"Product".*?)</script>', p)), {})
+            name = ld.get("name") or slug.replace("-", " ")
+            img = (ld.get("image") or [""])[0]
+            for sid, store, stock, amount in AKELNY_ROW.findall(_akelny_flight(p)):
+                if not store.strip():
+                    continue
+                it = item("akelny", f"{slug}:{sid}", f"{name} · {store}", url, num(amount), None, cat, img, stock.lower() == "in stock")
+                if it:
+                    it["store"] = store
+                    out.setdefault(it["id"], it)
+    return list(out.values())
+
+
 # ---------- Restaurants: Burgan Bank card dining offers (public offers page) ----------
 def burgan_dining():
     t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " | ", http_get("https://burgan.com/en/rewards/offers/"), flags=re.S)))
@@ -409,6 +445,61 @@ def burgan_dining():
         d, mo, y = until.split("/")
         out.append({"source": "burgan", "name": name, "offer": f"{disc} {cond}".strip(), "until": f"{y}-{mo}-{d}",
                     "eligibility": elig, "url": "https://burgan.com/en/rewards/offers/"})
+    return out
+
+
+def _strip(h):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
+
+
+def boubyan_dining():
+    """Boubyan's offers page reads this public JSON (robots.txt allows everything; the site terms have no automation clause)."""
+    out, url = [], "https://www.bankboubyan.com/en/api/discounts_v1/?category=1"
+    while url and len(out) < 300:
+        r = json.loads(http_get(url))
+        for d in r.get("data", []):
+            cond = _strip(d.get("condition_description_en"))
+            offer = d.get("offer_description_en") and _strip(d["offer_description_en"]) or cond.split(" Terms")[0]
+            out.append({"source": "boubyan", "name": d["company_name_en"], "name_ar": d.get("company_name_ar"),
+                        "offer": (d.get("description_en") or "") + (" – " + offer if offer else ""), "until": d.get("validity_to"),
+                        "eligibility": ", ".join(c["name_en"] for c in d.get("cards", [])[:3]) or "Boubyan cards",
+                        "code": d.get("promo_code") or "", "url": "https://www.bankboubyan.com/en/discounts-offers"})
+        url = r.get("next")
+    return out
+
+
+NBK_DINING = ["dining/casual-dining", "dining/cafes", "dining/bakeries-and-desserts"]
+
+
+def nbk_dining():
+    """NBK's dining pages show their featured offers in the server HTML (no end date is published there)."""
+    out = {}
+    for path in NBK_DINING:
+        url = f"https://www.nbk.com/kuwait/nbk-rewards/{path}.html"
+        t = re.sub(r"(\s*\|\s*)+", " | ", _strip(re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " | ", http_get(url), flags=re.S)).replace("|", " | "))
+        if "Recently Added |" not in t or "| More Offers" not in t:
+            raise ValueError(f"NBK page layout changed: {url}")
+        block = t.split("Recently Added |")[-1].split("| More Offers")[0]
+        parts = [x.strip() for x in block.split("|") if x.strip()]
+        for name, offer in zip(parts[::2], parts[1::2]):
+            if len(name) < 60 and len(offer) > 15:
+                out.setdefault(name, {"source": "nbk", "name": name, "offer": offer, "until": None, "eligibility": "NBK cards", "url": url})
+    return list(out.values())
+
+
+def kfh_dining():
+    """KFH's card offers page lists every offer in the server HTML, grouped by category."""
+    url = "https://www.kfh.com/en/home/Personal/Cards/Promotions/Cards-Offers-Promotions.html"
+    t = re.sub(r"(\s*\|\s*)+", " | ", _strip(re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " | ", http_get(url), flags=re.S)).replace("|", " | "))
+    sec = t.split("| Restaurants |")[-1].split("| Other Offers |")[0] if "| Restaurants |" in t else ""
+    out = []
+    for m in re.finditer(r"([^|]*?(?:Discount|discount|Off|off)[^|]*?) \| (?:Valid until|Offer valid till):? ([^|]+?) \|(?: ([^|]*?) \|)? Read more", sec):
+        title, until, elig = m.group(1).strip(), m.group(2).strip(), (m.group(3) or "").strip()
+        name = re.sub(r"^.*?\b(?:on|at|in)\s+", "", title)
+        dm = re.search(r"(\d{1,2})-(\d{1,2})-\s*(\d{4})", until)
+        d = f"{dm[3]}-{int(dm[2]):02d}-{int(dm[1]):02d}" if dm else dt_parse(until) or None
+        out.append({"source": "kfh", "name": name, "offer": title, "until": d,
+                    "eligibility": elig.rstrip(".") or "KFH cards", "url": url})
     return out
 
 

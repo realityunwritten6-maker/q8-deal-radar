@@ -3,6 +3,7 @@ name: Daily deal update
 on:
   schedule:
     - cron: "17 4 * * *"   # 07:17 Kuwait time; inside the 04:00-08:45 UTC visit window Best asks for
+    - cron: "47 6 * * *"   # backup: still inside Best's window; does nothing if the 04:17 run already succeeded
   workflow_dispatch: {}      # "Full refresh" button in the dashboard / Actions tab
 
 permissions:
@@ -14,7 +15,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      done: ${{ steps.c.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        name: Did today's full run already happen? (only matters for the backup schedule)
+        run: |
+          if [ "${{ github.event.schedule }}" = "47 6 * * *" ]; then
+            python3 -c "import json,datetime as d;x=json.load(open('docs/data/latest.json'));t=(d.datetime.now(d.timezone.utc)+d.timedelta(hours=3)).date().isoformat();print('done='+str(x.get('mode')=='full' and x.get('date')==t).lower())" >> "$GITHUB_OUTPUT"
+          else
+            echo "done=false" >> "$GITHUB_OUTPUT"
+          fi
   update:
+    needs: check
+    if: needs.check.outputs.done != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

@@ -124,3 +124,59 @@ Notes: the Arabic recogniser returns Arabic one word per box, in screen order, s
 | Eureka, Boutiqaat, aivi (6thStreet) | Not finished in this round | Not benchmarked |
 
 Disclosure: during discovery, 3 Best API calls (one search and two facet/sort queries) were made outside Best's 04:00-08:45 UTC visit window, after robots.txt had been read. The production adapter cannot do this, because it checks the clock first.
+
+---
+
+# Round 3: new sources, bank offers, in-store prices (2026-12-10)
+
+No new scraping framework was installed. Everything below uses the existing stdlib fetcher; Chrome DevTools MCP was used only to read terms pages that render with JavaScript.
+
+## 9. Sources investigated
+
+| Source | robots.txt | Terms | Data found | Decision |
+|---|---|---|---|---|
+| **Akelny** (akelny.net/kw) | Allows pages; **disallows `/api`** | Forbids scraping "for commercial purposes without our written consent" and bots "in a manner that exceeds reasonable use" | No public API or feed for us (`api.akelny.net` exists but robots.txt rules out `/api`). Product pages carry schema.org `Product`/`Offer` (best price, seller, `priceValidUntil`) and a per-store table in the server-rendered data. Server-side search at `/kw/browse?q=`. Sitemap: 48,889 Kuwait product URLs | **Integrated**: 7 priority searches, ≤12 products each, ~90 pages a day, personal and non-commercial. 318 store prices across 10 stores in 134 s. **Accuracy: 3/3 matched Sultan products equal Sultan's own live price (including a sale price).** Known flaw: one listing named "6 x 250ml" carries a single-can price, so pack sizes can be mismatched. For a bulk feed, Akelny's written consent would be needed; the contact is on their site. |
+| Mirage Hypermarket (jakacloud) | Allows all | No terms page found on the shop host | Server-rendered prices in 121 categories, 24 per page. Its "Offers" link is a dead `#`; 1 struck-through price in a whole category page | **Not added**: no discount data to judge, and about 500 requests a day for regular prices |
+| Grand Hyper (kw.grandhyper.com) | Allows all but account pages | "Store content in electronic form on disk (**but not on any server or storage device connected to a network**)" | Product pages | **Not added directly** (keeping history on GitHub/Cloudflare is network storage). Its prices arrive via Akelny |
+| Lulu (gcc.luluhypermarket.com/en-kw) | Allows product pages | – | Cloudflare "Attention Required" block for the honest client | **Bot wall**, not bypassed. Prices arrive via Akelny |
+| Sweet Store | Allows all but `/api` | "محتوى الموقع ملك لسويت ستور، ويُمنع نسخه أو استخدامه تجارياً بدون إذن" (copying or commercial use forbidden without permission) | – | **Contract**: not added |
+| Eureka | Allows all | "made available for your personal non-commercial use only … you agree not to … copy, reproduce, transmit, publish" | Algolia search behind the page | **Contract**: not added |
+| Boutiqaat | Allows all | 27k characters, rendered: copyright clause only, no automation or copying ban | Next.js pages + search API | **Allowed but not added**: beauty/perfume is outside the priority list. It can be added later |
+| 6thStreet → aivi.com | Allows product pages | "You may not copy, reproduce, distribute, or exploit any content without prior written consent" | Algolia | **Contract**: not added |
+| Co-op feeds | – | – | The Co-op Union announced a price-disclosure platform in 2023 (139,000 items), but no public URL or feed could be found. Sabah Al Salem Co-op appears in Akelny's data | Use **My prices** for your own co-op |
+
+## 10. Bank restaurant offers
+
+| Bank | Access | Source | Offers | End dates |
+|---|---|---|---|---|
+| Burgan | allowed | offers page (unchanged) | 33 | yes |
+| **Boubyan** | robots allows all; terms and disclaimer have no automation clause | `GET /en/api/discounts_v1/?category=1`, the JSON its own offers page uses | **57** Food & Beverage | yes, plus promo codes |
+| **KFH** | robots allows all; no Kuwait website terms found | English card-offers page, "Restaurants" section | **11** | yes |
+| **NBK** | robots allows all; terms have no automation clause | 3 dining pages | **6** (featured only; the rest loads with JavaScript) | not published |
+| Warba | robots: `Crawl-delay: 10` | `cf-mitigated: challenge` for every client | 0 | Bot wall, not bypassed |
+
+## 11. In-store prices and receipt OCR
+
+| Option | Runs where | Size | Synthetic co-op receipt (8 items) | Decision |
+|---|---|---|---|---|
+| PaddleOCR (round 2) | Server | 1.1 GB + 225 MB models, up to 11 GB RAM | – | Too heavy for a phone or a 7 GB runner |
+| **Tesseract.js 5.1.1** (Apache-2.0), self-hosted | **The phone's browser** | 3.9 MB core + 2.95 MB English + 1.66 MB Arabic, loaded only on first scan | English: **7/8 prices, 7/8 names**, total ignored, date read, 0.8 s, 149 MB. English+Arabic: 7/8 prices with Arabic names added, 1.5 s (2.3 s in Chromium under the production CSP), 177 MB | **Integrated** as optional, with every line reviewed before saving |
+
+Miss: one price read as "0.7560". The review step exists for that reason.
+
+## 12. Schedule vs Best's visit window
+
+Best's API host asks for `Visit-time: 0400-0845` (UTC) and `Crawl-delay: 10`.
+
+| Check | Result |
+|---|---|
+| Daily cron `17 4 * * *` | 04:17 UTC, inside the window. Best takes about 110 s, so it finishes by about 04:21 |
+| GitHub delays scheduled runs under load | 4 h 28 min of slack before the window closes. If a run starts later, `best()` refuses to fetch (`OutsideVisitWindow`) |
+| Daily run queued behind a watch run and cancelled by a newer push (GitHub keeps only one pending run per concurrency group) | **New backup cron `47 6 * * *`**, still inside the window. Its first job exits in seconds if today's full run already exists |
+| "Full refresh" button pressed in the afternoon | **Fixed**: Best is now marked "skipped" and its last items are carried over instead of disappearing. They are not counted as new observations |
+| 4-hourly watch run | Never calls Best (daily-only group) |
+| Tests | `test_best_occ_api_and_visit_window`, `test_visit_window_skip_keeps_last_items` |
+
+## 13. Live run after round 3 (2026-12-10 05:14 UTC)
+
+16 sources, **2 min 51 s** wall time. Xcite 4,072 · Blink 10,000 · Sun & Sand 1,154 · Best 928 · Akelny 318 · Sultan 297 · Sporter 269 · Taw9eel 249 · iHerb 136 · flyers 65 · dining 107 (Boubyan 57, Burgan 33, KFH 11, NBK 6) · Tsawq 403 (bot wall). 6,701 items kept on the dashboard.

@@ -8,6 +8,7 @@ import concurrent.futures
 import datetime as dt
 import json
 import os
+import re
 import sys
 import traceback
 
@@ -77,7 +78,7 @@ def summary_md(today, top, alerts, misleading, status, coupons, by_interest, int
     if flyers:
         L += ["", f"## 📰 New flyers / عروض جديدة ({len(flyers)})", ""] + [f"- [{f['store']} – {f['title'][:70]}]({f['url']}) until {f.get('until') or '?'}" for f in flyers[:12]]
     if dining:
-        L += ["", "## 🍽️ Restaurant card offers / عروض المطاعم", ""] + [f"- {d['name']}: {d['offer']} (Burgan cards, until {d['until']})" for d in dining[:8]]
+        L += ["", "## 🍽️ Restaurant card offers / عروض المطاعم", ""] + [f"- {d['name']}: {d['offer'][:90]} ({d.get('source', 'bank').upper()}{', until ' + d['until'] if d.get('until') else ''})" for d in dining[:10]]
     if coupons:
         L += ["", "## 🏷️ Coupons / كوبونات", ""] + [f"- {c['retailer']}: `{c['code']}` {c.get('note', '')}" for c in coupons[:15]]
     L += ["", "## Sources / المصادر", ""] + [f"- {k}: {v['status']} ({v['count']}){' · ' + v['error'] if v.get('error') else ''}" for k, v in status.items()]
@@ -100,8 +101,41 @@ ADAPTERS = {
     "sporter": sources.sporter,
     "sss": sources.sss,
     "best": sources.best,
+    "akelny": sources.akelny,
 }
-HEAVY = {"blink", "xcite", "sss", "best"}  # many requests: daily only, skipped in --watch runs (watched URLs are still fetched)
+HEAVY = {"blink", "xcite", "sss", "best", "akelny"}
+DINING = {"burgan": sources.burgan_dining, "boubyan": sources.boubyan_dining, "nbk": sources.nbk_dining, "kfh": sources.kfh_dining}  # many requests: daily only, skipped in --watch runs (watched URLs are still fetched)
+
+
+def manual_items(entries, history, today):
+    """Prices you typed in or scanned from a receipt (config/manual_prices.json, written by /api/prices).
+    Their history is rebuilt from the dated entries every run, so editing or deleting an entry is reflected."""
+    groups = {}
+    ok = lambda e: isinstance(e, dict) and all(isinstance(e.get(k), str) and e[k] for k in ("name", "store", "date")) \
+        and re.fullmatch(r"\d{4}-\d{2}-\d{2}", e["date"]) and isinstance(e.get("price"), (int, float)) and e["price"] > 0
+    for e in sorted(filter(ok, entries), key=lambda e: e["date"]):  # the file can be edited by hand: skip malformed entries
+        if e["date"] > today:
+            continue
+        key = re.sub(r"[^a-z0-9\u0600-\u06ff]+", "-", f"{e['store']} {e['name']}".lower()).strip("-")
+        groups.setdefault("manual:" + key, []).append(e)
+    out = []
+    for pid, es in groups.items():
+        last = es[-1]
+        h = {"n": f"{last['name']} · {last['store']}", "r": "manual", "first": es[0]["date"], "seen": last["date"],
+             "d": len({e["date"] for e in es}), "h": []}
+        for e in es:
+            pt = [e["date"], e["price"], e.get("was")]
+            if h["h"] and h["h"][-1][0] == e["date"]:
+                h["h"][-1] = pt
+            elif not h["h"] or h["h"][-1][1:] != pt[1:]:
+                h["h"].append(pt)
+        history[pid] = h
+        it = sources.item("manual", pid.split(":", 1)[1], h["n"], "", last["price"], last.get("was"), last.get("category", ""), "", True)
+        if it:
+            it["id"], it["store"], it["observed"] = pid, last["store"], last["date"]
+            it["note"] = " ".join(x for x in (last.get("qty", ""), last.get("note", "")) if x)
+            out.append(it)
+    return out
 
 
 def run_adapter(key, fn, status):
@@ -109,6 +143,9 @@ def run_adapter(key, fn, status):
         got = fn()
         status[key] = {"status": "ok" if got else "empty", "count": len(got)}
         return got
+    except sources.OutsideVisitWindow as e:
+        status[key] = {"status": "skipped", "count": 0, "error": str(e)}
+        return []
     except Exception as e:  # one broken source must not stop the others
         traceback.print_exc()
         status[key] = {"status": "error", "count": 0, "error": f"{type(e).__name__}: {str(e)[:160]}"}
@@ -140,12 +177,22 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
     for k in todo:  # merge in a fixed order so runs stay reproducible
         for it in results[k].result():
             items[it["id"]] = it
+    carried = {k for k in todo if status.get(k, {}).get("status") == "skipped"}
+    for it in prev.get("items", []):  # a source skipped for its visit window keeps yesterday's items (not re-recorded)
+        if it["retailer"] in carried:
+            items[it["id"]] = it
+    for k in carried:
+        status[k]["count"] = sum(1 for i in items.values() if i["retailer"] == k)
 
     # Custom Shopify stores added in config/retailers.json with "shopify": "https://..."
     for key, cfg in retailers.items():
         if cfg.get("shopify") and cfg.get("enabled", True) and key not in adapters and not watch_mode:
             for it in run_adapter(key, lambda: sources.shopify(key, cfg["shopify"].rstrip("/"), cfg.get("category", ""), cfg.get("max_pages", 10)), status):
                 items[it["id"]] = it
+
+    for it in manual_items(load(os.path.join(CONFIG, "manual_prices.json"), []), history, today):
+        items[it["id"]] = it
+    status["manual"] = {"status": "ok", "count": sum(1 for i in items.values() if i["retailer"] == "manual")}
 
     # Watchlist entries with a URL are fetched directly, even when not on a deals page
     for w in watch:
@@ -167,14 +214,14 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
                 status[k] = {"status": "error", "count": 0, "error": e}
         except Exception as e:
             status["flyers"] = {"status": "error", "count": 0, "error": str(e)[:160]}
-        dining = run_adapter("burgan", dining_fn or sources.burgan_dining, status)
+        dining = [d for k, fn in ({"burgan": dining_fn} if dining_fn else DINING).items() for d in run_adapter(k, fn, status)]
     flyers = [f for f in flyers if not f.get("until") or f["until"] >= today]
-    dining = [d for d in dining if d["until"] >= today]
+    dining = [d for d in dining if not d.get("until") or d["until"] >= today]
 
     for it in items.values():
         for k in ("a", "hist", "first", "compare", "cheapest", "tags", "unit", "delivery", "group"):
             it.pop(k, None)  # derived fields are recomputed (items carried over from the last run have them)
-        if not (watch_mode and it["retailer"] in HEAVY):  # carried-over items were not observed today
+        if it["retailer"] not in carried | {"manual"} and not (watch_mode and it["retailer"] in HEAVY):  # carried-over items were not observed today
             an.record(history, it, today)
         rel = retailers.get(it["retailer"], {}).get("reliability", "medium")
         it["a"] = an.judge(it, history[it["id"]], today, rel)
@@ -212,7 +259,7 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
 
     watched = {m["id"] for w in watch for m in w.get("matches", [])} | {w.get("id") for w in watch}
     # dashboard payload: discounted, price-changed, compared, tagged or watched items (full catalogue stays in history.json)
-    all_items = [i for i in all_items if i["was"] or i["a"]["verdict"] != "none" or i.get("compare") or i["id"] in watched
+    all_items = [i for i in all_items if i["was"] or i["a"]["verdict"] != "none" or i.get("compare") or i["id"] in watched or i["retailer"] == "manual"
                  or i["tags"] and i["group"] not in ("Electronics",) or len(history[i["id"]]["h"]) > 1]
     for it in all_items:
         it["hist"] = history[it["id"]]["h"][-90:]

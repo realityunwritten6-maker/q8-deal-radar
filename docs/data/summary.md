@@ -1,5 +1,9 @@
 # Q8 Deal Radar · 2026-12-10
 
+## 🎯 Watchlist / قائمة المتابعة
+
+- **Basmati rice**: 1.980 KD at akelny (target 2.500 KD)
+
 ## ✅ Best genuine deals / أفضل العروض الحقيقية
 
 _Price history is still building. A discount is compared with prices we actually saw after 14 days; a discount is only called misleading after 90 well-covered days._
@@ -26,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 0.850 KD · 0.850 KD/kg
 - [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
 - [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.200 KD · 1.200 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
 - [Sadia Chicken Breast Cubes 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-cubes-750-g) · sultan · 1.190 KD · 1.587 KD/kg
+- [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -81,14 +85,16 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
-- St. Regis Hotel: 10% Selected Restaurants (Burgan cards, until 2026-12-31)
-- Park Inn Hotel: 15% (Burgan cards, until 2026-12-31)
-- Chicster: 10% with a minimum spend of KD10 (Burgan cards, until 2026-12-31)
-- GIA: 10% with a minimum spend of KD10 (Burgan cards, until 2026-12-31)
-- HBR: 10% with a minimum spend of KD10 (Burgan cards, until 2026-12-31)
-- Johnny Rockets: 15% Dine In (Burgan cards, until 2026-12-31)
-- Kateh: 15% Dine In (Burgan cards, until 2026-12-31)
-- Leila Mn Lebnan: 15% Dine In (Burgan cards, until 2026-12-31)
+- St. Regis Hotel: 10% Selected Restaurants (BURGAN, until 2026-12-31)
+- Park Inn Hotel: 15% (BURGAN, until 2026-12-31)
+- Chicster: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
+- GIA: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
+- HBR: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
+- Johnny Rockets: 15% Dine In (BURGAN, until 2026-12-31)
+- Kateh: 15% Dine In (BURGAN, until 2026-12-31)
+- Leila Mn Lebnan: 15% Dine In (BURGAN, until 2026-12-31)
+- JOA: 10% pick-up and dine-in only (BURGAN, until 2026-12-31)
+- Odachi: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
 
 ## 🏷️ Coupons / كوبونات
 
@@ -105,13 +111,18 @@ _Price history is still building. A discount is compared with prices we actually
 ## Sources / المصادر
 
 - iherb: ok (136)
-- taw9eel: ok (250)
+- taw9eel: ok (249)
 - sporter: ok (269)
-- xcite: ok (4070)
+- xcite: ok (4072)
 - sultan: ok (297)
 - blink: ok (10000)
-- best: ok (926)
-- sss: ok (1156)
+- sss: ok (1154)
+- best: ok (928)
+- akelny: ok (318)
+- manual: ok (0)
 - flyers: ok (65)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
+- boubyan: ok (57)
+- nbk: ok (6)
+- kfh: ok (11)

@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { verifyAccess, resetCertCache } from "../lib/access.js";
-import { cleanWatchlist } from "../lib/github.js";
+import { cleanWatchlist, cleanPrices, codec } from "../lib/github.js";
 import { onRequest as middleware } from "../functions/api/_middleware.js";
 
 const TEAM = "myteam.cloudflareaccess.com", AUD = "aud-tag-123";
@@ -54,4 +54,21 @@ test("watchlist validation", () => {
   assert.throws(() => cleanWatchlist([{ url: "javascript:alert(1)" }]));
   assert.throws(() => cleanWatchlist([{ target: 5 }]));
   assert.throws(() => cleanWatchlist({}));
+});
+
+test("manual price validation", () => {
+  assert.deepEqual(cleanPrices([{ name: " Red Bull 250ml ", store: "Co-op", price: "0.5104", was: "0.4", date: "2026-12-09", junk: 1 }], "2026-12-10"),
+    [{ name: "Red Bull 250ml", store: "Co-op", price: 0.51, date: "2026-12-09", source: "manual" }]);
+  assert.equal(cleanPrices([{ name: "Eggs", store: "Sultan", price: 1.35, was: 1.6, date: "2026-12-10", source: "receipt" }], "2026-12-10")[0].was, 1.6);
+  for (const bad of [{ store: "x", price: 1, date: "2026-12-01" }, { name: "x", store: "x", price: 0, date: "2026-12-01" },
+                     { name: "x", store: "x", price: 1, date: "2027-01-01" }, { name: "x", store: "x", price: 1, date: "12/01/2026" },
+                     { name: "<b>".repeat(50), store: "x", price: 1, date: "2026-12-01" }]) {
+    assert.throws(() => cleanPrices([bad], "2026-12-10"));
+  }
+  assert.throws(() => cleanPrices({}));
+});
+
+test("base64 codec round-trips large Arabic text", () => {
+  const s = "حليب ".repeat(40000);
+  assert.equal(codec.unb64(codec.b64(s)), s);
 });

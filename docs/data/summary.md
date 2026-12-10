@@ -21,8 +21,8 @@ _Price history is still building. A discount is compared with prices we actually
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
+- [ALLMAX, Creatine, Pharmaceutical Grade, 3.53 oz (100 g)](https://kw.iherb.com/pr/allmax-creatine-pharmaceutical-grade-3-53-oz-100-g/67689) · iherb · 1.587 KD · 15.858 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
-- [GAINS, Instantized Creatine®, Soluble Creatine Monohydrate, Sour Gummy, 8.14 oz ](https://kw.iherb.com/pr/gains-instantized-creatine-soluble-creatine-monohydrate-sour-gummy-8-14-oz-231-g/161089) · iherb · 9.346 KD · 40.499 KD/kg
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -30,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
+- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 0.850 KD · 0.850 KD/kg
 - [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
 - [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.200 KD · 1.200 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
 - [Sadia Chicken Breast Cubes 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-cubes-750-g) · sultan · 1.190 KD · 1.587 KD/kg
-- [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -68,8 +68,11 @@ _Price history is still building. A discount is compared with prices we actually
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
 - [90000Mah Portable Power Station With 4 Usb Ports Car Starter And Led Bulb](https://www.taw9eel.com/90000mah-portable-power-station-with-4-usb-ports-car-starter-and-led-bulb.html) · taw9eel · 47.950 KD · 0.533 KD/L
 
-## 📰 New flyers / عروض جديدة (65)
+## 📰 New flyers / عروض جديدة (80)
 
+- [The Sultan Center – The Sultan Center – Unbeatable Deals (10 – 12 December 2026)](https://ads21.net/kw/the-sultan-center/unbeatable-deals-1/) until 2026-12-12
+- [Nesto – Nesto – Fresh Deals (10 – 11 December 2026)](https://ads21.net/kw/nesto/fresh-deals-108/) until 2026-12-11
+- [Nesto – Nesto – FRESH CATCH (10 – 11 December 2026)](https://ads21.net/kw/nesto/fresh-catch/) until 2026-12-11
 - [Sabsah Hypermarket – Sabsah Hypermarket – Coolest Winter (9 – 15 December 2026)](https://ads21.net/kw/sabsah-hypermarket/coolest-winter/) until 2026-12-15
 - [Costo Supermarket – Costo Supermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival/) until 2026-12-15
 - [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals/) until 2026-12-15
@@ -79,9 +82,6 @@ _Price history is still building. A discount is compared with prices we actually
 - [Grand Hypermarket – Grand Hypermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/grand-hypermarket/16th-anniversary-festival/) until 2026-12-15
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mahboula Block 03 (9 – 13 December 202](https://ads21.net/kw/nesto/mega-shopping-thoofan-mahboula-block-03/) until 2026-12-13
 - [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mahboula Block 01, Block 02 (9 – 13 De](https://ads21.net/kw/nesto/mega-shopping-thoofan-mahboula-block-01-block-02/) until 2026-12-13
-- [Nesto – Nesto – MEGA SHOPPING THOOFAN - Mirqab Block 09 (9 – 14 December 2026)](https://ads21.net/kw/nesto/mega-shopping-thoofan-mirqab-block-09/) until 2026-12-14
-- [Nesto – Nesto – MEGA SHOPPING THOOFAN - Fahaheel Block 07, Farwaniya Block 01,](https://ads21.net/kw/nesto/mega-shopping-thoofan-fahaheel-block-07-farwaniya-block-01-04-06-jahra-block-04/) until 2026-12-14
-- [Nesto – Nesto – MEGA SHOPPING THOOFAN - Fahaheel Block 08, Block 07 & Khan Mal](https://ads21.net/kw/nesto/mega-shopping-thoofan-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-14
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -110,18 +110,17 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (136)
-- taw9eel: ok (249)
+- iherb: ok (135)
+- taw9eel: ok (250)
 - sporter: ok (269)
-- xcite: ok (4079)
+- best: ok (911)
+- xcite: ok (4057)
 - sss: ok (1155)
 - sultan: ok (299)
 - blink: ok (10000)
-- best: ok (926)
 - akelny: ok (318)
 - manual: ok (0)
-- flyers: ok (65)
-- tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
+- flyers: ok (80)
 - burgan: ok (33)
 - boubyan: ok (57)
 - nbk: ok (6)

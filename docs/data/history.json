@@ -5848,10 +5848,10 @@
 "iherb:32041":{"n":"Gerber, Puffs, Puffed Grain Snack, 8+ Months, Strawberry Apple, 1.48 oz (42 g)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",1.496,1.679]],"d":2,"seen":"2026-12-11"},
 "iherb:103278":{"n":"California Gold Nutrition, Apple Cider Vinegar, 60 Veggie Capsules (450 mg per Capsule)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",1.184,1.973]],"d":2,"seen":"2026-12-11"},
 "iherb:96296":{"n":"California Gold Nutrition, Resveratrol Complex with Grape Seed Extract, Red Wine Extract, and trans-Resveratrol, 60 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",2.32,3.094]],"d":2,"seen":"2026-12-11"},
-"iherb:148317":{"n":"Mild By Nature, Sierra Bees™, Organic Lip Balms, Shea Butter & Argan Oil, 4 Pack, 0.15 oz (4.25 g) Each","r":"iherb","first":"2026-12-10","h":[["2026-12-10",0.752,1.504]],"d":2,"seen":"2026-12-11"},
+"iherb:148317":{"n":"Mild By Nature, Sierra Bees™, Organic Lip Balms, Shea Butter & Argan Oil, 4 Pack, 0.15 oz (4.25 g) Each","r":"iherb","first":"2026-12-10","h":[["2026-12-10",0.752,1.504],["2026-12-11",0.902,1.504]],"d":2,"seen":"2026-12-11"},
 "iherb:89863":{"n":"California Gold Nutrition, Ashwagandha, 450 mg, 180 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",4.964,6.619]],"d":2,"seen":"2026-12-11"},
 "iherb:104996":{"n":"California Gold Nutrition, Multivitamin & Mineral, Two-A-Day, 60 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",4.428,5.904]],"d":2,"seen":"2026-12-11"},
-"iherb:89785":{"n":"artnaturals, Retinol Serum, 0.33 fl oz (10 ml)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",0.77,1.259]],"d":1,"seen":"2026-12-10"},
+"iherb:89785":{"n":"artnaturals, Retinol Serum, 0.33 fl oz (10 ml)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",0.77,1.259]],"d":2,"seen":"2026-12-11"},
 "iherb:97427":{"n":"California Gold Nutrition, PQQ, 20 mg, 60 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",3.846,5.128]],"d":1,"seen":"2026-12-10"},
 "iherb:61840":{"n":"California Gold Nutrition, Bee Propolis 2X, Concentrated Extract, 500 mg, 240 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",5.831,7.775]],"d":2,"seen":"2026-12-11"},
 "iherb:95215":{"n":"California Gold Nutrition, CoQ10, USP Grade Ubiquinone, 100 mg, 360 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",10.36,13.814]],"d":2,"seen":"2026-12-11"},
@@ -8583,5 +8583,8 @@
 "sss:SD8-00323918238":{"n":"Speedo Kids' Learn To Swim Swimming Shorts","r":"sss","first":"2026-12-11","h":[["2026-12-11",4.75,7.5]],"d":1,"seen":"2026-12-11"},
 "sss:NBG5301ZN-M":{"n":"New Balance Kids' 530 Shoes","r":"sss","first":"2026-12-11","h":[["2026-12-11",19.9,35.5]],"d":1,"seen":"2026-12-11"},
 "sss:TM0A2QWH-W08":{"n":"Timberland Men's Motion Softshell Jacket","r":"sss","first":"2026-12-11","h":[["2026-12-11",19.25,39.9]],"d":1,"seen":"2026-12-11"},
-"sultan:100513713":{"n":"Paysan Breton Nature goat Cheese 100g","r":"sultan","first":"2026-12-11","h":[["2026-12-11",2.5,null]],"d":1,"seen":"2026-12-11"}
+"sultan:100513713":{"n":"Paysan Breton Nature goat Cheese 100g","r":"sultan","first":"2026-12-11","h":[["2026-12-11",2.5,null]],"d":1,"seen":"2026-12-11"},
+"iherb:103277":{"n":"California Gold Nutrition, LactoBif® 65 Probiotics, 30 Veggie Capsules","r":"iherb","first":"2026-12-11","h":[["2026-12-11",6.058,8.077]],"d":1,"seen":"2026-12-11"},
+"taw9eel:450464":{"n":"Power Inverter With 2 48Vf Batteries 5 Ports And Digital Display","r":"taw9eel","first":"2026-12-11","h":[["2026-12-11",7.5,12.9]],"d":1,"seen":"2026-12-11"},
+"taw9eel:450465":{"n":"5 Port Portable Power Station 150W With Led Light","r":"taw9eel","first":"2026-12-11","h":[["2026-12-11",8.75,14.9]],"d":1,"seen":"2026-12-11"}
 }

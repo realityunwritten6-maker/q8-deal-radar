@@ -21,8 +21,8 @@ _Price history is still building. A discount is compared with prices we actually
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
-- [ALLMAX, Creatine, Pharmaceutical Grade, 3.53 oz (100 g)](https://kw.iherb.com/pr/allmax-creatine-pharmaceutical-grade-3-53-oz-100-g/67689) · iherb · 1.587 KD · 15.858 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
+- [Universal Nutrition - Animal Chews Creatine - Grape Flavor - 120 Chewable Tablet](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59466/) · sporter · 11.800 KD
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -110,12 +110,12 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (135)
-- taw9eel: ok (257)
+- iherb: error (0) · HTTPError: HTTP Error 403: Forbidden
+- taw9eel: ok (256)
 - sporter: ok (269)
-- best: ok (909)
+- best: ok (914)
 - xcite: ok (4068)
-- sultan: ok (295)
+- sultan: ok (298)
 - blink: ok (10000)
 - akelny: ok (318)
 - sss: ok (1155)

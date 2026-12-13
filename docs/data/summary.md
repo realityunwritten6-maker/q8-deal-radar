@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-12
+# Q8 Deal Radar · 2026-12-13
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -10,11 +10,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Protein powder / بروتين باودر
 
-- [Cellucor - C4 Whey Protein Powder - Hershey's Cookies & Creme - 46 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68397/) · sporter · 27.800 KD · 0.604 KD/serving
 - [Cellucor - C4 Whey Protein Powder - Vanilla Bean - 46 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68392/) · sporter · 27.800 KD · 0.604 KD/serving
 - [Cellucor - C4 Whey Protein Powder - Hershey's Chocolate - 13 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68393/) · sporter · 9.680 KD · 0.745 KD/serving
 - [Sporter - Mass Gainer - Chocolate - 12lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-55040/) · sporter · 20.800 KD · 3.821 KD/kg
 - [Sporter - High Protein Mass Gainer - Chocolate - 7 lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-66653/) · sporter · 13.270 KD · 4.179 KD/kg
+- [Sporter - High Protein Mass Gainer - Vanilla - 7 lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-66654/) · sporter · 13.270 KD · 4.179 KD/kg
 
 ### Creatine / كرياتين
 
@@ -30,7 +30,7 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
+- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 0.950 KD · 1.056 KD/kg
 - [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.200 KD · 1.200 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
 - [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
@@ -54,34 +54,34 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Gaming / ألعاب
 
+- [Asus ROG Zephyrus G14 Gaming Laptop, AMD Ryzen AI 9 465, RAM 32GB, 1TB SSD, 14-I](https://www.xcite.com/asus-rog-zephyrus-g14-laptop-amd-ryzen-ai-9-465-ram-32gb-1tb-ssd-14-inch-nvidia-geforce-rtx-5060-windows-11-home-ga403gm-sy006w-white/p) · xcite · 899.900 KD · 0.441 KD/kg
 - [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
 - [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
 - [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
 - [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
-- [XBOX EA Sports FC 26, Standard Edition](https://best.com.kw/All-Categories/XBOX-EA-Sports-FC-26%2C-Standard-Edition/p/XBOX-EA-FC26) · best · 6.000 KD
 
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [Fresh Kuwaiti Sweet Corn 1 Kg Approx 3](https://www.taw9eel.com/fresh-kuwaiti-sweet-corn-1-kg-approx-3.html) · taw9eel · 0.390 KD · 0.130 KD/kg
 - [Hatb Axia 100 Natural Firewood Low Smoke 9 10Kg 1 1 Free](https://www.taw9eel.com/hatb-axia-100-natural-firewood-low-smoke-9-10kg-1-1-free.html) · taw9eel · 3.000 KD · 0.300 KD/kg
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
 - [90000Mah Portable Power Station With 4 Usb Ports Car Starter And Led Bulb](https://www.taw9eel.com/90000mah-portable-power-station-with-4-usb-ports-car-starter-and-led-bulb.html) · taw9eel · 47.950 KD · 0.533 KD/L
+- [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
 ## 📰 New flyers / عروض جديدة (79)
 
+- [Nesto – Nesto – SUNDAY BLAST (13 December 2026)](https://ads21.net/kw/nesto/sunday-blast/) until 2026-12-13
+- [Nesto – Nesto – FISH DEALS (12 – 13 December 2026)](https://ads21.net/kw/nesto/fish-deals-139/) until 2026-12-13
+- [Rawda & Hawally Co-op Society – Rawda & Hawally Co-op Society – Special Deals (11 – 13 December 2026)](https://ads21.net/kw/rawda-hawally-coop/special-deals-3/) until 2026-12-13
+- [123 Supermarket – 123 Supermarket – Best Deal (10 – 15 December 2026)](https://ads21.net/kw/123-supermarket/best-deal/) until 2026-12-15
 - [Metro Hypermarket – Metro Hypermarket – December Savings (10 – 16 December 2026)](https://ads21.net/kw/metro-hypermarket/december-savings/) until 2026-12-16
 - [HyperMax – HyperMax – Maximum savings (10 – 22 December 2026)](https://ads21.net/kw/hypermax/maximum-savings-1/) until 2026-12-22
-- [The Sultan Center – The Sultan Center – Unbeatable Deals (10 – 12 December 2026)](https://ads21.net/kw/the-sultan-center/unbeatable-deals-1/) until 2026-12-12
-- [The Sultan Center – The Sultan Center – Seafood Festival (10 – 12 December 2026)](https://ads21.net/kw/the-sultan-center/seafood-festival/) until 2026-12-12
 - [The Sultan Center – The Sultan Center – Exclusive offers (10 – 16 December 2026)](https://ads21.net/kw/the-sultan-center/exclusive-offers-7/) until 2026-12-16
 - [Sabsah Hypermarket – Sabsah Hypermarket – Coolest Winter (9 – 15 December 2026)](https://ads21.net/kw/sabsah-hypermarket/coolest-winter/) until 2026-12-15
 - [Costo Supermarket – Costo Supermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival/) until 2026-12-15
 - [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals/) until 2026-12-15
 - [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals-1/) until 2026-12-15
 - [The Sultan Center – The Sultan Center – Big Brands Bigger Savings (9 – 15 December 2026)](https://ads21.net/kw/the-sultan-center/big-brands-bigger-savings-3/) until 2026-12-15
-- [The Sultan Center – The Sultan Center – Great Outdoor Deals (9 – 15 December 2026)](https://ads21.net/kw/the-sultan-center/great-outdoor-deals-2/) until 2026-12-15
-- [Grand Hypermarket – Grand Hypermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/grand-hypermarket/16th-anniversary-festival/) until 2026-12-15
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -111,14 +111,14 @@ _Price history is still building. A discount is compared with prices we actually
 ## Sources / المصادر
 
 - iherb: error (0) · HTTPError: HTTP Error 403: Forbidden
-- taw9eel: ok (256)
+- taw9eel: ok (255)
 - sporter: ok (269)
-- best: ok (914)
+- best: ok (907)
 - xcite: ok (4068)
-- sultan: ok (298)
+- sultan: ok (290)
 - blink: ok (10000)
 - akelny: ok (318)
-- sss: ok (1155)
+- sss: ok (1159)
 - manual: ok (0)
 - flyers: ok (79)
 - burgan: ok (33)

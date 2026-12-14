@@ -33,8 +33,8 @@ _Price history is still building. A discount is compared with prices we actually
 - [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
 - [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.200 KD · 1.200 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
+- [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.690 KD · 1.533 KD/kg
 - [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
-- [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.750 KD · 1.667 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -56,9 +56,9 @@ _Price history is still building. A discount is compared with prices we actually
 
 - [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
 - [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
-- [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
 - [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
 - [NBA Bounce (PS5)](https://www.xcite.com/nba-bounce-ps5/p) · xcite · 3.900 KD
+- [Gamax Oculus Quest 2 Silicone Mask - Pink](https://www.xcite.com/gamax-oculus-quest-2-silicone-mask-pink/p) · xcite · 0.500 KD
 
 ### Camping / تخييم
 
@@ -70,6 +70,10 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## 📰 New flyers / عروض جديدة (80)
 
+- [Metro Hypermarket – Metro Hypermarket – DAILY DEALS (14 December 2026)](https://ads21.net/kw/metro-hypermarket/daily-deals-1/) until 2026-12-14
+- [Mishref Co-operative Society – Mishref Co-operative Society – Up to 50% Offers (14 – 23 December 2026](https://ads21.net/kw/mishref-coop/up-to-50-offers/) until 2026-12-23
+- [Nesto – Nesto – 2 DAYS MEGA DEALS (14 – 15 December 2026)](https://ads21.net/kw/nesto/2-days-mega-deals-1/) until 2026-12-15
+- [Nesto – Nesto – BIG MID WEEK (14 – 15 December 2026)](https://ads21.net/kw/nesto/big-mid-week-1/) until 2026-12-15
 - [Nesto – Nesto – FISH DEALS (13 – 14 December 2026)](https://ads21.net/kw/nesto/fish-deals-140/) until 2026-12-14
 - [123 Supermarket – 123 Supermarket – Best Deal (10 – 15 December 2026)](https://ads21.net/kw/123-supermarket/best-deal/) until 2026-12-15
 - [Metro Hypermarket – Metro Hypermarket – December Savings (10 – 16 December 2026)](https://ads21.net/kw/metro-hypermarket/december-savings/) until 2026-12-16
@@ -78,10 +82,6 @@ _Price history is still building. A discount is compared with prices we actually
 - [The Sultan Center – The Sultan Center – Best Prices for Outdoor (10 – 16 December 2026)](https://ads21.net/kw/the-sultan-center/best-prices-for-outdoor/) until 2026-12-16
 - [The Sultan Center – The Sultan Center – Exclusive offers (10 – 16 December 2026)](https://ads21.net/kw/the-sultan-center/exclusive-offers-7/) until 2026-12-16
 - [Sabsah Hypermarket – Sabsah Hypermarket – Coolest Winter (9 – 15 December 2026)](https://ads21.net/kw/sabsah-hypermarket/coolest-winter/) until 2026-12-15
-- [Costo Supermarket – Costo Supermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival/) until 2026-12-15
-- [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals/) until 2026-12-15
-- [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals-1/) until 2026-12-15
-- [The Sultan Center – The Sultan Center – Big Brands Bigger Savings (9 – 15 December 2026)](https://ads21.net/kw/the-sultan-center/big-brands-bigger-savings-3/) until 2026-12-15
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -110,15 +110,15 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (137)
-- taw9eel: ok (262)
-- sporter: ok (268)
-- best: ok (896)
+- best: skipped (896) · outside the visit window in Best's robots.txt (04:00-08:45 UTC); kept the last prices
+- iherb: ok (136)
+- taw9eel: ok (258)
+- sporter: ok (267)
 - xcite: ok (4075)
-- sultan: ok (296)
+- sultan: ok (295)
+- sss: ok (1161)
 - blink: ok (10000)
 - akelny: ok (318)
-- sss: ok (1161)
 - manual: ok (0)
 - flyers: ok (80)
 - burgan: ok (33)

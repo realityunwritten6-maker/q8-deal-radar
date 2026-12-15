@@ -32,9 +32,9 @@ _Price history is still building. A discount is compared with prices we actually
 
 - [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.500 KD · 1.111 KD/kg
+- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
 - [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
-- [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -113,12 +113,12 @@ _Price history is still building. A discount is compared with prices we actually
 - iherb: ok (136)
 - taw9eel: ok (259)
 - sporter: ok (268)
-- best: ok (910)
+- best: ok (918)
 - xcite: ok (4072)
-- sultan: ok (292)
+- sultan: ok (294)
+- sss: ok (1161)
 - blink: ok (10000)
 - akelny: ok (318)
-- sss: ok (1161)
 - manual: ok (0)
 - flyers: ok (77)
 - burgan: ok (33)

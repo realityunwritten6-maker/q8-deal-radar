@@ -2,6 +2,7 @@
 "date":"2026-12-15",
 "since":"2026-12-14",
 "observed":[
+"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -33,7 +34,6 @@
 "taw9eel:455127",
 "taw9eel:409839",
 "taw9eel:115817",
-"taw9eel:8306",
 "taw9eel:436985",
 "taw9eel:449685",
 "taw9eel:449686",
@@ -41,15 +41,26 @@
 "taw9eel:449692",
 "taw9eel:449693",
 "taw9eel:232394",
+"taw9eel:454957",
+"taw9eel:455156",
+"taw9eel:69507",
 "taw9eel:454692",
 "taw9eel:454694"
 ],
-"dropped":[],
+"dropped":[
+"iherb:134761"
+],
 "raised":[],
 "expired":[
 {"id":"sultan:100398794","n":"McCain Traditionnelles Straight Cut Potato Fries 2.5 kg","r":"sultan","last":1.79,"gone":true},
 {"id":"sultan:100448429","n":"Neutrogena Oil Free Clear And Protect face Wash 200 ml","r":"sultan","last":3.35,"gone":true},
 {"id":"sultan:100477829","n":"Chicken Breast (BBQ) 1 kg","r":"sultan","last":2.8,"gone":true},
+{"id":"iherb:68859","n":"California Gold Nutrition, LactoBif® Pet Probiotics, 60 Veggie Capsules","r":"iherb","last":2.824,"gone":true},
+{"id":"iherb:59561","n":"California Gold Nutrition, Gold C® Powder, USP Grade Vitamin C, 1,000 mg, 8.81 oz (250 g)","r":"iherb","last":2.296,"gone":true},
+{"id":"iherb:95215","n":"California Gold Nutrition, CoQ10, USP Grade Ubiquinone, 100 mg, 360 Veggie Capsules","r":"iherb","last":10.36,"gone":true},
+{"id":"iherb:119416","n":"California Gold Nutrition, Chewable Magnesium for Children,  Cherry, 90 Vegetarian Tablets (50 mg per Tablet)","r":"iherb","last":2.979,"gone":true},
+{"id":"iherb:138265","n":"NuBest, Nubest Tall®, Growth Protein Powder, For Kids & Teens 4+, Vanilla, 7.76 oz (220 g )","r":"iherb","last":10.492,"gone":true},
+{"id":"iherb:145304","n":"Nutricost, Grass-Fed Whey Protein, Unflavored , 2 lb (907 g)","r":"iherb","last":26.664,"gone":true},
 {"id":"taw9eel:453542","n":"Fresh Egyptian Strawberry 6 200 250G","r":"taw9eel","last":1.99,"gone":true},
 {"id":"taw9eel:382034","n":"Roberto Cavalli Classic Gold Edp For Women 75Ml 5","r":"taw9eel","last":10.9,"gone":true},
 {"id":"taw9eel:449732","n":"Hawas Ice Freeze Edp For Men 100Ml","r":"taw9eel","last":10.75,"gone":true},
@@ -98,6 +109,7 @@
 {"id":"taw9eel:328876","n":"Lipton Lemon Green Tea 50 Tea Bags","r":"taw9eel","last":1.36,"gone":true},
 {"id":"taw9eel:196610","n":"Naturehike Adjustable Leather Apron","r":"taw9eel","last":7.9,"gone":true},
 {"id":"taw9eel:411173","n":"Fresh Chile Jumbo Cherry 250G Approx 5","r":"taw9eel","last":2.3,"gone":true},
+{"id":"iherb:143718","n":"California Gold Nutrition, Sport, Creatine Monohydrate, Unflavored, 2.2 lbs (1 kg)","r":"iherb","last":9.293,"gone":true},
 {"id":"taw9eel:314204","n":"Philips 3000 Series 800W Air Styler 3 Heat Settings 4 Attachments 5","r":"taw9eel","last":13.99,"gone":true},
 {"id":"sultan:301947177","n":"Freshdays Daily Comfort Normal Panty Liners 52 + 20 Free 72 pcs","r":"sultan","last":1.25,"gone":true},
 {"id":"sultan:100443047","n":"Fam Romance Natural Cotton Feel Sanitary Pads 40 Pieces","r":"sultan","last":0.99,"gone":true},
@@ -123,5 +135,5 @@
 {"id":"taw9eel:166427","n":"Kleenex 2 Ply Multipurpose Kitchen Towel Rolls 6 2 Free","r":"taw9eel","last":1.25,"gone":true},
 {"id":"taw9eel:211699","n":"Beesline Whitening Roll On Deo 50Ml","r":"taw9eel","last":2.45,"gone":true}
 ],
-"unchanged":624
+"unchanged":755
 }

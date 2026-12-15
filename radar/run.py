@@ -138,6 +138,120 @@ def manual_items(entries, history, today):
     return out
 
 
+# catalog.json: every product from today's run, one compact row per line. Fields that change every day (days tracked,
+# coverage) are left out, so a day's commit only touches the rows whose price or status changed.
+RAW = {"id": "id", "n": "name", "na": "name_ar", "r": "retailer", "u": "url", "p": "price", "w": "was", "c": "category", "i": "image",
+       "s": "in_stock", "m": "model", "st": "store", "ob": "observed", "no": "note"}
+
+
+def pack(it, today, checked_by_retailer, sites=None):
+    """Optional fields are left out when they hold the default (documented in docs/app.js: expand())."""
+    sites = sites or {}
+    a, h = it["a"], it.get("_h") or {}
+    pts = h.get("h", [])
+    row = {k: it.get(f) for k, f in RAW.items()}
+    row.update(k=it["section"], b=it.get("brand"), f=h.get("first") or it.get("first") or today, v=a["verdict"], cf=a["confidence"],
+               cp=a["claimed_pct"] or None, rp=a["real_pct"], rf=a["ref"], fl=a["flags"] or None, tg=it["tags"] or None,
+               un=it.get("unit") or None, dl=it["delivery"], sc=a["score"] or None)
+    if pts:
+        row.update(lo=min(p[1] for p in pts), hi=max(p[1] for p in pts))
+        row["ld"] = next(p[0] for p in pts if p[1] == row["lo"])
+        if pts[-1][1] == it["price"]:
+            row["pd"] = pts[-1][0]  # date the current price started
+            prev = [p for p in pts[:-1] if p[1] != it["price"]]
+            if prev:
+                row["pp"] = prev[-1][1]  # the price before that
+    if it.get("compare"):
+        row["cm"] = [[c["id"], c["price"], c["total"]] for c in it["compare"]]
+        row["ch"] = it["cheapest"]
+    if it.get("checked") and it["checked"] != checked_by_retailer.get(it["retailer"]):
+        row["ck"] = it["checked"]
+    s_ = row["s"]
+    row["tg"] = [t for t in it["tags"] if t not in IMPLIED_TAGS] or None
+    if row.get("cf") == "low":
+        row.pop("cf")  # default
+    if row.get("v") == "none":
+        row.pop("v")
+    for k, same in (("lo", "p"), ("hi", "p"), ("pd", "f")):
+        if row.get(k) == row.get(same):
+            row.pop(k)
+    if row.get("ld") == (row.get("pd") or row["f"]):
+        row.pop("ld")
+    if row["u"] == shop_url(it, sites):
+        row.pop("u")  # Shopify product URL: rebuilt from the store's address and the id
+    row = {k: v for k, v in row.items() if v not in (None, [], "", False)}
+    row["s"] = s_
+    return row
+
+
+IMPLIED_TAGS = {"electronics", "gaming", "camping", "gym", "energy"}  # same as the product's category
+
+
+def shop_url(it, sites):
+    site = sites.get(it["retailer"])
+    return f"{site.rstrip('/')}/products/{it['id'].split(':', 1)[1]}" if site else None
+
+
+def unpack(row, sites=None):
+    """Back to the fields an adapter returns (watch runs keep yesterday's products of the sources they skip)."""
+    it = {f: row.get(k) for k, f in RAW.items() if k in row or f in ("was", "model", "name_ar")}
+    it["model"] = it.get("model") or []
+    for f in ("category", "image"):
+        it.setdefault(f, "")
+    it.setdefault("url", shop_url(it, sites or {}) or "")
+    for f in ("name_ar", "store", "observed", "note"):
+        if not it.get(f):
+            it.pop(f, None)
+    return it
+
+
+def previous_items(prev, catalog, sites):
+    """Products from the last run: catalog.json, or the old latest.json items before catalog.json existed."""
+    return [unpack(r, sites) for r in catalog.get("items", [])] if catalog.get("items") else prev.get("items", [])
+
+
+def changes(history, items, catalog_prev, changes_prev, observed, today):
+    """What changed since yesterday, from the price history: new products, price drops and rises, and products that were
+    buyable yesterday but are gone or out of stock today. Only sources observed in this run are judged."""
+    yday = (dt.date.fromisoformat(today) - dt.timedelta(days=1)).isoformat()
+    new, dropped, raised, unchanged = [], [], [], 0
+    for it in items:
+        if it["retailer"] not in observed or not it["in_stock"]:
+            continue
+        pts = history.get(it["id"], {}).get("h", [])
+        if history.get(it["id"], {}).get("first") == today:
+            new.append(it["id"])
+        elif len(pts) > 1 and pts[-1][0] == today:
+            (dropped if pts[-1][1] < pts[-2][1] else raised if pts[-1][1] > pts[-2][1] or pts[-2][2] and not pts[-1][2] else []).append(it["id"])
+        else:
+            unchanged += 1
+    known = {r["id"]: r for r in changes_prev.get("expired", [])} if changes_prev.get("date") == today else {}
+    known.update({r["id"]: r for r in catalog_prev.get("items", [])})
+    now = {i["id"]: i for i in items}
+    expired = []
+    for pid, h in history.items():
+        if h.get("seen") == yday and h.get("r") in observed and not (pid in now and now[pid]["in_stock"]):
+            r = known.get(pid) or {"id": pid, "n": h["n"], "r": h["r"]}
+            r = {k: r[k] for k in ("id", "n", "na", "r", "u", "i", "k", "b", "c") if r.get(k)}
+            r["last"] = h["h"][-1][1] if h.get("h") else None
+            r["gone"] = pid not in now  # False: still listed, but out of stock
+            expired.append(r)
+    return {"date": today, "since": yday, "observed": sorted(observed), "new": new, "dropped": dropped, "raised": raised,
+            "expired": expired, "unchanged": unchanged}
+
+
+def schedule():
+    """Cron lines of the workflows, so the dashboard can show the next scheduled update."""
+    out = {}
+    for name, key in (("daily.yml", "full"), ("watch.yml", "watch")):
+        try:
+            text = open(os.path.join(ROOT, ".github", "workflows", name), encoding="utf8").read()
+        except FileNotFoundError:
+            continue
+        out[key] = re.findall(r'cron:\s*"([^"]+)"', text)
+    return out
+
+
 def run_adapter(key, fn, status):
     try:
         got = fn()
@@ -162,11 +276,15 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
     old_coupons = {(c["retailer"], c["code"]): c for c in load(os.path.join(DATA, "coupons_found.json"), [])}
     sent = load(os.path.join(DATA, "alerts_sent.json"), {})
     prev = load(os.path.join(DATA, "latest.json"), {})
+    catalog_prev = load(os.path.join(DATA, "catalog.json"), {})
+    changes_prev = load(os.path.join(DATA, "changes.json"), {})
+    sites = {k: v["site"] for k, v in retailers.items() if v.get("shopify") or k == "blink"}  # Shopify stores
+    prev_items = previous_items(prev, catalog_prev, sites)
     adapters = adapters if adapters is not None else ADAPTERS
 
     items, status = {}, {}
     if watch_mode:  # keep the items of skipped sources from the last full run
-        for it in prev.get("items", []):
+        for it in prev_items:
             if it["retailer"] in HEAVY:
                 items[it["id"]] = it
         status.update({k: v for k, v in prev.get("status", {}).items() if k in HEAVY})
@@ -178,7 +296,7 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
         for it in results[k].result():
             items[it["id"]] = it
     carried = {k for k in todo if status.get(k, {}).get("status") == "skipped"}
-    for it in prev.get("items", []):  # a source skipped for its visit window keeps yesterday's items (not re-recorded)
+    for it in prev_items:  # a source skipped for its visit window keeps yesterday's items (not re-recorded)
         if it["retailer"] in carried:
             items[it["id"]] = it
     for k in carried:
@@ -238,6 +356,9 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
         if (it["group"] in ("Groceries", "Supplements") or it["tags"]) and not {"pack_size_unverified", "price_outlier"} & set(it.get("checks", [])):
             it["unit"] = an.unit_prices(it["name"], it["price"]) or an.unit_prices(it.get("name_ar", ""), it["price"])
     an.compare(list(items.values()), retailers)
+    for it in items.values():
+        it["section"] = an.section(it)
+    an.brands(items.values())
 
     # coupons: manual + promo text auto-detected on fetched pages
     found = []
@@ -264,27 +385,29 @@ def main(today=None, adapters=None, watch_mode=False, flyers_fn=None, dining_fn=
     by_interest = {k: sorted((i for i in all_items if k in i["tags"] and an.rankable(i) and (i["was"] or i["a"]["verdict"] != "none")), key=best_value)
                    for k in interests}
 
-    recent = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
-
-    def changed_recently(pid):  # keeps latest.json well under Cloudflare Pages' 25 MiB per-file limit as history grows
-        h = history.get(pid, {"h": []})["h"]
-        return len(h) > 1 and h[-1][0] >= recent
-
-    watched = {m["id"] for w in watch for m in w.get("matches", [])} | {w.get("id") for w in watch}
-    # dashboard payload: discounted, price-changed, compared, tagged or watched items (full catalogue stays in history.json)
-    all_items = [i for i in all_items if i["was"] or i["a"]["verdict"] != "none" or i.get("compare") or i["id"] in watched or i["retailer"] == "manual"
-                 or i["tags"] and i["group"] not in ("Electronics",) or changed_recently(i["id"])]
+    fetched = set(todo) | {k for k, c in retailers.items() if c.get("shopify") and not watch_mode}
+    observed = {k for k, v in status.items() if v.get("status") in ("ok", "empty") and k in fetched - carried}
+    for k, v in status.items():  # date each source's prices were last fetched
+        v["checked"] = today if k in observed else prev.get("status", {}).get(k, {}).get("checked")
+    checked = {k: v["checked"] for k, v in status.items()}
     for it in all_items:
-        it["hist"] = history.get(it["id"], {}).get("h", [])[-90:]
-        it["first"] = history.get(it["id"], {}).get("first", today)
+        it["_h"] = history.get(it["id"])
+    catalog = sorted((pack(i, today, checked, sites) for i in all_items), key=lambda r: r["id"])
+    for it in all_items:
+        it.pop("_h", None)
+    change = changes(history, all_items, catalog_prev, changes_prev, observed, today)
+    last_full = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds") if not watch_mode else prev.get("last_full")
 
     save(os.path.join(DATA, "history.json"), history)
     save(os.path.join(DATA, "coupons_found.json"), found)
     save(os.path.join(DATA, "alerts_sent.json"), sent)
+    save(os.path.join(DATA, "catalog.json"), {"date": today, "items": catalog})
+    save(os.path.join(DATA, "changes.json"), change)
     save(os.path.join(DATA, "latest.json"), {
         "date": today, "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "mode": "watch" if watch_mode else "full",
+        "last_full": last_full, "schedule": schedule(), "count": len(catalog),
         "status": status, "retailers": retailers, "interests": interests, "coupons": coupons, "watch": watch,
-        "alerts": alerts, "flyers": flyers, "dining": dining, "items": all_items,
+        "alerts": alerts, "flyers": flyers, "dining": dining,
         "rules": {"min_observed": an.MIN_OBSERVED, "misleading_days": an.MISLEADING_DAYS, "min_coverage": an.MIN_COVERAGE},
     })
     if not watch_mode:

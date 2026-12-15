@@ -2,5 +2,5 @@
   "name": "q8-deal-radar",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test tests/functions.test.js" }
+  "scripts": { "test": "node --test tests/functions.test.js tests/search.test.js tests/i18n.test.js" }
 }

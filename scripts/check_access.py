@@ -36,7 +36,7 @@ def protected(status, location):
 
 def urls(project, domain=None):
     if project.endswith(".workers.dev"):  # Worker: <name>.<account>.workers.dev; previews are <alias>-<name>.<account>.workers.dev
-        out = [f"https://{project}{p}" for p in ("/", "/data/latest.json", "/data/history.json", "/api/watchlist", "/api/prices")]
+        out = [f"https://{project}{p}" for p in ("/", "/data/latest.json", "/data/history.json", "/data/catalog.json", "/data/changes.json", "/data/h/00.json", "/api/watchlist", "/api/prices", "/api/prefs")]
         out += [f"https://{secrets.token_hex(4)}-{project}/", f"https://preview-{project}/data/latest.json"]
         return out + ([f"https://{domain}/", f"https://{domain}/data/latest.json"] if domain else [])
     base = f"{project}.pages.dev"

@@ -7,8 +7,11 @@
   "workers_dev": true,
   "preview_urls": false,
   "keep_vars": true,
+  // Splits the price history into small files for product pages (scripts/build.mjs, Node only, no packages).
+  "build": { "command": "node scripts/build.mjs" },
   "assets": { "directory": "./docs", "binding": "ASSETS", "run_worker_first": true },
   // Counts failed logins (brute-force protection). SQLite-backed Durable Objects are on the Workers Free plan.
-  "durable_objects": { "bindings": [{ "name": "LOGIN_GUARD", "class_name": "LoginGuard" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LoginGuard"] }]
+  // Prefs: saved products and favourites, synced between your devices.
+  "durable_objects": { "bindings": [{ "name": "LOGIN_GUARD", "class_name": "LoginGuard" }, { "name": "PREFS", "class_name": "Prefs" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LoginGuard"] }, { "tag": "v2", "new_sqlite_classes": ["Prefs"] }]
 }

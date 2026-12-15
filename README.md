@@ -210,6 +210,24 @@ Many local fashion, perfume and supplement shops run on Shopify. If `https://STO
             "max_pages": 10, "delivery_fee": 1.5, "free_over": 15, "delivery_note": "from their shipping policy"}
 ```
 
+## The dashboard
+
+A mobile-first PWA in plain ES modules (no framework, no build step for the page itself). Light and dark themes, English and Arabic (full right-to-left layout).
+
+- **Home**: last successful update and next scheduled refresh, today's best deals, biggest drops since yesterday, new today, all-time lows, picks for you (from your saved items, favourite stores and categories, and recently viewed), recently viewed, and your watchlist hits.
+- **Browse** (`#/browse`): 11 sections (electronics, gaming, energy drinks, supplements, groceries, high-protein foods, clothing and footwear, camping and outdoor, gym, restaurants, other). Filter by store, brand, price range, minimum discount, deals only, all-time lows and availability. Sort by best, cheapest, biggest discount, newest or largest drop. Results load 48 at a time as you scroll.
+- **Search**: instant, typo-tolerant (edit distance 1-2), Arabic and English (Arabic letters are normalised, and common words map both ways, e.g. بروتين = protein). Suggestions jump to a section, brand, store or product.
+- **Product** (`#/p/<id>`): current, previous and store-claimed prices, unit price, interactive price-history chart (1M/3M/6M/1Y/All), lowest and highest recorded, the discount verdict with a confidence meter, the same product at other stores, save, price alert and a link to the retailer. Unavailable products show their last-known price and date.
+- **What changed** (`#/changes`): today vs the previous run: price drops, new products, price rises and products that went out of stock, plus unchanged.
+- **You** (`#/you`): favourite stores and categories, theme, language, My prices (manual entry and receipt scan), watchlist, compare, restaurant offers, flyers, coupons and source status. Saved items, favourites and recently viewed sync between your devices through `/api/prefs` (a Durable Object on the free plan).
+
+### Data files
+
+- `docs/data/catalog.json`: every current product, one compact row per line (short keys; fields at their default are left out, see `pack()` in `radar/run.py`).
+- `docs/data/changes.json`: what changed since the previous run.
+- `docs/data/latest.json`: run metadata only (date, source status, schedule, alerts, dining, flyers, coupons).
+- `docs/data/history.json`: full price history, the source of truth. At deploy, `scripts/build.mjs` splits it into 64 shards (`docs/data/h/NN.json`), so a product page loads about 1/64 of it.
+
 ## Running locally
 
 ```
@@ -217,7 +235,7 @@ python3 -m unittest discover -s tests -t .
 npm test                                   # Cloudflare Function tests (Node 20+)
 python3 -m radar.run                       # writes docs/data/
 python3 -m radar.run --watch               # watchlist only
-python3 -m http.server -d docs 8000        # open http://localhost:8000
+node scripts/build.mjs && python3 -m http.server -d docs 8000   # open http://localhost:8000 (no login locally)
 ```
 
 ## Good-citizen rules built in
@@ -232,7 +250,8 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 
 - GitHub's servers are outside Kuwait. A retailer could block or geo-vary those requests even though they worked from the test machine. Check the Sources tab after the first scheduled run.
 - Product names appear as each retailer publishes them: English for Xcite, Blink, Sultan Center and iHerb. The interface itself is bilingual.
-- `latest.json` keeps discounted, watched, compared, tagged or recently changed (30 days) items, which keeps it far below Cloudflare Pages' 25 MiB per-file limit (6 MB today). Price history stays in `history.json` (about 220 KB of repository growth a day after git compression).
+- `catalog.json` holds every current product (about 8 MB, 1.4 MB compressed, for 17,000 products), below the 25 MiB per-file limit. Search and filters stay fast at that size (about 0.1 s to index 30,000 products on a laptop). Price history stays in `history.json` (about 220 KB of repository growth a day after git compression).
+- Product images load from each retailer's own image server. If a retailer blocks hot-linking, a category icon is shown instead.
 - Retailers change their sites. When an adapter breaks, it shows as `error` on the Sources tab and in the daily issue.
 
 ## Files
@@ -243,7 +262,9 @@ python3 -m http.server -d docs 8000        # open http://localhost:8000
 | `radar/analysis.py` | Verdicts, confidence, unit prices, interest tags and alerts |
 | `radar/run.py` | Full run (`python -m radar.run`) or watch run (`--watch`) |
 | `config/*.json` | Retailers, interests, watchlist, manual coupons |
-| `docs/` | The dashboard (static PWA) and `data/` |
+| `docs/` | The dashboard: `index.html`, `app.js` (views), `search.js` (fuzzy AR/EN index), `chart.js`, `i18n.js`, `app.css`, `sw.js`, and `data/` |
+| `scripts/build.mjs` | Deploy build step: history shards |
+| `functions/api/prefs.js` | Saved items and favourites sync (Durable Object) |
 | `wrangler.jsonc`, `worker/`, `functions/`, `lib/` | Cloudflare Worker entry + Pages Functions: password login and session check on every path (fails closed), watchlist and price saving, run buttons |
 | `.github/workflows/daily.yml`, `watch.yml` | Schedules |
 | `scripts/check_access.py` | Outside-in check that every URL needs the login |

@@ -5,6 +5,7 @@ import { cleanWatchlist, cleanPrices, codec } from "../lib/github.js";
 import { onRequest as middleware } from "../functions/_middleware.js";
 import { checkPassword, configured, LIMITS, LoginGuard, makeHash, makeSession, validSession, COOKIE } from "../lib/auth.js";
 import worker from "../worker/index.js";
+import { cleanPrefs, Prefs } from "../functions/api/prefs.js";
 
 const PASSWORD = "correct horse battery staple";
 const HASH = await makeHash(PASSWORD);
@@ -18,7 +19,11 @@ function guardBinding() {
   return { idFromName: () => "id", get: () => ({ fetch: (url, init) => obj.fetch(new Request(url, init)) }) };
 }
 const ASSETS = { fetch: async (r) => new Response("asset " + new URL(r.url).pathname) };
-const wenv = () => ({ ...env, ASSETS, LOGIN_GUARD: guardBinding(), GITHUB_REPO: "o/r", GITHUB_TOKEN: "x" });
+function prefsBinding() {
+  const store = new Map(), obj = new Prefs({ storage: { get: async (k) => store.get(k), put: async (k, v) => store.set(k, v) } });
+  return { idFromName: () => "id", get: () => ({ fetch: (url, init) => obj.fetch(new Request(url, init)) }) };
+}
+const wenv = () => ({ ...env, ASSETS, LOGIN_GUARD: guardBinding(), PREFS: prefsBinding(), GITHUB_REPO: "o/r", GITHUB_TOKEN: "x" });
 const loginReq = (password, ip = "1.1.1.1", origin = ORIGIN) => new Request(ORIGIN + "/login", { method: "POST", body: new URLSearchParams({ password }), headers: { Origin: origin, "Content-Type": "application/x-www-form-urlencoded", "CF-Connecting-IP": ip } });
 
 test("password hash and session signing", async () => {
@@ -50,7 +55,8 @@ test("every protected route refuses requests without a valid session", async () 
   const e = wenv(), forged = (await makeSession(env)).slice(0, -2) + "AA";
   const paths = ["/", "/index.html", "/data/latest.json", "/data/history.json", "/manifest.webmanifest", "/sw.js", "/receipt.js",
     "/vendor/tesseract/worker.min.js", "/vendor/tesseract/eng.traineddata.gz", "/icons/icon-192.png", "/_headers", "/nope",
-    "/api/watchlist", "/api/prices", "/api/run", "/api/nope"];
+    "/api/watchlist", "/api/prices", "/api/run", "/api/prefs", "/api/nope", "/data/catalog.json", "/data/changes.json", "/data/h/00.json",
+    "/app.js", "/app.css", "/search.js"];
   for (const p of paths) for (const cookie of [null, forged, "garbage"]) {
     for (const method of ["GET", "HEAD", "POST", "PUT", "DELETE"]) {
       const r = await worker.fetch(req(cookie, { method, headers: { Origin: ORIGIN, "Content-Type": "application/json" } }, p), e);
@@ -141,3 +147,20 @@ test("base64 codec round-trips large Arabic text", () => {
   assert.equal(codec.unb64(codec.b64(s)), s);
 });
 
+
+test("prefs sync: validated, newest wins, signed-in only", async () => {
+  const e = wenv(), s = await makeSession(env);
+  const put = (body) => worker.fetch(req(s, { method: "PUT", body: typeof body === "string" ? body : JSON.stringify(body), headers: { Origin: ORIGIN, "Content-Type": "application/json" } }, "/api/prefs"), e);
+  assert.deepEqual(await (await worker.fetch(req(s, {}, "/api/prefs"), e)).json(), { saved: [], favR: [], favK: [], viewed: [], updated: 0 });
+  assert.equal((await put({ saved: ["xcite:1", "xcite:1"], favR: ["blink"], theme: "dark", lang: "ar", updated: 5, extra: "dropped" })).status, 200);
+  let got = await (await worker.fetch(req(s, {}, "/api/prefs"), e)).json();
+  assert.deepEqual(got, { saved: ["xcite:1"], favR: ["blink"], favK: [], viewed: [], updated: 5, theme: "dark", lang: "ar" });
+  await put({ saved: [], updated: 3 });  // older state from another device: ignored
+  assert.deepEqual((await (await worker.fetch(req(s, {}, "/api/prefs"), e)).json()).saved, ["xcite:1"]);
+  for (const bad of ["{", "[]", { saved: "x" }, { saved: [1] }, { saved: Array(501).fill("a") }, { favR: ["x".repeat(41)] }])
+    assert.equal((await put(bad)).status, 400, JSON.stringify(bad).slice(0, 40));
+  assert.equal((await put("x".repeat(70000))).status, 413);
+  assert.equal((await worker.fetch(req(s, { method: "PUT", body: "{}", headers: { Origin: "https://evil.example", "Content-Type": "application/json" } }, "/api/prefs"), e)).status, 403);
+  assert.equal((await worker.fetch(req(s, {}, "/api/prefs"), { ...e, PREFS: undefined })).status, 404);
+  assert.throws(() => cleanPrefs(null));
+});

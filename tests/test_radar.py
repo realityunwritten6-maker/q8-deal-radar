@@ -256,6 +256,7 @@ class AccessCheck(unittest.TestCase):
         self.assertEqual(len([u for u in ca.urls("p") if ".p.pages.dev" in u]), 3)  # random deployment hash, branch alias, branch alias data
         w = ca.urls("q8.me.workers.dev")
         self.assertIn("https://q8.me.workers.dev/data/history.json", w)
+        self.assertIn("https://q8.me.workers.dev/data/catalog.json", w)
         self.assertEqual(len([u for u in w if "-q8.me.workers.dev" in u]), 2)  # preview URLs
 
 
@@ -431,7 +432,10 @@ class EndToEnd(unittest.TestCase):
             out = json.load(open(os.path.join(d, "data", "latest.json")))
             self.assertEqual(out["status"]["bad"]["status"], "error")
             self.assertEqual(out["status"]["tsawq"]["status"], "error")
-            self.assertEqual(out["items"][0]["a"]["verdict"], "insufficient_history")
+            cat = json.load(open(os.path.join(d, "data", "catalog.json")))
+            self.assertEqual({r["id"]: r.get("v", "none") for r in cat["items"]}["t:1"], "insufficient_history")
+            self.assertIn("oos:1", {r["id"] for r in cat["items"]})  # the catalogue keeps unavailable products
+            self.assertNotIn("items", out)
             self.assertEqual(len(out["alerts"]), 1)
             self.assertTrue(os.path.exists(os.path.join(d, "data", "alert.md")))
             # watch run: heavy source skipped, its items kept, same alert not repeated
@@ -455,13 +459,70 @@ class EndToEnd(unittest.TestCase):
             skipped = mock.Mock(side_effect=sources.OutsideVisitWindow("outside window"))
             self.run_main(d, adapters={"best": skipped})  # e.g. "Full refresh" pressed in the afternoon
             out = json.load(open(os.path.join(d, "data", "latest.json")))
+            cat = {r["id"]: r for r in json.load(open(os.path.join(d, "data", "catalog.json")))["items"]}
             self.assertEqual((out["status"]["best"]["status"], out["status"]["best"]["count"]), ("skipped", 1))
-            self.assertIn("best:1", {i["id"] for i in out["items"]})
+            self.assertIn("best:1", cat)
             self.assertEqual(json.load(open(os.path.join(d, "data", "history.json")))["best:1"]["d"], 1)
-            carried = next(i for i in out["items"] if i["id"] == "best:1")
-            self.assertIn("not_current", carried["a"]["flags"])  # shown as last known price
-            self.assertEqual(carried["checked"], T)
-            self.assertIn("manual:co-op-red-bull", {i["id"] for i in out["items"]})
+            self.assertIn("not_current", cat["best:1"]["fl"])  # shown as last known price
+            self.assertEqual(out["status"]["best"]["checked"], T)
+            self.assertIn("manual:co-op-red-bull", cat)
+
+class Catalog(unittest.TestCase):
+    def test_sections(self):
+        S = lambda **kw: an.section(it(1, **kw))
+        self.assertEqual(S(name="Red Bull 250ml", tags=["energy"], group="Groceries"), "energy")
+        self.assertEqual(S(name="Chicken breast 1kg", group="Groceries"), "protein_food")
+        self.assertEqual(S(name="صدور دجاج", group="Groceries"), "protein_food")
+        self.assertEqual(S(name="Basmati rice 5kg", group="Groceries"), "groceries")
+        # Arabic matches whole words: أبيض (white) is not بيض (eggs), محمصة (roasted) is not حمص
+        self.assertEqual(S(name="Led Bulb E27", name_ar="لمبة أبيض دافئ", group="Groceries"), "groceries")
+        self.assertEqual(S(name="Coffee", name_ar="قهوة محمصة", group="Groceries"), "groceries")
+        self.assertEqual(S(name="Eggs", name_ar="البيض الطازج", group="Groceries"), "protein_food")
+        self.assertEqual(S(name="Nike running shoes", group="Electronics"), "clothing")
+        self.assertEqual(S(name="DualSense controller", group="Gaming"), "gaming")
+        self.assertEqual(S(name="Tent 4 person", group="Electronics", category="Outdoor & Travel"), "outdoor")
+        self.assertEqual(S(name="Dior Sauvage", group="Electronics", category="Perfumes"), "other")
+        self.assertEqual(S(name="Samsung TV", group="Electronics", category="Smart TV"), "electronics")
+        self.assertEqual(S(name="Whey 2lb", group="Supplements"), "supplements")
+        self.assertEqual(S(name="Adjustable dumbbell", group="Electronics", tags=["gym"]), "gym")
+
+    def test_brands_need_three_products(self):
+        xs = [it(1, name=n) for n in ("Sony WH-1000", "Sony PS5", "sony TV", "Bose QC", "Wireless mouse", "Wireless pad", "Wireless kb")]
+        an.brands(xs)
+        self.assertEqual([x["brand"] for x in xs], ["Sony", "Sony", "Sony", None, None, None, None])
+
+    def test_pack_unpack_roundtrip(self):
+        x = it(5, 8, name_ar="شيء", model=["ab12"])
+        x.update(a=an.judge(x, hist(2, [(2, 6, 8), (0, 5, 8)]), T), section="other", tags=[], delivery=1, brand=None,
+                 _h=hist(2, [(2, 6, 8), (0, 5, 8)]))
+        x["url"] = "https://shop.example/products/1"
+        sites = {"t": "https://shop.example"}
+        row = run.pack(x, T, {"t": T}, sites)
+        self.assertEqual((row["pp"], row["pd"], row.get("lo"), row["hi"], row["s"]), (6, T, None, 6, True))  # lo omitted: equals price
+        self.assertNotIn("ck", row)  # checked today with its source: not repeated on every row
+        self.assertNotIn("u", row)   # Shopify URL rebuilt from the store address
+        back = run.unpack(row, sites)
+        self.assertEqual(back, {k: x[k] for k in ("id", "name", "name_ar", "retailer", "url", "price", "was", "category", "image", "in_stock", "model")})
+
+    def test_changes(self):
+        y = days_ago(1, T)
+        history = {"t:new": {"n": "N", "r": "t", "first": T, "seen": T, "h": [[T, 5, None]]},
+                   "t:down": {"n": "D", "r": "t", "first": y, "seen": T, "h": [[y, 10, None], [T, 8, None]]},
+                   "t:end": {"n": "E", "r": "t", "first": y, "seen": T, "h": [[y, 8, 10], [T, 8, None]]},  # sale ended, same price
+                   "t:same": {"n": "S", "r": "t", "first": y, "seen": T, "h": [[y, 3, None]]},
+                   "t:gone": {"n": "G", "r": "t", "first": y, "seen": y, "h": [[y, 7, None]]},
+                   "t:oos": {"n": "O", "r": "t", "first": y, "seen": y, "h": [[y, 4, None]]},
+                   "z:skip": {"n": "Z", "r": "z", "first": y, "seen": y, "h": [[y, 4, None]]}}
+        items = [it(5, id="t:new"), it(8, id="t:down"), it(8, id="t:end"), it(3, id="t:same"), it(4, id="t:oos", in_stock=False)]
+        c = run.changes(history, items, {"items": [{"id": "t:gone", "n": "G", "r": "t", "i": "img"}]}, {}, {"t"}, T)
+        self.assertEqual((c["new"], c["dropped"], c["raised"], c["unchanged"]), (["t:new"], ["t:down"], ["t:end"], 1))
+        ex = {e["id"]: e for e in c["expired"]}
+        self.assertEqual(set(ex), {"t:gone", "t:oos"})  # z was not fetched today: not judged
+        self.assertEqual((ex["t:gone"]["i"], ex["t:gone"]["gone"], ex["t:oos"]["gone"], ex["t:oos"]["last"]), ("img", True, False, 4))
+
+    def test_schedule_reads_workflow_crons(self):
+        self.assertEqual(run.schedule()["full"][0], "17 4 * * *")
+
 
 if __name__ == "__main__":
     unittest.main()

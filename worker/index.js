@@ -4,12 +4,14 @@ import { onRequest as requireSession } from "../functions/_middleware.js";
 import * as watchlist from "../functions/api/watchlist.js";
 import * as prices from "../functions/api/prices.js";
 import * as run from "../functions/api/run.js";
+import * as prefs from "../functions/api/prefs.js";
 import { checkPassword, clearCookie, configured, guard, makeSession, sessionCookie } from "../lib/auth.js";
 import { loginPage, setupPage } from "./pages.js";
 import HEADERS from "./headers.js";
 export { LoginGuard } from "../lib/auth.js";
+export { Prefs } from "../functions/api/prefs.js";
 
-const API = { "/api/watchlist": watchlist, "/api/prices": prices, "/api/run": run };
+const API = { "/api/watchlist": watchlist, "/api/prices": prices, "/api/run": run, "/api/prefs": prefs };
 const match = (pattern, path) => pattern.endsWith("*") ? path.startsWith(pattern.slice(0, -1)) : path === pattern;
 const sameOrigin = (request) => request.headers.get("Origin") === new URL(request.url).origin;
 

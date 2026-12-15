@@ -311,3 +311,62 @@ def new_alerts(watch, items_by_id, sent, today):
             out.append({"label": w.get("label") or w.get("query") or it["name"], "id": it["id"], "name": it["name"],
                         "retailer": it["retailer"], "price": it["price"], "url": it["url"], "why": why})
     return out
+
+
+# ---------- dashboard categories and brands ----------
+SECTIONS = ["electronics", "gaming", "energy", "supplements", "groceries", "protein_food", "clothing", "outdoor", "gym", "other"]
+_PROTEIN_FOOD = re.compile(r"chicken|turkey breast|beef|steak|mince|\blamb\b|meat|tuna|salmon|sardine|shrimp|prawn|\bfish\b|\beggs?\b|greek yog|skyr|"
+                           r"cottage cheese|protein bar|high protein|protein (?:pudding|yog|milk|shake|cookie|chips)|lentil|chickpea|"
+                           # Arabic words: whole word, optionally with و/ب/ال prefixes, so أبيض (white) is not بيض (eggs)
+                           r"(?<![\u0600-\u06FF])(?:و|ب|ف)?(?:ال)?(?:دجاج|لحم|تونة|تونه|سلمون|روبيان|سمك|بيض|زبادي يوناني|عدس|حمص)ة?(?![\u0600-\u06FF])")
+_FOOTWEAR = re.compile(r"\bshoes?\b|sneakers?|trainers|boots?\b|sandals?|slides\b|حذاء|أحذية")
+_OTHER_CATS = {"perfumes", "baby care", "pet must-haves", "toys & kids essentials", "home & living", "cleaning & laundry",
+               "personal care", "home accessories", "watches", "proudly kuwaiti", "debit/credit card skin"}
+
+
+def section(it):
+    """One of SECTIONS: the dashboard's category for a product."""
+    text = f" {it['name']} {it.get('name_ar', '')} ".lower()
+    cat, grp, tags = (it.get("category") or "").strip().lower(), it.get("group"), it.get("tags", [])
+    if "energy" in tags or cat == "energy drinks":
+        return "energy"
+    if grp == "Supplements":
+        return "supplements"
+    if grp == "Gym equipment" or "gym" in tags:
+        return "gym"
+    if grp == "Groceries":
+        return "protein_food" if _PROTEIN_FOOD.search(text) or "chicken" in tags else "groceries"
+    if grp == "Clothing" or _FOOTWEAR.search(text) and grp != "Gaming":
+        return "clothing"
+    if grp == "Camping & outdoor" or "camping" in tags or cat == "outdoor & travel":
+        return "outdoor"
+    if grp == "Gaming" or "gaming" in tags:
+        return "gaming"
+    if cat in _OTHER_CATS or cat.startswith("health, gym") or grp not in ("Electronics",):
+        return "other"
+    return "electronics"
+
+
+_NOT_BRAND = {"the", "new", "original", "gaming", "wireless", "men's", "women's", "mens", "womens", "kids", "set", "pack", "premium",
+              "smart", "portable", "mini", "pro", "professional", "electric", "digital", "classic", "organic", "fresh", "black",
+              "white", "red", "blue", "large", "small", "a", "an", "for", "with", "and", "by", "in", "of", "unisex", "official"}
+
+
+def brands(items):
+    """Brand = an item's first word (or first two, e.g. "Lian Li") when at least 3 products start with it.
+    A heuristic: most feeds do not name the brand."""
+    words = lambda i: [re.sub(r"[^\w&'+-]", "", w).lower() for w in i["name"].split()[:2]] + [""]
+    one, two = {}, {}
+    for i in items:
+        a, b = words(i)[:2]
+        one[a] = one.get(a, 0) + 1
+        two[(a, b)] = two.get((a, b), 0) + 1
+    for i in items:
+        a, b = words(i)[:2]
+        ok = one[a] >= 3 and a not in _NOT_BRAND and len(a) > 1 and not re.fullmatch(r"[\d.]+|i\d|[\d]+\w{0,2}", a) and not re.search(r"[\u0600-\u06ff]", a)
+        if not ok:
+            i["brand"] = None
+            continue
+        pair = re.fullmatch(r"[a-z]{2,}", b) and b not in _NOT_BRAND and two[(a, b)] >= 3 and two[(a, b)] >= 0.95 * one[a]
+        name = f"{a} {b}" if pair else a
+        i["brand"] = name.upper() if len(name) <= 3 else name.title()

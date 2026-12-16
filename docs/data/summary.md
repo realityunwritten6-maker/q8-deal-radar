@@ -19,10 +19,10 @@ _Price history is still building. A discount is compared with prices we actually
 ### Creatine / كرياتين
 
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
+- [Body Builder - Creatine Monohydrate - Mojito - 50 Servings](https://www.sporter.com/en-kw/body-builder-creatine-monohydrate-67294/) · sporter · 6.320 KD · 0.126 KD/serving
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
-- [Universal Nutrition - Animal Chews Creatine - Grape Flavor - 120 Chewable Tablet](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59466/) · sporter · 11.800 KD
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -30,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
+- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.500 KD · 1.111 KD/kg
 - [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.290 KD · 1.290 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
 - [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
-- [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -111,13 +111,13 @@ _Price history is still building. A discount is compared with prices we actually
 ## Sources / المصادر
 
 - iherb: ok (136)
-- taw9eel: ok (251)
-- sporter: ok (267)
-- best: ok (910)
-- xcite: ok (4051)
-- sultan: ok (291)
+- taw9eel: ok (254)
+- sporter: ok (268)
+- best: ok (915)
+- xcite: ok (4056)
+- sultan: ok (295)
 - blink: ok (10000)
-- akelny: ok (318)
+- akelny: ok (323)
 - sss: ok (1161)
 - manual: ok (0)
 - flyers: ok (72)

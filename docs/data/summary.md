@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-15
+# Q8 Deal Radar · 2026-12-16
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -30,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.500 KD · 1.111 KD/kg
-- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
+- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.290 KD · 1.290 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
-- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
+- [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
+- [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -57,31 +57,31 @@ _Price history is still building. A discount is compared with prices we actually
 - [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
 - [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
 - [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
-- [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
-- [NBA Bounce (PS5)](https://www.xcite.com/nba-bounce-ps5/p) · xcite · 3.900 KD
+- [Fanatec CSL Elite Steering Wheel WRC PURE QR2L, CRD-9020016-WW- Black](https://www.xcite.com/fanatec-csl-elite-steering-wheel-wrc-pure-qr2l-crd-9020016-ww-black/p) · xcite · 99.900 KD · 49.950 KD/L
+- [Fanatec CSL DD BK180+QR2L Steering Wheel Base, 8 Nm Torque, CSL_DD_QR2L_180_EU- ](https://www.xcite.com/fanatec-csl-dd-bk180-qr2l-steering-wheel-base-8-nm-torque-csl-dd-qr2l-180-eu-black/p) · xcite · 191.900 KD · 95.950 KD/L
 
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
-- [90000Mah Portable Power Station With 4 Usb Ports Car Starter And Led Bulb](https://www.taw9eel.com/90000mah-portable-power-station-with-4-usb-ports-car-starter-and-led-bulb.html) · taw9eel · 47.950 KD · 0.533 KD/L
-- [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
-- [Natural Wood African Charcoal 4Kg](https://www.taw9eel.com/natural-wood-african-charcoal-4kg.html) · taw9eel · 3.500 KD · 0.875 KD/kg
+- [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
+- [Pepsi Zero Sugar Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-zero-sugar-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
+- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 
-## 📰 New flyers / عروض جديدة (77)
+## 📰 New flyers / عروض جديدة (72)
 
+- [Salwa Co-operative Society – Salwa Co-operative Society – Vegetable & Fruit Festival (16 December 2](https://ads21.net/kw/salwa-coop/vegetable-fruit-festival-5/) until 2026-12-16
+- [Nesto – Nesto – DECEMBER DELIGHTS - Mahboula Block 03 (16 – 20 December 2026)](https://ads21.net/kw/nesto/december-delights-mahboula-block-03-4/) until 2026-12-20
+- [Nesto – Nesto – DECEMBER DELIGHTS - Mahboula Block 01, Block 02 (16 – 20 Decem](https://ads21.net/kw/nesto/december-delights-mahboula-block-01-block-02-3/) until 2026-12-20
+- [Nesto – Nesto – DECEMBER DELIGHTS - Mirqab Block 09 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-mirqab-block-09-10/) until 2026-12-21
+- [Nesto – Nesto – DECEMBER DELIGHTS - Fahaheel Block 07, Farwaniya Block 01,04 &](https://ads21.net/kw/nesto/december-delights-fahaheel-block-07-farwaniya-block-01-04-06-jahra-block-04/) until 2026-12-21
+- [Nesto – Nesto – DECEMBER DELIGHTS - Fahaheel Block 08, Block 07 & Khan Mall, H](https://ads21.net/kw/nesto/december-delights-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-21
+- [Nesto – Nesto – DECEMBER DELIGHTS - Hawally Block 07 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-hawally-block-07/) until 2026-12-21
+- [Nesto – Nesto – DECEMBER DELIGHTS - Farwaniya Block 04 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-farwaniya-block-04/) until 2026-12-21
+- [Nesto – Nesto – FRESH SAMAK (15 – 16 December 2026)](https://ads21.net/kw/nesto/fresh-samak-12/) until 2026-12-16
 - [Mishref Co-operative Society – Mishref Co-operative Society – Up to 50% Offers (14 – 23 December 2026](https://ads21.net/kw/mishref-coop/up-to-50-offers/) until 2026-12-23
-- [Nesto – Nesto – 2 DAYS MEGA DEALS (14 – 15 December 2026)](https://ads21.net/kw/nesto/2-days-mega-deals-1/) until 2026-12-15
-- [Nesto – Nesto – BIG MID WEEK (14 – 15 December 2026)](https://ads21.net/kw/nesto/big-mid-week-1/) until 2026-12-15
-- [123 Supermarket – 123 Supermarket – Best Deal (10 – 15 December 2026)](https://ads21.net/kw/123-supermarket/best-deal/) until 2026-12-15
+- [Grand Hypermarket – Grand Hypermarket – AMAZING FRESH DEALS (14 – 20 December 2026)](https://ads21.net/kw/grand-hypermarket/amazing-fresh-deals/) until 2026-12-20
 - [Metro Hypermarket – Metro Hypermarket – December Savings (10 – 16 December 2026)](https://ads21.net/kw/metro-hypermarket/december-savings/) until 2026-12-16
-- [HyperMax – HyperMax – Maximum savings (10 – 22 December 2026)](https://ads21.net/kw/hypermax/maximum-savings-1/) until 2026-12-22
-- [The Sultan Center – The Sultan Center – Winter Savings (10 – 16 December 2026)](https://ads21.net/kw/the-sultan-center/winter-savings/) until 2026-12-16
-- [The Sultan Center – The Sultan Center – Best Prices for Outdoor (10 – 16 December 2026)](https://ads21.net/kw/the-sultan-center/best-prices-for-outdoor/) until 2026-12-16
-- [The Sultan Center – The Sultan Center – Exclusive offers (10 – 16 December 2026)](https://ads21.net/kw/the-sultan-center/exclusive-offers-7/) until 2026-12-16
-- [Sabsah Hypermarket – Sabsah Hypermarket – Coolest Winter (9 – 15 December 2026)](https://ads21.net/kw/sabsah-hypermarket/coolest-winter/) until 2026-12-15
-- [Costo Supermarket – Costo Supermarket – 16th Anniversary Festival (9 – 15 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival/) until 2026-12-15
-- [Mango Hyper – Mango Hyper – Best Budget Deals (9 – 15 December 2026)](https://ads21.net/kw/mango-hyper/best-budget-deals/) until 2026-12-15
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -111,16 +111,16 @@ _Price history is still building. A discount is compared with prices we actually
 ## Sources / المصادر
 
 - iherb: ok (136)
-- taw9eel: ok (259)
-- sporter: ok (268)
-- best: ok (918)
-- xcite: ok (4072)
-- sultan: ok (294)
-- sss: ok (1161)
+- taw9eel: ok (251)
+- sporter: ok (267)
+- best: ok (910)
+- xcite: ok (4051)
+- sultan: ok (291)
 - blink: ok (10000)
 - akelny: ok (318)
+- sss: ok (1161)
 - manual: ok (0)
-- flyers: ok (77)
+- flyers: ok (72)
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

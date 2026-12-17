@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-16
+# Q8 Deal Radar · 2026-12-17
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -22,7 +22,7 @@ _Price history is still building. A discount is compared with prices we actually
 - [Body Builder - Creatine Monohydrate - Mojito - 50 Servings](https://www.sporter.com/en-kw/body-builder-creatine-monohydrate-67294/) · sporter · 6.320 KD · 0.126 KD/serving
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
-- [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
+- [ALLMAX, Creatine, Pharmaceutical Grade, 3.53 oz (100 g)](https://kw.iherb.com/pr/allmax-creatine-pharmaceutical-grade-3-53-oz-100-g/67689) · iherb · 1.587 KD · 15.858 KD/kg
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -32,9 +32,9 @@ _Price history is still building. A discount is compared with prices we actually
 
 - [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.500 KD · 1.111 KD/kg
-- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.290 KD · 1.290 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
-- [Sadia Chicken Breast Fillets 750 g](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-750-g) · sultan · 1.190 KD · 1.587 KD/kg
+- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
+- [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -63,25 +63,25 @@ _Price history is still building. A discount is compared with prices we actually
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
+- [صندوق تبريد 2 في 1 سعة 16 لترًا مع أدوات مائدة](https://www.taw9eel.com/صندوق-تبريد-2-في-1-سعة-16-لترًا-مع-أدوات-مائدة.html) · taw9eel · 7.250 KD · 0.453 KD/L
+- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6.html) · taw9eel · 5.500 KD · 0.458 KD/kg
 - [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 - [Pepsi Zero Sugar Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-zero-sugar-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
-- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 
-## 📰 New flyers / عروض جديدة (72)
+## 📰 New flyers / عروض جديدة (75)
 
-- [Salwa Co-operative Society – Salwa Co-operative Society – Vegetable & Fruit Festival (16 December 2](https://ads21.net/kw/salwa-coop/vegetable-fruit-festival-5/) until 2026-12-16
+- [Costo Supermarket – Costo Supermarket – 16TH ANNIVERSARY FESTIVAL (16 – 22 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival-1/) until 2026-12-22
+- [Mango Hyper – Mango Hyper – PRICE SURPRISE (16 – 22 December 2026)](https://ads21.net/kw/mango-hyper/price-surprise/) until 2026-12-22
+- [The Sultan Center – The Sultan Center – 750 Fils Offer is Back (16 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-1/) until 2026-12-29
+- [City Hypermarket – City Hypermarket – Exclusive Deals (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-1/) until 2026-12-29
+- [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 2 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-2/) until 2026-12-29
+- [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 3 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-3/) until 2026-12-29
 - [Nesto – Nesto – DECEMBER DELIGHTS - Mahboula Block 03 (16 – 20 December 2026)](https://ads21.net/kw/nesto/december-delights-mahboula-block-03-4/) until 2026-12-20
 - [Nesto – Nesto – DECEMBER DELIGHTS - Mahboula Block 01, Block 02 (16 – 20 Decem](https://ads21.net/kw/nesto/december-delights-mahboula-block-01-block-02-3/) until 2026-12-20
 - [Nesto – Nesto – DECEMBER DELIGHTS - Mirqab Block 09 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-mirqab-block-09-10/) until 2026-12-21
 - [Nesto – Nesto – DECEMBER DELIGHTS - Fahaheel Block 07, Farwaniya Block 01,04 &](https://ads21.net/kw/nesto/december-delights-fahaheel-block-07-farwaniya-block-01-04-06-jahra-block-04/) until 2026-12-21
 - [Nesto – Nesto – DECEMBER DELIGHTS - Fahaheel Block 08, Block 07 & Khan Mall, H](https://ads21.net/kw/nesto/december-delights-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-21
 - [Nesto – Nesto – DECEMBER DELIGHTS - Hawally Block 07 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-hawally-block-07/) until 2026-12-21
-- [Nesto – Nesto – DECEMBER DELIGHTS - Farwaniya Block 04 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-farwaniya-block-04/) until 2026-12-21
-- [Nesto – Nesto – FRESH SAMAK (15 – 16 December 2026)](https://ads21.net/kw/nesto/fresh-samak-12/) until 2026-12-16
-- [Mishref Co-operative Society – Mishref Co-operative Society – Up to 50% Offers (14 – 23 December 2026](https://ads21.net/kw/mishref-coop/up-to-50-offers/) until 2026-12-23
-- [Grand Hypermarket – Grand Hypermarket – AMAZING FRESH DEALS (14 – 20 December 2026)](https://ads21.net/kw/grand-hypermarket/amazing-fresh-deals/) until 2026-12-20
-- [Metro Hypermarket – Metro Hypermarket – December Savings (10 – 16 December 2026)](https://ads21.net/kw/metro-hypermarket/december-savings/) until 2026-12-16
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -110,17 +110,17 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (136)
-- taw9eel: ok (254)
+- iherb: ok (137)
+- taw9eel: ok (239)
 - sporter: ok (268)
-- best: ok (915)
-- xcite: ok (4056)
-- sultan: ok (295)
+- best: ok (914)
+- sultan: ok (293)
+- xcite: ok (4057)
 - blink: ok (10000)
 - akelny: ok (323)
-- sss: ok (1161)
+- sss: ok (1162)
 - manual: ok (0)
-- flyers: ok (72)
+- flyers: ok (75)
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

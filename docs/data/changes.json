@@ -8,13 +8,23 @@
 "taw9eel"
 ],
 "new":[
-"sultan:100402582",
 "iherb:146675",
 "iherb:109116",
-"iherb:58451"
+"iherb:58451",
+"taw9eel:436824"
 ],
-"dropped":[],
-"raised":[],
+"dropped":[
+"sultan:300215193",
+"sultan:100395318",
+"sultan:100392194",
+"sultan:301506777"
+],
+"raised":[
+"sultan:303490991",
+"sultan:304887712",
+"sultan:300671711",
+"sultan:303547265"
+],
 "expired":[
 {"id":"sultan:305013822","n":"Kiri Spreadable Cream Cheese Portions 2 x 24 Pieces 2 x 400 g","r":"sultan","last":2.55,"gone":true},
 {"id":"sultan:304807399","n":"Cadbury Dairy Milk Hazelnut Chocolate 160 g","r":"sultan","last":0.75,"gone":true},
@@ -34,7 +44,6 @@
 {"id":"sultan:303352169","n":"Khazan Chicken Escalope Breaded Fillet 400g","r":"sultan","last":1.45,"gone":true},
 {"id":"sultan:304951673","n":"Al Kabeer Zing Chicken Fillets Non Spicy 750 g","r":"sultan","last":1.99,"gone":true},
 {"id":"iherb:83283","n":"California Gold Nutrition, L-Theanine, Featuring AlphaWave®, 100 mg, 60 Veggie Capsules","r":"iherb","last":2.248,"gone":true},
-{"id":"iherb:158813","n":"Vitacost, Everyday Essentials, Omega-3 Fish Oil, Natural Lemon, 1,000 mg, 150 Softgels","r":"iherb","last":2.158,"gone":true},
 {"id":"taw9eel:449637","n":"American Luggage Travel Bags Set 3 Pieces 20 24 28","r":"taw9eel","last":24.99,"gone":true},
 {"id":"taw9eel:433080","n":"ذرة مقلية بنكهة الباربيكيو 200 جم تركيا بيكس من توصيل","r":"taw9eel","last":0.35,"gone":true},
 {"id":"taw9eel:433077","n":"Healthy Nuts Fruits 250G Kuwait Picks By Taw9Eel","r":"taw9eel","last":1.55,"gone":true},
@@ -52,7 +61,6 @@
 {"id":"taw9eel:260617","n":"سيارا دجاج تكا 350 جم","na":"سيارا دجاج تكا 350 جم","r":"taw9eel","u":"https://www.taw9eel.com/سيارا-دجاج-تكا-350-جم.html","k":"protein_food","c":"Meat & poultry","last":1.36,"gone":true},
 {"id":"taw9eel:86118","n":"نسكافيه دولتشي جوستو قهوة اسبريسو 88 جم 16 كبسولة 3 حبة","r":"taw9eel","last":6.2,"gone":true},
 {"id":"taw9eel:413239","n":"Ensure Max Protein Milk Chocolate Nutrition Shake 330 Ml 5 1 Free","r":"taw9eel","last":7.45,"gone":true},
-{"id":"sultan:300371508","n":"Sultan Fresh Chicken Whole Chicken Tray Avg. 700-800 g","r":"sultan","last":0.95,"gone":true},
 {"id":"sultan:303587540","n":"Alyoum Chicken Thigh Fillet 450 g","r":"sultan","last":2.11,"gone":true},
 {"id":"taw9eel:378127","n":"Apple Ipad A16 11 Wifi 1","r":"taw9eel","last":144.9,"gone":true},
 {"id":"taw9eel:448959","n":"Anker Power Bank 25000Mah 165W With Built In Usb C Retractable Cable 1","r":"taw9eel","last":20.99,"gone":true},
@@ -99,5 +107,5 @@
 {"id":"sultan:304806290","n":"Pampers Ultimate Comfort Pants Diapers Size 6 (16+ kg) 54 Diapers","r":"sultan","last":6.99,"gone":true},
 {"id":"sultan:304646484","n":"Puck Evaporated Milk 170 g","r":"sultan","last":0.15,"gone":true}
 ],
-"unchanged":788
+"unchanged":779
 }

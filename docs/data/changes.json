@@ -8,15 +8,18 @@
 "taw9eel"
 ],
 "new":[
-"sultan:302997601",
 "sultan:101400900",
-"sultan:100472627",
-"iherb:18104"
+"iherb:97396"
 ],
-"dropped":[],
+"dropped":[
+"sultan:304194588",
+"taw9eel:12953"
+],
 "raised":[
 "iherb:146675",
-"iherb:146674"
+"iherb:146674",
+"taw9eel:364921",
+"taw9eel:366101"
 ],
 "expired":[
 {"id":"sultan:303300086","n":"Pears Syria (Big Tray) Avg. 600 - 700 g","r":"sultan","last":0.795,"gone":true},
@@ -31,14 +34,12 @@
 {"id":"sultan:101409424","n":"Shani Fruit Flavor Soft Drink 30 x 150 ml","r":"sultan","last":2.1,"gone":true},
 {"id":"sultan:100402414","n":"Rainbow Evaporated Milk Original 10 x 14 ml","r":"sultan","last":0.405,"gone":true},
 {"id":"sultan:301977368","n":"Johnson's Cotton Make Up Pads 2 + 1 Free 80 pcs","r":"sultan","last":1.29,"gone":true},
-{"id":"sultan:304385843","n":"Oreo Original Cookies Value Pack 12 x 36.8 g","r":"sultan","u":"https://www.sultan-center.com/product/oreo-original-cookies-value-pack-12-x-368-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/304385843_1.jpg","k":"groceries","c":"Snacks","last":0.79,"gone":true},
 {"id":"sultan:302869633","n":"Sultan Drinking Water 6 x 1.5 L","r":"sultan","last":0.33,"gone":true},
 {"id":"sultan:302869617","n":"Sultan Drinking Water 12 x 350 ml","r":"sultan","last":0.3,"gone":true},
 {"id":"sultan:100492776","n":"McCain Super Wedges Seasoned Fried Potatoes Skin-on 750 g","r":"sultan","last":0.75,"gone":true},
 {"id":"sultan:100502880","n":"Green Giant Sweet Corn On The Cob 4 pieces","r":"sultan","last":1.27,"gone":true},
 {"id":"sultan:100398794","n":"McCain Traditionnelles Straight Cut Potato Fries 2.5 kg","r":"sultan","last":2.29,"gone":true},
 {"id":"sultan:100505344","n":"Mccain Golden Long French Fried Potatoes 750 g","r":"sultan","last":0.925,"gone":true},
-{"id":"sultan:100513708","n":"Paysan Breton garlic & Herbs goat Cheese 100g","r":"sultan","u":"https://www.sultan-center.com/product/paysan-breton-garlic-and-herbs-goat-cheese-100g-100513708","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100513708.jpg","k":"groceries","c":"Delicatessen","last":2.5,"gone":true},
 {"id":"sultan:304957451","n":"7 Up Lemon Mint Mojito 150 ml","r":"sultan","last":0.085,"gone":true},
 {"id":"sultan:304887712","n":"Twinings Pure Anise Mint Tea Bags 20 Bags","r":"sultan","last":1.59,"gone":true},
 {"id":"sultan:304958808","n":"Comfort Red Musk Fabric Softener 900 mL","r":"sultan","last":1.345,"gone":true},
@@ -184,8 +185,7 @@
 {"id":"sultan:305040927","n":"Nice Remix Crystal Hot Sauce Potato Chips 120 g","r":"sultan","last":0.5,"gone":true},
 {"id":"sultan:305013531","n":"Papco Premium Garbage Bags With Tie 50 Gallons 25 bags","r":"sultan","last":1.35,"gone":true},
 {"id":"sultan:305013540","n":"Papco Premium Garbage Bags With Tie 55 Gallons 15 bags","r":"sultan","last":1.35,"gone":true},
-{"id":"sultan:305013558","n":"Papco Premium Garbage Bags With Tie 70 Gallons 10 bags","r":"sultan","last":1.365,"gone":true},
-{"id":"sultan:305142739","n":"Banana Ecuador 1 kg","r":"sultan","u":"https://www.sultan-center.com/product/banana-ecuador-1-kg","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/305142739.jpg","k":"groceries","c":"New Arrivals","last":0.85,"gone":true}
+{"id":"sultan:305013558","n":"Papco Premium Garbage Bags With Tie 70 Gallons 10 bags","r":"sultan","last":1.365,"gone":true}
 ],
-"unchanged":792
+"unchanged":788
 }

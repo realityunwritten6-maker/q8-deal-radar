@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-17
+# Q8 Deal Radar · 2026-12-18
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -30,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
-- [Sadia Frozen Boneless Skinless Chicken Breast 450 G 1](https://www.taw9eel.com/sadia-frozen-boneless-skinless-chicken-breast-450-g-1.html) · taw9eel · 0.500 KD · 1.111 KD/kg
+- [صدور دجاج من رويال طريّة مجمّدة 1 كجم](https://www.taw9eel.com/صدور-دجاج-من-رويال-طريّة-مجمّدة-1-كجم.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
-- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
+- [فيليه صدور دجاج مجمدة بدون جلد 2 كجم](https://www.taw9eel.com/فيليه-صدور-دجاج-مجمدة-بدون-جلد-2-كجم.html) · taw9eel · 2.990 KD · 1.495 KD/kg
 - [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
+- [Sadia Marinated Chicken Breast Cubes Yogurt & Arabic Spices 600g](https://www.sultan-center.com/product/sadia-marinated-chicken-breast-cubes-yogurt-and-arabic-spices-600g) · sultan · 1.000 KD · 1.667 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -68,20 +68,20 @@ _Price history is still building. A discount is compared with prices we actually
 - [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 - [Pepsi Zero Sugar Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-zero-sugar-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 
-## 📰 New flyers / عروض جديدة (75)
+## 📰 New flyers / عروض جديدة (82)
 
+- [Rawda & Hawally Co-op Society – Rawda & Hawally Co-op Society – Vegetable & Fruit Deals (17 – 18 Decem](https://ads21.net/kw/rawda-hawally-coop/vegetable-fruit-deals-2/) until 2026-12-18
+- [123 Supermarket – 123 Supermarket – Big Sale (17 – 22 December 2026)](https://ads21.net/kw/123-supermarket/big-sale/) until 2026-12-22
+- [Metro Hypermarket – Metro Hypermarket – Metro Jingle Deals (17 – 23 December 2026)](https://ads21.net/kw/metro-hypermarket/metro-jingle-deals/) until 2026-12-23
+- [The Sultan Center – The Sultan Center – Winter Savings (17 – 23 December 2026)](https://ads21.net/kw/the-sultan-center/winter-savings-1/) until 2026-12-23
 - [Costo Supermarket – Costo Supermarket – 16TH ANNIVERSARY FESTIVAL (16 – 22 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival-1/) until 2026-12-22
 - [Mango Hyper – Mango Hyper – PRICE SURPRISE (16 – 22 December 2026)](https://ads21.net/kw/mango-hyper/price-surprise/) until 2026-12-22
+- [The Sultan Center – The Sultan Center – Great Outdoor Deals (16 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/great-outdoor-deals-3/) until 2026-12-22
+- [The Sultan Center – The Sultan Center – Unbeatable Deals (16 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/unbeatable-deals-2/) until 2026-12-22
+- [The Sultan Center – The Sultan Center – 750 Fils Offer is Back, Vol 2 (16 – 29 December 20](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-vol-2/) until 2026-12-29
 - [The Sultan Center – The Sultan Center – 750 Fils Offer is Back (16 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-1/) until 2026-12-29
 - [City Hypermarket – City Hypermarket – Exclusive Deals (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-1/) until 2026-12-29
 - [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 2 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-2/) until 2026-12-29
-- [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 3 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-3/) until 2026-12-29
-- [Nesto – Nesto – DECEMBER DELIGHTS - Mahboula Block 03 (16 – 20 December 2026)](https://ads21.net/kw/nesto/december-delights-mahboula-block-03-4/) until 2026-12-20
-- [Nesto – Nesto – DECEMBER DELIGHTS - Mahboula Block 01, Block 02 (16 – 20 Decem](https://ads21.net/kw/nesto/december-delights-mahboula-block-01-block-02-3/) until 2026-12-20
-- [Nesto – Nesto – DECEMBER DELIGHTS - Mirqab Block 09 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-mirqab-block-09-10/) until 2026-12-21
-- [Nesto – Nesto – DECEMBER DELIGHTS - Fahaheel Block 07, Farwaniya Block 01,04 &](https://ads21.net/kw/nesto/december-delights-fahaheel-block-07-farwaniya-block-01-04-06-jahra-block-04/) until 2026-12-21
-- [Nesto – Nesto – DECEMBER DELIGHTS - Fahaheel Block 08, Block 07 & Khan Mall, H](https://ads21.net/kw/nesto/december-delights-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-21
-- [Nesto – Nesto – DECEMBER DELIGHTS - Hawally Block 07 (16 – 21 December 2026)](https://ads21.net/kw/nesto/december-delights-hawally-block-07/) until 2026-12-21
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -110,17 +110,17 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (138)
-- taw9eel: ok (243)
+- iherb: ok (137)
+- taw9eel: ok (250)
 - sporter: ok (268)
-- sultan: ok (287)
-- best: ok (923)
-- xcite: ok (4057)
+- best: ok (920)
+- sultan: ok (286)
+- xcite: ok (4058)
 - blink: ok (10000)
 - akelny: ok (323)
-- sss: ok (1141)
+- sss: ok (1149)
 - manual: ok (0)
-- flyers: ok (75)
+- flyers: ok (82)
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

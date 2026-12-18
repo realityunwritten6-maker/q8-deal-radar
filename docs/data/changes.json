@@ -8,25 +8,27 @@
 "taw9eel"
 ],
 "new":[
-"sultan:100450684",
 "sultan:100403932",
 "sultan:302997601",
+"sultan:303815047",
 "sultan:302725171",
 "sultan:302906941",
 "sultan:100472627",
 "sultan:300947722",
+"sultan:303709527",
 "sultan:100402736",
-"iherb:97396"
+"iherb:18104",
+"iherb:97396",
+"taw9eel:219527"
 ],
 "dropped":[
-"sultan:304194588"
+"sultan:304194588",
+"sultan:100392193"
 ],
 "raised":[
 "sultan:301815123",
-"iherb:103277",
-"iherb:146675",
 "iherb:146674",
-"iherb:101820",
+"iherb:146675",
 "iherb:148318",
 "taw9eel:343841",
 "taw9eel:364921",
@@ -128,7 +130,6 @@
 {"id":"taw9eel:447910","n":"Kids Storage Organizer With 3 Drawers By Dolu","r":"taw9eel","last":11.9,"gone":true},
 {"id":"taw9eel:454481","n":"Dolu Relax Beige Baby Bath Bundle With Bath Seat 3 Pcs","r":"taw9eel","last":9.65,"gone":true},
 {"id":"sultan:100520665","n":"New Zealand Beef Striploin Steak Avg. 250 g","r":"sultan","last":3.2,"gone":true},
-{"id":"iherb:99738","n":"California Gold Nutrition, Sport, Organic MCT Oil, Unflavored, 12 fl oz (355 ml)","r":"iherb","last":3.247,"gone":true},
 {"id":"sultan:301514718","n":"Sweet'N Low Sugar Free Lemon Cream Oatmeal Cookies 150 g","r":"sultan","last":0.75,"gone":true},
 {"id":"taw9eel:430091","n":"مكبر صوت لاسلكي محمول ومصباح يدوي Kts2202","r":"taw9eel","last":2.99,"gone":true},
 {"id":"taw9eel:407087","n":"Mars Chocolate Multipack Value Pack 10 X 40 G","r":"taw9eel","last":2.59,"gone":true},
@@ -195,5 +196,5 @@
 {"id":"sultan:305013540","n":"Papco Premium Garbage Bags With Tie 55 Gallons 15 bags","r":"sultan","last":1.35,"gone":true},
 {"id":"sultan:305013558","n":"Papco Premium Garbage Bags With Tie 70 Gallons 10 bags","r":"sultan","last":1.365,"gone":true}
 ],
-"unchanged":773
+"unchanged":772
 }

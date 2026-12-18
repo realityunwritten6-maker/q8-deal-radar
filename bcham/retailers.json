@@ -1,0 +1,282 @@
+{
+  "xcite": {
+    "name": "Xcite",
+    "category": "electronics",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "blink": {
+    "name": "Blink",
+    "category": "electronics",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "best": {
+    "name": "Best Al-Yousifi",
+    "category": "electronics",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "wibi": {
+    "name": "WiBi",
+    "category": "electronics",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "quadra": {
+    "name": "Quadra",
+    "category": "gaming",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "jarir": {
+    "name": "Jarir",
+    "category": "electronics",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "eureka": {
+    "name": "Eureka",
+    "category": "electronics",
+    "status": "restricted",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "sultan": {
+    "name": "The Sultan Center",
+    "category": "groceries",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "lulu": {
+    "name": "LuLu Hypermarket",
+    "category": "groceries",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "hypermax": {
+    "name": "HyperMax",
+    "category": "groceries",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "grand": {
+    "name": "Grand Hyper",
+    "category": "groceries",
+    "status": "restricted",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "taw9eel": {
+    "name": "Taw9eel",
+    "category": "groceries",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "monoprix": {
+    "name": "Monoprix",
+    "category": "groceries",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "cityhyper": {
+    "name": "City Hyper",
+    "category": "groceries",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "namshi": {
+    "name": "Namshi",
+    "category": "fashion",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "sss": {
+    "name": "Sun & Sand Sports",
+    "category": "fashion",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "centrepoint": {
+    "name": "Centrepoint",
+    "category": "fashion",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "max": {
+    "name": "Max Fashion",
+    "category": "fashion",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "hm": {
+    "name": "H&M",
+    "category": "fashion",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "faces": {
+    "name": "Faces",
+    "category": "beauty",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "boutiqaat": {
+    "name": "Boutiqaat",
+    "category": "beauty",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "darmizyana": {
+    "name": "Dar Mizyana",
+    "category": "beauty",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "sporter": {
+    "name": "Sporter",
+    "category": "sports",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "iherb": {
+    "name": "iHerb",
+    "category": "sports",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "ikea": {
+    "name": "IKEA",
+    "category": "home",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "homecentre": {
+    "name": "Home Centre",
+    "category": "home",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "abyat": {
+    "name": "ABYAT",
+    "category": "home",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "mothercare": {
+    "name": "Mothercare",
+    "category": "baby",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "mumzworld": {
+    "name": "Mumzworld",
+    "category": "baby",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "boots": {
+    "name": "Boots",
+    "category": "beauty",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "decathlon": {
+    "name": "Decathlon",
+    "category": "sports",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "ace": {
+    "name": "ACE",
+    "category": "home",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "petzone": {
+    "name": "Petzone",
+    "category": "pets",
+    "status": "pending",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "akelny": {
+    "name": "Akelny",
+    "category": "groceries",
+    "status": "restricted",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  },
+  "balek": {
+    "name": "Balek",
+    "category": "groceries",
+    "status": "restricted",
+    "approval_ref": "",
+    "hosts": [],
+    "method": "licensed feed or written permission"
+  }
+}

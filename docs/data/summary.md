@@ -2,7 +2,7 @@
 
 ## 🎯 Watchlist / قائمة المتابعة
 
-- **Basmati rice**: 1.980 KD at akelny (target 2.500 KD)
+- **Basmati rice**: 1.705 KD at akelny (target 2.500 KD)
 
 ## ✅ Best genuine deals / أفضل العروض الحقيقية
 
@@ -68,7 +68,7 @@ _Price history is still building. A discount is compared with prices we actually
 - [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 - [Pepsi Zero Sugar Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-zero-sugar-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 
-## 📰 New flyers / عروض جديدة (82)
+## 📰 New flyers / عروض جديدة (67)
 
 - [Rawda & Hawally Co-op Society – Rawda & Hawally Co-op Society – Vegetable & Fruit Deals (17 – 18 Decem](https://ads21.net/kw/rawda-hawally-coop/vegetable-fruit-deals-2/) until 2026-12-18
 - [123 Supermarket – 123 Supermarket – Big Sale (17 – 22 December 2026)](https://ads21.net/kw/123-supermarket/big-sale/) until 2026-12-22
@@ -110,17 +110,18 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (137)
-- taw9eel: ok (250)
+- iherb: ok (138)
+- taw9eel: ok (248)
 - sporter: ok (268)
-- best: ok (920)
-- sultan: ok (286)
+- best: ok (928)
+- sultan: ok (285)
 - xcite: ok (4058)
 - blink: ok (10000)
-- akelny: ok (323)
-- sss: ok (1149)
+- akelny: ok (318)
+- sss: ok (1161)
 - manual: ok (0)
-- flyers: ok (82)
+- flyers: ok (67)
+- tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

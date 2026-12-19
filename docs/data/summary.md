@@ -111,11 +111,11 @@ _Price history is still building. A discount is compared with prices we actually
 ## Sources / المصادر
 
 - iherb: ok (138)
-- sporter: ok (268)
 - taw9eel: ok (248)
-- best: ok (923)
-- sultan: ok (284)
-- xcite: ok (4059)
+- sporter: ok (268)
+- best: ok (918)
+- sultan: ok (283)
+- xcite: ok (4058)
 - blink: ok (10000)
 - akelny: ok (318)
 - sss: ok (1159)

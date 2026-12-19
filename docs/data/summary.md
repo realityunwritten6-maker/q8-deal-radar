@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-18
+# Q8 Deal Radar · 2026-12-19
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -30,9 +30,9 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [صدور دجاج من رويال طريّة مجمّدة 1 كجم](https://www.taw9eel.com/صدور-دجاج-من-رويال-طريّة-مجمّدة-1-كجم.html) · taw9eel · 1.000 KD · 1.000 KD/kg
+- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
-- [فيليه صدور دجاج مجمدة بدون جلد 2 كجم](https://www.taw9eel.com/فيليه-صدور-دجاج-مجمدة-بدون-جلد-2-كجم.html) · taw9eel · 2.990 KD · 1.495 KD/kg
+- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
 - [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
 - [Sadia Marinated Chicken Breast Cubes Yogurt & Arabic Spices 600g](https://www.sultan-center.com/product/sadia-marinated-chicken-breast-cubes-yogurt-and-arabic-spices-600g) · sultan · 1.000 KD · 1.667 KD/kg
 
@@ -55,22 +55,21 @@ _Price history is still building. A discount is compared with prices we actually
 ### Gaming / ألعاب
 
 - [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
-- [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
 - [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
 - [Fanatec CSL Elite Steering Wheel WRC PURE QR2L, CRD-9020016-WW- Black](https://www.xcite.com/fanatec-csl-elite-steering-wheel-wrc-pure-qr2l-crd-9020016-ww-black/p) · xcite · 99.900 KD · 49.950 KD/L
 - [Fanatec CSL DD BK180+QR2L Steering Wheel Base, 8 Nm Torque, CSL_DD_QR2L_180_EU- ](https://www.xcite.com/fanatec-csl-dd-bk180-qr2l-steering-wheel-base-8-nm-torque-csl-dd-qr2l-180-eu-black/p) · xcite · 191.900 KD · 95.950 KD/L
+- [Acer Predator Wireless Gaming Controller, GP.OTH11.06G - Black](https://www.xcite.com/acer-predator-wireless-gaming-controller-gp-oth11-06g-black/p) · xcite · 14.900 KD · 1347.197 KD/kg
 
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [صندوق تبريد 2 في 1 سعة 16 لترًا مع أدوات مائدة](https://www.taw9eel.com/صندوق-تبريد-2-في-1-سعة-16-لترًا-مع-أدوات-مائدة.html) · taw9eel · 7.250 KD · 0.453 KD/L
+- [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6.html) · taw9eel · 5.500 KD · 0.458 KD/kg
 - [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 - [Pepsi Zero Sugar Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-zero-sugar-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 
-## 📰 New flyers / عروض جديدة (67)
+## 📰 New flyers / عروض جديدة (75)
 
-- [Rawda & Hawally Co-op Society – Rawda & Hawally Co-op Society – Vegetable & Fruit Deals (17 – 18 Decem](https://ads21.net/kw/rawda-hawally-coop/vegetable-fruit-deals-2/) until 2026-12-18
 - [123 Supermarket – 123 Supermarket – Big Sale (17 – 22 December 2026)](https://ads21.net/kw/123-supermarket/big-sale/) until 2026-12-22
 - [Metro Hypermarket – Metro Hypermarket – Metro Jingle Deals (17 – 23 December 2026)](https://ads21.net/kw/metro-hypermarket/metro-jingle-deals/) until 2026-12-23
 - [The Sultan Center – The Sultan Center – Winter Savings (17 – 23 December 2026)](https://ads21.net/kw/the-sultan-center/winter-savings-1/) until 2026-12-23
@@ -82,6 +81,7 @@ _Price history is still building. A discount is compared with prices we actually
 - [The Sultan Center – The Sultan Center – 750 Fils Offer is Back (16 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-1/) until 2026-12-29
 - [City Hypermarket – City Hypermarket – Exclusive Deals (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-1/) until 2026-12-29
 - [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 2 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-2/) until 2026-12-29
+- [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 3 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-3/) until 2026-12-29
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -111,17 +111,16 @@ _Price history is still building. A discount is compared with prices we actually
 ## Sources / المصادر
 
 - iherb: ok (138)
-- taw9eel: ok (248)
 - sporter: ok (268)
-- best: ok (928)
-- sultan: ok (285)
-- xcite: ok (4058)
+- taw9eel: ok (248)
+- best: ok (923)
+- sultan: ok (284)
+- xcite: ok (4059)
 - blink: ok (10000)
 - akelny: ok (318)
-- sss: ok (1161)
+- sss: ok (1159)
 - manual: ok (0)
-- flyers: ok (67)
-- tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
+- flyers: ok (75)
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

@@ -9,10 +9,13 @@
 ],
 "new":[
 "sultan:100473139",
-"sultan:303525699",
+"sultan:100521108",
+"sultan:100528371",
+"sultan:100528372",
+"sultan:100520194",
 "sultan:301161035",
 "sultan:301161019",
-"sultan:301698668",
+"iherb:148309",
 "taw9eel:454133",
 "taw9eel:455934",
 "taw9eel:343073"
@@ -21,9 +24,7 @@
 "taw9eel:343841"
 ],
 "raised":[
-"sultan:304194588",
-"sultan:302415666",
-"iherb:8475"
+"sultan:304194588"
 ],
 "expired":[
 {"id":"sultan:304385843","n":"Oreo Original Cookies Value Pack 12 x 36.8 g","r":"sultan","last":0.79,"gone":true},
@@ -33,14 +34,12 @@
 {"id":"sultan:303901746","n":"Seara Chicken Fillet Spicy 400 gm","r":"sultan","last":1.375,"gone":true},
 {"id":"iherb:101820","n":"California Gold Nutrition, Omega-3 Fish Oil, 30 Fish Gelatin Softgels (1,250 mg per Softgel)","r":"iherb","last":3.494,"gone":true},
 {"id":"taw9eel:451197","n":"Orca 5L 1500W Digital Air Fryer Oraf5001","r":"taw9eel","last":9.99,"gone":true},
-{"id":"taw9eel:391318","n":"Dettol Antiseptic Antibacterial Liquid Disinfectant 2 X 1L","na":"ديتول - سائل مطهر ومضاد للبكتيريا 2 × 1 لتر","r":"taw9eel","u":"https://www.taw9eel.com/dettol-antiseptic-antibacterial-liquid-disinfectant-2-x-1l.html","k":"groceries","c":"Groceries","last":2.76,"gone":true},
 {"id":"taw9eel:116544","n":"Fresh Ecuadorian Chiquita Bananas 900G 1Kg Approx","r":"taw9eel","last":0.85,"gone":true},
 {"id":"taw9eel:260583","n":"سيارا ستربس الدجاج 750 جم","r":"taw9eel","last":1.5,"gone":true},
 {"id":"taw9eel:327040","n":"Kleenex Daily Care Facial Tissue 120 Sheets X 2 Ply 5 Boxes","r":"taw9eel","last":0.88,"gone":true},
 {"id":"taw9eel:12953","n":"Kdd Chocolate Milk 6 X 125 Ml","r":"taw9eel","last":0.25,"gone":true},
 {"id":"sultan:100402756","n":"Sunwhite Calrose Rice 10 kg","r":"sultan","last":6.37,"gone":true},
 {"id":"sultan:303587540","n":"Alyoum Chicken Thigh Fillet 450 g","r":"sultan","u":"https://www.sultan-center.com/product/alyoum-chicken-thigh-fillet-450-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Thumbnail//3/0/303587540.jpg","k":"protein_food","b":"Alyoum","c":"Meat & poultry","last":2.11,"gone":true},
-{"id":"taw9eel:450100","n":"دار مناديل وجه ناعمة جرين 2 طبقة 150 منديل 5 حبة","r":"taw9eel","last":0.5,"gone":true},
 {"id":"sultan:302836073","n":"Doritos Sweet Chilli Pepper Chips 12 x 23g","r":"sultan","last":1.32,"gone":true},
 {"id":"iherb:103277","n":"California Gold Nutrition, LactoBif® 65 Probiotics, 30 Veggie Capsules","r":"iherb","last":6.865,"gone":true},
 {"id":"taw9eel:218983","n":"نسكافيه قهوة ريد مج سريعة التحضير 95 جم","r":"taw9eel","last":0.99,"gone":true},
@@ -51,5 +50,5 @@
 {"id":"sultan:101400900","n":"Evian Mineral Water Bottle 24 x 330 ml","r":"sultan","last":5.65,"gone":true},
 {"id":"iherb:18104","n":"NOW Foods, Omega-3 Fish Oil, 1,000 mg, 500 Softgels","r":"iherb","last":8.741,"gone":true}
 ],
-"unchanged":786
+"unchanged":781
 }

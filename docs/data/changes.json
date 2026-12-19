@@ -8,15 +8,22 @@
 "taw9eel"
 ],
 "new":[
-"sultan:300546304",
+"sultan:100473139",
+"sultan:303525699",
 "sultan:301161035",
 "sultan:301161019",
+"sultan:301698668",
 "taw9eel:454133",
-"taw9eel:455934"
+"taw9eel:455934",
+"taw9eel:343073"
 ],
-"dropped":[],
+"dropped":[
+"taw9eel:343841"
+],
 "raised":[
-"sultan:304194588"
+"sultan:304194588",
+"sultan:302415666",
+"iherb:8475"
 ],
 "expired":[
 {"id":"sultan:304385843","n":"Oreo Original Cookies Value Pack 12 x 36.8 g","r":"sultan","last":0.79,"gone":true},
@@ -42,8 +49,7 @@
 {"id":"sultan:303397720","n":"ABC Wellness Sodium Free Bottled Drinking Water 200 ml x 20 Pieces","r":"sultan","last":1.175,"gone":true},
 {"id":"taw9eel:61377","n":"Fresh Lebanese Navel Oranges 2 5 3Kg Approx","na":"برتقال أبو صرة لبناني طازج 2.5 - 3 كجم تقريبًا","r":"taw9eel","u":"https://www.taw9eel.com/fresh-lebanese-navel-oranges-2-5-3kg-approx.html","k":"groceries","c":"Groceries","last":2.89,"gone":true},
 {"id":"sultan:101400900","n":"Evian Mineral Water Bottle 24 x 330 ml","r":"sultan","last":5.65,"gone":true},
-{"id":"iherb:18104","n":"NOW Foods, Omega-3 Fish Oil, 1,000 mg, 500 Softgels","r":"iherb","last":8.741,"gone":true},
-{"id":"sultan:100450684","n":"Pomegranate Yemen 1 kg","r":"sultan","last":0.595,"gone":true}
+{"id":"iherb:18104","n":"NOW Foods, Omega-3 Fish Oil, 1,000 mg, 500 Softgels","r":"iherb","last":8.741,"gone":true}
 ],
 "unchanged":786
 }

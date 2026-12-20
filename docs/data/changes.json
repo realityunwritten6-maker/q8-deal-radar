@@ -2,7 +2,6 @@
 "date":"2026-12-20",
 "since":"2026-12-19",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -10,11 +9,18 @@
 "new":[
 "sultan:100496093"
 ],
-"dropped":[],
-"raised":[],
+"dropped":[
+"sultan:303217274",
+"sultan:300671711"
+],
+"raised":[
+"sultan:304106824",
+"taw9eel:372278",
+"taw9eel:363623",
+"taw9eel:450100"
+],
 "expired":[
 {"id":"sultan:100395319","n":"Country Xl Indian Basmati Rice 5 kg","r":"sultan","u":"https://www.sultan-center.com/product/country-xl-indian-basmati-rice-5-kg","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100395319e.jpg","k":"groceries","b":"Country","c":"Proudly Kuwaiti","last":3.23,"gone":true},
-{"id":"sultan:301678173","n":"Seabass Whole Fish Turkey 1 kg","r":"sultan","last":3.99,"gone":true},
 {"id":"sultan:302415666","n":"Alyoum Whole Chicken Twin Tray 2 x 800 g","r":"sultan","last":2.845,"gone":true},
 {"id":"sultan:301815123","n":"Alyoum Whole Chicken Fresh Tray 900 g","r":"sultan","last":1.74,"gone":true},
 {"id":"sultan:302250056","n":"Sheba Flaked Tuna Topped With Salmon Cat Food 85 g","r":"sultan","last":0.49,"gone":true},
@@ -22,7 +28,6 @@
 {"id":"sultan:303115577","n":"Sultan Fresh Chicken Fillet 400 g","r":"sultan","last":2.38,"gone":true},
 {"id":"sultan:100460138","n":"Sadia Beef Burgers With Arabic Spices 1 kg","r":"sultan","last":1.86,"gone":true},
 {"id":"sultan:304356444","n":"Pepsi Zero Sugar Soft Drink Can 30 x 150 ml","r":"sultan","last":2.1,"gone":true},
-{"id":"iherb:8475","n":"Nubian Heritage, African Black Soap, Body Wash, 13 fl oz (384 ml)","r":"iherb","last":4.492,"gone":true},
 {"id":"taw9eel:281940","n":"Best Minis Chocolates Twin Pack 2 X 400G","na":"شوكولاتة بيست مينيز 2 × 400 جم","r":"taw9eel","u":"https://www.taw9eel.com/best-minis-chocolates-twin-pack-2-x-400g.html","k":"groceries","c":"Groceries","last":3.99,"gone":true},
 {"id":"taw9eel:448434","n":"Al Asryah Frozen Kuwaiti Chicken 1Kg","r":"taw9eel","last":1.44,"gone":true},
 {"id":"taw9eel:236973","n":"Almarai Full Fat Vetal Fresh Yoghurt 170G 5 1 Free","r":"taw9eel","last":0.75,"gone":true},
@@ -33,7 +38,6 @@
 {"id":"taw9eel:454492","n":"Felin Lavender Scented Cat Litter 4 5L","r":"taw9eel","last":4.45,"gone":true},
 {"id":"taw9eel:450402","n":"Galaxy Smooth Milk Chocolate 2 X 150G","r":"taw9eel","last":2.15,"gone":true},
 {"id":"taw9eel:315637","n":"Nadec Long Life Full Fat Milk 4 1L","r":"taw9eel","last":1.29,"gone":true},
-{"id":"sultan:301176780","n":"Aquafina Pure Drinking Water 6 x 1.5 L","r":"sultan","last":0.29,"gone":true},
 {"id":"sultan:302915433","n":"Baraka Dates Rutab Barhi 550 g","r":"sultan","last":0.995,"gone":true},
 {"id":"sultan:304280857","n":"Al Mutaheda Fresh Eggs 30 pcs","r":"sultan","u":"https://www.sultan-center.com/product/al-mutaheda-fresh-eggs-30-pcs","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/304280857_1_2.jpg","k":"protein_food","b":"AL","c":"Bestsellers","last":1.49,"gone":true},
 {"id":"sultan:304977689","n":"Galaxy Jewels Chocolates 175 g","r":"sultan","last":1.99,"gone":true},
@@ -41,7 +45,6 @@
 {"id":"sultan:301815115","n":"Alyoum Whole Chicken Fresh Tray 800 g","r":"sultan","last":1.45,"gone":true},
 {"id":"sultan:100459262","n":"Tilapia Whole Fish Egypt 1 kg","r":"sultan","last":0.79,"gone":true},
 {"id":"sultan:100451860","n":"New Zealand Lamb Hind Shank Avg. 600 g","r":"sultan","last":5.7,"gone":true},
-{"id":"sultan:303556209","n":"Seara Frozen Chicken Griller 10 x 1000 g","r":"sultan","u":"https://www.sultan-center.com/product/seara-frozen-chicken-griller-10-x-1000-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/303556209.jpg","k":"protein_food","b":"Seara","c":"Frozen Food","last":10.25,"gone":true},
 {"id":"taw9eel:364921","n":"Fresh Kuwaiti Roman Lettuce Al Shamiah Farm 900G Approx","r":"taw9eel","last":0.49,"gone":true},
 {"id":"taw9eel:325212","n":"Take5 4 Finger Crunchy Wafer 12 X 25 G","na":"تيك فايڤ - ويفر مقرمش 4 أصابع (12 × 25 جم)","r":"taw9eel","u":"https://www.taw9eel.com/take5-4-finger-crunchy-wafer-12-x-25-g.html","k":"groceries","c":"Groceries","last":1.09,"gone":true},
 {"id":"taw9eel:325216","n":"Take5 Caramel Filled Chocolate Crunchy Wafer Fingers 12 X 30 G","na":"تيك فايڤ - أصابع ويفر شوكولاتة مقرمش محشوّة بالكراميل (12 × 30 جم)","r":"taw9eel","u":"https://www.taw9eel.com/take5-caramel-filled-chocolate-crunchy-wafer-fingers-12-x-30-g.html","k":"groceries","c":"Groceries","last":1.09,"gone":true},
@@ -51,5 +54,5 @@
 {"id":"sultan:303525699","n":"Alyoum Whole Chicken Twin Tray 2 x 900 g","r":"sultan","last":3.08,"gone":true},
 {"id":"sultan:301698668","n":"Almarai Burger Cheese Slice 400 g","r":"sultan","last":1.09,"gone":true}
 ],
-"unchanged":789
+"unchanged":643
 }

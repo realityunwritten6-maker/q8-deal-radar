@@ -39,4 +39,4 @@ Publish, post, schedule (Metricool or anything else), send messages or DMs, run 
 
 ## Finish
 
-Return the handoff from `ops/PROTOCOL.md` section 7, and write one new progress file `ops/progress/<YYYYMMDDTHHMMSSZ>-marketing-manager-<T-NNN>.md` (section 6).
+Return the handoff from `ops/PROTOCOL.md` section 7, and write one new progress file named as in `ops/PROTOCOL.md` section 6 (real clock plus random suffix, agent `marketing-manager`).

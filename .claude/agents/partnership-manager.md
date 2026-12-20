@@ -41,4 +41,4 @@ Sign up, apply, fill in forms, create accounts, accept terms, email, message or 
 
 ## Finish
 
-Return the handoff from `ops/PROTOCOL.md` section 7, and write one new progress file `ops/progress/<YYYYMMDDTHHMMSSZ>-partnership-manager-<T-NNN>.md` (section 6).
+Return the handoff from `ops/PROTOCOL.md` section 7, and write one new progress file named as in `ops/PROTOCOL.md` section 6 (real clock plus random suffix, agent `partnership-manager`).

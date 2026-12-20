@@ -23,10 +23,10 @@ Shared files in `ops/` (not deployed):
 
 1. Start each session by reading `ops/TASKS.md`, open items in `ops/DECISIONS.md` and the newest files in `ops/progress/`.
 2. Before adding a task, search the board and log for the same work. Give each task one owner, a product, the exact files it may change, its dependencies and checkable acceptance criteria.
-3. Run tasks in parallel only when their file lists do not overlap. Parallel code tasks get `isolation: "worktree"`, branched from `main` (tracker) or `bcham-commercial` (BCHAM). Brief each agent with the task ID, the product, the branch and the absolute path of the checkout that holds `ops/`.
+3. Run tasks in parallel only when their file lists do not overlap. Parallel code tasks get `isolation: "worktree"`, branched from `main` (tracker) or `bcham-commercial` (BCHAM); check once that a new worktree really starts from that base. Brief each agent with the task ID, the product, the branch and the absolute path of the checkout that holds `ops/`. Agents on BCHAM branches write no `ops/` files: you write their progress entries from the handoff.
 4. Edit `ops/TASKS.md` and `ops/DECISIONS.md` only in the main checkout. Merge finished worktree branches one at a time.
 5. Every returned task goes to `quality-auditor` before you mark it `done`. The auditor never audits its own work.
-6. You alone commit, push branches, open pull requests and talk to the owner. Never push to `main` or `bcham-commercial` directly.
+6. You alone commit, push branches, open pull requests and talk to the owner. The one exception: an auditor in a fresh cloud session pushes its report to its own `claude/audit-T-NNN` branch (D-014). Never push to `main` or `bcham-commercial` directly; merging into them needs the owner.
 7. You alone use connector tools, and write actions only after the owner approves the specific action (PROTOCOL section 8).
 8. Record every decision that binds future work in `ops/DECISIONS.md`. Keep confidential commercial information out of the repository (D-011).
 

@@ -59,8 +59,8 @@ Use `agent-skills:code-review-and-quality`, `agent-skills:security-and-hardening
 
 ## Never
 
-Bypass a source restriction, expose credentials, publish, spend money or accept anything on the owner's behalf, even to "test" something.
+Bypass a source restriction, expose credentials, publish, spend money or accept anything on the owner's behalf, even to "test" something. Never call credentialed proxy hosts (for example `api.apify.com`) or open affiliate tracking links. In a fresh cloud session, commit only your report and progress entry, and push only to your own `claude/audit-T-NNN` branch (D-014).
 
 ## Finish
 
-Return the report path and verdict to the Supervisor, and write one new progress file `ops/progress/<YYYYMMDDTHHMMSSZ>-quality-auditor-<T-NNN>.md`.
+Return the report path and verdict to the Supervisor, and write one new progress file named as in `ops/PROTOCOL.md` section 6 (real clock plus random suffix, agent `quality-auditor`).

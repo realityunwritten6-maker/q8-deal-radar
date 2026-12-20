@@ -19,6 +19,8 @@ Status: `open` (waiting), `accepted`, `rejected`, `superseded by D-NNN`.
 | D-011 | 2026-12-20 | No confidential commercial information in the repository | accepted | Supervisor |
 | D-012 | 2026-12-20 | Separate the private tracker from the BCHAM business (plan in `ops/SEPARATION.md`) | **open** | owner |
 | D-013 | 2026-12-20 | Work priorities: Mumzworld feed, Trolley / Talabat Mart / co-ops, catalogue and coupons, Instagram | accepted | owner |
+| D-014 | 2026-12-20 | Fresh-session auditors may push their report to their own `claude/audit-T-NNN` branch | accepted | Supervisor |
+| D-015 | 2026-12-20 | BCHAM restricted products: energy drinks, tobacco and nicotine, alcohol | accepted | Supervisor (owner may widen or narrow) |
 
 ---
 
@@ -89,3 +91,14 @@ Status: `open` (waiting), `accepted`, `rejected`, `superseded by D-NNN`.
 ## D-013: Work priorities (accepted)
 
 In order: (1) Mumzworld product feed access; (2) Trolley, Talabat Mart and co-operative society partnerships; (3) catalogue expansion and verified coupons; (4) Instagram growth and monetisation. Tasks on the board follow this order.
+
+## D-014: Auditor branch exception
+
+- **Context:** The owner asked for an independent audit in a fresh session (T-025). A fresh cloud session cannot hand files back except through git.
+- **Decision:** An auditor in a fresh session may commit only its report and progress entry, and push them only to its own `claude/audit-T-NNN` branch. It never pushes elsewhere, opens or comments on pull requests, or merges. The Supervisor reviews and merges the branch.
+
+## D-015: BCHAM restricted products
+
+- **Context:** `bcham/catalog.py` already aims to exclude energy drinks, tobacco, nicotine and alcohol, but its filter is narrow (PR #13 review finding 1; T-025 B1).
+- **Decision:** BCHAM publishes no energy drinks (Ministerial Decision No. 29/2026), no tobacco or nicotine products (cigarettes, heated tobacco, vapes, shisha molasses) and no alcohol, in listings, coupons or Instagram. T-017 implements this.
+- **Caveat:** Only the energy-drink rule is backed by a cited Kuwaiti decision in this repository. The tobacco and alcohol exclusions are a policy choice that the owner may change; their legal status was not researched.

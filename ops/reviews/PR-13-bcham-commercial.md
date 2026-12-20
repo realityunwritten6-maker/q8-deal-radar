@@ -43,3 +43,21 @@ The design is sound: approval-gated ingestion, no scraping path, exact-variant c
 - Coupon codes against their source pages today, or at any checkout. Checkout tests are out of bounds for agents.
 - Cloudflare build logs (owner dashboard only).
 - The DCMnetwork agreement terms (not in the repository, and should not be: D-011).
+
+## Corrections and additions after the independent audit (T-025, 2026-12-20)
+
+The Quality Auditor reproduced all 10 findings (`ops/audits/T-025-ops-and-pr13-review.md`). Corrections:
+
+- **Finding 3 overstated.** `wrangler.jsonc` is identical on both branches and serves only `./docs` with `"preview_urls": false`. A successful branch build would be the private tracker as of the branch base, not a BCHAM site, and would not be reachable unless promoted. The real risk is a future branch that changes `wrangler.jsonc` or `worker/` and gets built with the private Worker's bindings. Separation step 4 still applies.
+- **Finding 9 cited the wrong evidence.** `bcham/README.md` "Before production" does not mention headers or CSP. The requirement comes from this review and T-019.
+
+Missed by this review, found by the audit and reproduced by the Supervisor:
+
+| # | Severity | Finding | Task |
+|---|---|---|---|
+| B1 | Major | Tobacco, vape, shisha and alcohol products pass `parse()` (Marlboro, Al Fakher, Beer accepted), and the filter wrongly blocks "Tom Ford Tobacco Vanille" perfume | T-017, D-015 |
+| B2 | Major | One excluded row aborts the whole feed: Milk plus "Red Bull 250ml" stored 0 offers. No grocery feed could be ingested | T-017 |
+| B3 | Major | `bcham/README.md` line 15 publishes the affiliate campaign number in a public repository | T-026, D-011 |
+| B4 | Major | `bcham/.gitignore` ignores `feeds/`, the path first planned for adapters. Adapters now go in `bcham/adapters/` | PROTOCOL section 2, T-011 |
+| B5 | Minor | Weak sources for two coupons (Namshi `FIRST`, Sun & Sand Sports `GIFT25`) | T-018 |
+| B6 | Minor | `was` not checked against `price`; temp file left if `write_json` fails; coupon count appended after the sentence | T-027 |

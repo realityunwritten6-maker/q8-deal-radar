@@ -40,4 +40,4 @@ Expose secrets (`.dev.vars`, tokens, the GitHub token in `lib/github.js`), make 
 
 ## Finish
 
-Return the handoff from `ops/PROTOCOL.md` section 7, and write one new progress file `ops/progress/<YYYYMMDDTHHMMSSZ>-web-developer-<T-NNN>.md` (section 6).
+Return the handoff from `ops/PROTOCOL.md` section 7, and write one new progress file named as in `ops/PROTOCOL.md` section 6 (real clock plus random suffix, agent `web-developer`). On a BCHAM branch write no `ops/` file: put the entry text in your handoff.

@@ -136,7 +136,7 @@ Other review claims checked:
 - `was` is not checked against `price`: `was="0.100"` with price `0.650` is accepted (`catalog.py:60`). The site does not render `was` yet, so this is latent.
 - `write_json` leaves its temporary file behind if `json.dump` raises (`catalog.py:96-98`).
 - `test_restricted` (`test_catalog.py:16-18`) covers only titles.
-- The coupon status line appends the count after the sentence ("…confirm discounts at checkout. 8"; `app.js` line 13 of the original file, the `view==="coupons"` branch).
+- The coupon status line appends the count after the sentence ("…confirm discounts at checkout. 8"; `app.js:18`, the `view==="coupons"` branch of `render()`).
 
 ### Preview smoke test (Chromium, iPhone 13 profile, deviceScaleFactor 1, Asia/Kuwait, 2026-12-20)
 

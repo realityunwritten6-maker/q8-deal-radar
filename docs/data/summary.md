@@ -2,7 +2,7 @@
 
 ## 🎯 Watchlist / قائمة المتابعة
 
-- **Basmati rice**: 1.705 KD at akelny (target 2.500 KD)
+- **Basmati rice**: 1.980 KD at akelny (target 2.500 KD)
 
 ## ✅ Best genuine deals / أفضل العروض الحقيقية
 
@@ -110,15 +110,15 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (137)
-- taw9eel: ok (242)
+- iherb: error (0) · HTTPError: HTTP Error 403: Forbidden
+- taw9eel: ok (248)
 - sporter: ok (268)
 - best: ok (924)
-- sultan: ok (287)
+- sultan: ok (282)
 - xcite: ok (4058)
 - blink: ok (10000)
-- akelny: ok (318)
-- sss: ok (1158)
+- akelny: ok (321)
+- sss: ok (1157)
 - manual: ok (0)
 - flyers: ok (78)
 - burgan: ok (33)

@@ -5825,7 +5825,7 @@
 "iherb:64006":{"n":"California Gold Nutrition, LactoBif® 5 Probiotics, 5 Billion CFU, 60 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",2.507,3.343]],"d":11,"seen":"2026-12-20"},
 "iherb:65958":{"n":"California Gold Nutrition, Baby Vitamin D3 Drops, 10 mcg (400 IU), 0.34 fl oz (10 ml)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",1.834,2.445]],"d":11,"seen":"2026-12-20"},
 "iherb:143852":{"n":"California Gold Nutrition, LactoBif® 5 Probiotics, 5 Billion CFU, 120 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",4.373,5.831]],"d":11,"seen":"2026-12-20"},
-"iherb:8475":{"n":"Nubian Heritage, African Black Soap, Body Wash, 13 fl oz (384 ml)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",3.594,4.492],["2026-12-19",4.492,null]],"d":10,"seen":"2026-12-19"},
+"iherb:8475":{"n":"Nubian Heritage, African Black Soap, Body Wash, 13 fl oz (384 ml)","r":"iherb","first":"2026-12-10","h":[["2026-12-10",3.594,4.492],["2026-12-19",4.492,null],["2026-12-20",3.571,4.492]],"d":11,"seen":"2026-12-20"},
 "iherb:83669":{"n":"California Gold Nutrition, Vitamin D3 Gummies, Lemon, Orange, & Strawberry, 90 Gummies (25 mcg (1,000 IU per Gummy))","r":"iherb","first":"2026-12-10","h":[["2026-12-10",2.369,3.159],["2026-12-13",2.685,3.159]],"d":4,"seen":"2026-12-13"},
 "iherb:68859":{"n":"California Gold Nutrition, LactoBif® Pet Probiotics, 60 Veggie Capsules","r":"iherb","first":"2026-12-10","h":[["2026-12-10",2.824,3.765]],"d":5,"seen":"2026-12-14"},
 "iherb:70317":{"n":"California Gold Nutrition, Vitamin D3, 125 mcg (5,000 IU), 360 Fish Gelatin Softgels","r":"iherb","first":"2026-12-10","h":[["2026-12-10",6.793,9.058]],"d":11,"seen":"2026-12-20"},
@@ -8629,7 +8629,7 @@
 "sultan:100523654":{"n":"New Zealand Lamb Neck Bone-in Avg. 1 kg","r":"sultan","first":"2026-12-12","h":[["2026-12-12",8.17,null]],"d":6,"seen":"2026-12-17"},
 "sultan:100476414":{"n":"Australian Fresh Lamb Leg (Bone In) 1 kg","r":"sultan","first":"2026-12-12","h":[["2026-12-12",5.99,null]],"d":2,"seen":"2026-12-13"},
 "sultan:100528894":{"n":"New Zealand Lamb Minced Avg. 300 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",2.92,null]],"d":6,"seen":"2026-12-17"},
-"sultan:100451314":{"n":"New Zealand Beef Kebab 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",3.65,null]],"d":6,"seen":"2026-12-17"},
+"sultan:100451314":{"n":"New Zealand Beef Kebab 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",3.65,null]],"d":7,"seen":"2026-12-20"},
 "sultan:100526423":{"n":"New Zealand Beef Kofta Avg. 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",3.345,null]],"d":6,"seen":"2026-12-17"},
 "sultan:100451313":{"n":"New Zealand Lamb Kofta Avg. 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",3.92,null]],"d":8,"seen":"2026-12-20"},
 "sultan:301347551":{"n":"New Zealand Lamb Shanks Bone-in Avg. 1 kg","r":"sultan","first":"2026-12-12","h":[["2026-12-12",9.08,null]],"d":6,"seen":"2026-12-17"},
@@ -8733,7 +8733,7 @@
 "sultan:305143002":{"n":"Lettuce Iceberge Jordan 1 kg","r":"sultan","first":"2026-12-13","h":[["2026-12-13",1.895,null]],"d":8,"seen":"2026-12-20"},
 "iherb:99738":{"n":"California Gold Nutrition, Sport, Organic MCT Oil, Unflavored, 12 fl oz (355 ml)","r":"iherb","first":"2026-12-13","h":[["2026-12-13",3.247,4.33]],"d":7,"seen":"2026-12-20"},
 "iherb:72528":{"n":"Garden of Life, Sport, Certified Grass Fed Whey, Vanilla, 1 lb 7.28 oz (660 g)","r":"iherb","first":"2026-12-13","h":[["2026-12-13",16.589,null]],"d":4,"seen":"2026-12-16"},
-"taw9eel:454492":{"n":"Felin Lavender Scented Cat Litter 4 5L","r":"taw9eel","first":"2026-12-13","h":[["2026-12-13",4.45,12.0]],"d":7,"seen":"2026-12-19"},
+"taw9eel:454492":{"n":"Felin Lavender Scented Cat Litter 4 5L","r":"taw9eel","first":"2026-12-13","h":[["2026-12-13",4.45,12.0]],"d":8,"seen":"2026-12-20"},
 "taw9eel:316872":{"n":"Purina Fancy Feast Grilled Chicken Feast In Gravy Gourmet Cat Food 24 85 G","r":"taw9eel","first":"2026-12-13","h":[["2026-12-13",12.99,14.16]],"d":8,"seen":"2026-12-20"},
 "taw9eel:343865":{"n":"Sheba Salmon Soup 4 X 40 G","r":"taw9eel","first":"2026-12-13","h":[["2026-12-13",1.29,1.65]],"d":8,"seen":"2026-12-20"},
 "taw9eel:447988":{"n":"Felin Marseille Soap Scented Cat Litter 10L","r":"taw9eel","first":"2026-12-13","h":[["2026-12-13",2.9,4.0]],"d":8,"seen":"2026-12-20"},
@@ -9645,5 +9645,6 @@
 "taw9eel:164872":{"n":"Cadbury Drinking Cooking Cocoa Powder 250 G","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",2.45,3.2]],"d":1,"seen":"2026-12-20"},
 "taw9eel:454173":{"n":"Wansa Portable Charcoal Grill 77 5 X 29 5 X 71Cm","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",12.9,19.9]],"d":1,"seen":"2026-12-20"},
 "taw9eel:455675":{"n":"Charcoal Grill With Wheels 70X65X101 5 Cm By Wansa","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",13.9,39.9]],"d":1,"seen":"2026-12-20"},
-"taw9eel:454174":{"n":"Wansa Portable Charcoal Grill 30 X 30 X 17Cm","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",5.9,9.9]],"d":1,"seen":"2026-12-20"}
+"taw9eel:454174":{"n":"Wansa Portable Charcoal Grill 30 X 30 X 17Cm","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",5.9,9.9]],"d":1,"seen":"2026-12-20"},
+"taw9eel:440847":{"n":"Lay S Pizza Hut Margherita Potato Chips 150G 1 440847","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",1.55,2.25]],"d":1,"seen":"2026-12-20"}
 }

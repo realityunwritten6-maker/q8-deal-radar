@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-20
+# Q8 Deal Radar · 2026-12-21
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -19,10 +19,10 @@ _Price history is still building. A discount is compared with prices we actually
 ### Creatine / كرياتين
 
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
-- [Body Builder - Creatine Monohydrate - Mojito - 50 Servings](https://www.sporter.com/en-kw/body-builder-creatine-monohydrate-67294/) · sporter · 6.320 KD · 0.126 KD/serving
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
+- [Universal Nutrition - Animal Chews Creatine - Grape Flavor - 120 Chewable Tablet](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59466/) · sporter · 11.800 KD
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -30,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
-- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 0.990 KD · 0.990 KD/kg
-- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.000 KD · 1.000 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
 - [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
 - [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
+- [Sadia Marinated Chicken Breast Cubes Yogurt & Arabic Spices 600g](https://www.sultan-center.com/product/sadia-marinated-chicken-breast-cubes-yogurt-and-arabic-spices-600g) · sultan · 1.000 KD · 1.667 KD/kg
+- [Sadia Marinated Chicken Breast Cubes Yogurt & Pepper 600g](https://www.sultan-center.com/product/sadia-marinated-chicken-breast-cubes-yogurt-and-pepper-600g) · sultan · 1.000 KD · 1.667 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -68,8 +68,10 @@ _Price history is still building. A discount is compared with prices we actually
 - [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 
-## 📰 New flyers / عروض جديدة (78)
+## 📰 New flyers / عروض جديدة (79)
 
+- [Salwa Co-operative Society – Salwa Co-operative Society – The Grand Finale Festival (20 – 25 Decemb](https://ads21.net/kw/salwa-coop/the-grand-finale-festival/) until 2026-12-25
+- [The Sultan Center – The Sultan Center – Citrus Savings (20 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/citrus-savings/) until 2026-12-22
 - [The Sultan Center – The Sultan Center – Unbeatable Deals (19 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/unbeatable-deals-3/) until 2026-12-22
 - [123 Supermarket – 123 Supermarket – Big Sale (17 – 22 December 2026)](https://ads21.net/kw/123-supermarket/big-sale/) until 2026-12-22
 - [Metro Hypermarket – Metro Hypermarket – Metro Jingle Deals (17 – 23 December 2026)](https://ads21.net/kw/metro-hypermarket/metro-jingle-deals/) until 2026-12-23
@@ -80,8 +82,6 @@ _Price history is still building. A discount is compared with prices we actually
 - [The Sultan Center – The Sultan Center – Unbeatable Deals (16 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/unbeatable-deals-2/) until 2026-12-22
 - [The Sultan Center – The Sultan Center – 750 Fils Offer is Back, Vol 2 (16 – 29 December 20](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-vol-2/) until 2026-12-29
 - [The Sultan Center – The Sultan Center – 750 Fils Offer is Back (16 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-1/) until 2026-12-29
-- [City Hypermarket – City Hypermarket – Exclusive Deals (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-1/) until 2026-12-29
-- [City Hypermarket – City Hypermarket – Exclusive Deals, Vol 2 (16 – 29 December 2026)](https://ads21.net/kw/city-centre/exclusive-deals-vol-2/) until 2026-12-29
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -110,17 +110,17 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: error (0) · HTTPError: HTTP Error 403: Forbidden
-- taw9eel: ok (248)
+- iherb: ok (138)
+- taw9eel: ok (250)
 - sporter: ok (268)
-- best: ok (924)
-- sultan: ok (282)
-- xcite: ok (4058)
+- sultan: ok (280)
+- best: ok (921)
+- xcite: ok (4062)
 - blink: ok (10000)
 - akelny: ok (321)
 - sss: ok (1157)
 - manual: ok (0)
-- flyers: ok (78)
+- flyers: ok (79)
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

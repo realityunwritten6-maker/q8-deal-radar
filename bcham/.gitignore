@@ -1,0 +1,4 @@
+*.sqlite*
+feeds/
+site/catalog.json
+__pycache__/

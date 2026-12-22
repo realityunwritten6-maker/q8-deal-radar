@@ -65,8 +65,8 @@ _Price history is still building. A discount is compared with prices we actually
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6.html) · taw9eel · 5.500 KD · 0.458 KD/kg
-- [Pepsi Cola Soft Drink Can 30 x 150 ml](https://www.sultan-center.com/product/pepsi-cola-soft-drink-can-30-x-150-ml) · sultan · 2.100 KD · 0.467 KD/L
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
+- [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
 ## 📰 New flyers / عروض جديدة (74)
 
@@ -110,12 +110,12 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (139)
-- taw9eel: ok (250)
+- iherb: ok (138)
 - sporter: ok (267)
-- sultan: ok (279)
-- xcite: ok (4060)
-- best: ok (920)
+- taw9eel: ok (253)
+- sultan: ok (257)
+- best: ok (918)
+- xcite: ok (4058)
 - blink: ok (10000)
 - akelny: ok (321)
 - sss: ok (1155)

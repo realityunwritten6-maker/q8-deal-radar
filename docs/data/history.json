@@ -5738,7 +5738,7 @@
 "sultan:303671645":{"n":"Khazan Gourmet Marinated Chicken Breast Tawook 200 gm","r":"sultan","first":"2026-12-10","h":[["2026-12-10",1.925,null]],"d":13,"seen":"2026-12-22"},
 "sultan:303671637":{"n":"Khazan Gourmet Marinated Chicken Breast Tikka 200 gm","r":"sultan","first":"2026-12-10","h":[["2026-12-10",1.925,null]],"d":13,"seen":"2026-12-22"},
 "sultan:305134122":{"n":"Gourmet Sliced Low-Fat Smoked Chicken Breast 150 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",1.375,null]],"d":13,"seen":"2026-12-22"},
-"sultan:304794989":{"n":"Let's Meat Gourment Fully Cooked Chicken Breast Garlic Pepper 200 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",1.54,null]],"d":4,"seen":"2026-12-13"},
+"sultan:304794989":{"n":"Let's Meat Gourment Fully Cooked Chicken Breast Garlic Pepper 200 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",1.54,null]],"d":5,"seen":"2026-12-22"},
 "sultan:304933352":{"n":"Americana Chicken Breast Popcorn Air Fryer 700 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.2,null]],"d":13,"seen":"2026-12-22"},
 "sultan:304950161":{"n":"Aljazzar Pre Cooked Chicken Breast 200 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.49,null]],"d":11,"seen":"2026-12-20"},
 "sultan:304950179":{"n":"Aljazzar Fully Cooked Plain Shredded Chicken Breast 200 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.49,null]],"d":10,"seen":"2026-12-22"},
@@ -9831,5 +9831,6 @@
 "sss:NKFN4231-121":{"n":"Nike Men's AeroSwift Dri-FIT ADV Running Vest","r":"sss","first":"2026-12-22","h":[["2026-12-22",22.9,36.75]],"d":1,"seen":"2026-12-22"},
 "sss:NKHF6414-101":{"n":"Nike Men's Vaporfly 4 Road Running Shoes","r":"sss","first":"2026-12-22","h":[["2026-12-22",52.9,106.5]],"d":1,"seen":"2026-12-22"},
 "sss:ADJL9170":{"n":"adidas Kids' Disney Mickey Mouse Top And Joggers Set","r":"sss","first":"2026-12-22","h":[["2026-12-22",15.5,20.0]],"d":1,"seen":"2026-12-22"},
-"sss:CO157-2676-L":{"n":"COEGA Women's Swimming Leggings","r":"sss","first":"2026-12-22","h":[["2026-12-22",8.5,12.75]],"d":1,"seen":"2026-12-22"}
+"sss:CO157-2676-L":{"n":"COEGA Women's Swimming Leggings","r":"sss","first":"2026-12-22","h":[["2026-12-22",8.5,12.75]],"d":1,"seen":"2026-12-22"},
+"sultan:304794971":{"n":"Let's Meat Gourment Fully Cooked Chicken Breast with Herbs 200 g","r":"sultan","first":"2026-12-22","h":[["2026-12-22",1.54,null]],"d":1,"seen":"2026-12-22"}
 }

@@ -2,6 +2,7 @@
 "date":"2026-12-22",
 "since":"2026-12-21",
 "observed":[
+"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -10,7 +11,10 @@
 "sultan:100490166",
 "taw9eel:412022"
 ],
-"dropped":[],
+"dropped":[
+"sultan:303243886",
+"sultan:303439070"
+],
 "raised":[
 "taw9eel:453363"
 ],
@@ -22,6 +26,12 @@
 {"id":"sultan:100402580","n":"KFM Petit Beurre Biscuits 48 x 25 g","r":"sultan","last":0.68,"gone":true},
 {"id":"sultan:303967606","n":"Sadia Marinated Chicken Breast Cubes Yogurt & Arabic Spices 600g","r":"sultan","last":1.0,"gone":true},
 {"id":"sultan:303115577","n":"Sultan Fresh Chicken Fillet 400 g","r":"sultan","last":2.38,"gone":true},
+{"id":"iherb:89863","n":"California Gold Nutrition, Ashwagandha, 450 mg, 180 Veggie Capsules","r":"iherb","last":6.619,"gone":true},
+{"id":"iherb:67600","n":"ALLMAX, ISOFLEX®, Pure Whey Protein Isolate, Strawberry, 2 lbs (907 g)","r":"iherb","last":25.038,"gone":true},
+{"id":"iherb:69101","n":"ALLMAX, CLASSIC ALLWHEY®, 100% Whey Protein Source, Vanilla, 5 lbs (2.27 kg)","r":"iherb","last":46.27,"gone":true},
+{"id":"iherb:162707","n":"Javvy Coffee, Protein Coffee, Original, 12.4 oz (352 g)","r":"iherb","last":16.58,"gone":true},
+{"id":"iherb:138265","n":"NuBest, Nubest Tall®, Growth Protein Powder, For Kids & Teens 4+, Vanilla, 7.76 oz (220 g )","r":"iherb","last":10.492,"gone":true},
+{"id":"iherb:128388","n":"Chike Nutrition, High Protein Iced Coffee, Mocha, 15.3 oz (434 g)","r":"iherb","last":15.61,"gone":true},
 {"id":"taw9eel:451197","n":"Orca 5L 1500W Digital Air Fryer Oraf5001","r":"taw9eel","last":9.99,"gone":true},
 {"id":"taw9eel:353003","n":"Chicken Nuggets By Kuwaitia 700G","r":"taw9eel","last":1.0,"gone":true},
 {"id":"taw9eel:428276","n":"7Up Lemon Mint Mojito Can 30 X 250Ml","r":"taw9eel","last":2.25,"gone":true},
@@ -39,7 +49,6 @@
 {"id":"taw9eel:343459","n":"Waterwipes Sensitive Baby Wipes 16 28 Wipes","r":"taw9eel","last":3.5,"gone":true},
 {"id":"taw9eel:213625","n":"Qv Skin Cream 500 G","r":"taw9eel","last":12.967,"gone":true},
 {"id":"taw9eel:205354","n":"O Nly Hand Towels 2 Ply 100 Sheets 4 1 Free","r":"taw9eel","last":0.85,"gone":true},
-{"id":"taw9eel:448434","n":"Al Asryah Frozen Kuwaiti Chicken 1Kg","r":"taw9eel","last":1.44,"gone":true},
 {"id":"taw9eel:450468","n":"Super Zero Sugar Tutti Frutti Carbonated Drink 250Ml","r":"taw9eel","last":0.17,"gone":true},
 {"id":"taw9eel:450469","n":"Super Zero Sugar Tutti Frutti Carbonated Drink 24 250Ml","r":"taw9eel","last":4.08,"gone":true},
 {"id":"taw9eel:265358","n":"Nescafe Dolce Gusto Extra Grande Intenso 132 8 G 16 Capsules 3 Pack","r":"taw9eel","last":6.41,"gone":true},
@@ -48,20 +57,21 @@
 {"id":"sporter:137936","n":"Quest - Protein Bar - Chocolate Peanut Butter - Box of 12","r":"sporter","u":"https://www.sporter.com/en-kw/quest-nutrition-bars-box-of-12dkgbyzw-61171/","i":"https://www.sporter.com/media/catalog/product/1/3/137936-new.jpg","k":"supplements","b":"Quest","c":"Supplements","last":14.1,"gone":false},
 {"id":"sporter:141300","n":"Quest - Protein Bar - Apple Pie - Box of 12","r":"sporter","u":"https://www.sporter.com/en-kw/quest-nutrition-bars-box-of-12dkgbyzw-65076/","i":"https://www.sporter.com/media/catalog/product/1/4/141300_1.jpg","k":"supplements","b":"Quest","c":"Supplements","last":14.1,"gone":false},
 {"id":"sporter:137925","n":"Quest - Protein Bar - Birthday Cake - Box of 12","r":"sporter","last":14.1,"gone":true},
-{"id":"sporter:141619","n":"Sporter - Zinc 50mg - Unflavored - 60 Tablets","r":"sporter","u":"https://www.sporter.com/en-kw/sporter-zinc-50mg-65472/","i":"https://www.sporter.com/media/catalog/product/f/r/front_zinc.jpg","k":"supplements","b":"Sporter","c":"Supplements","last":2.5,"gone":true},
 {"id":"sultan:304962410","n":"7up Mojito Zero Sugar Lemon Mint 30 x 150 mL","r":"sultan","last":2.1,"gone":true},
+{"id":"iherb:103269","n":"California Gold Nutrition, L-Glutathione (Reduced), 500 mg, 30 Veggie Capsules","r":"iherb","last":3.321,"gone":true},
 {"id":"taw9eel:3890","n":"Kdd Mango Nectar Juice 40 X 125Ml","r":"taw9eel","last":2.99,"gone":true},
 {"id":"sultan:100451314","n":"New Zealand Beef Kebab 500 g","r":"sultan","last":3.65,"gone":true},
+{"id":"iherb:143718","n":"California Gold Nutrition, Sport, Creatine Monohydrate, Unflavored, 2.2 lbs (1 kg)","r":"iherb","last":9.293,"gone":true},
 {"id":"taw9eel:166427","n":"Kleenex 2 Ply Multipurpose Kitchen Towel Rolls 6 2 Free","r":"taw9eel","last":1.25,"gone":true},
 {"id":"taw9eel:450402","n":"Galaxy Smooth Milk Chocolate 2 X 150G","r":"taw9eel","last":2.15,"gone":true},
 {"id":"taw9eel:378511","n":"Beesline Whitening Intimate Zone Routine Kit","r":"taw9eel","last":15.2,"gone":true},
+{"id":"iherb:90416","n":"California Gold Nutrition, Selenium, Yeast-Free, 200 mcg, 180 Veggie Capsules","r":"iherb","last":3.476,"gone":true},
 {"id":"taw9eel:361648","n":"Qv Baby Skin Lotion 250 Ml","r":"taw9eel","last":4.55,"gone":true},
 {"id":"taw9eel:441452","n":"Ten 20 Bacon Blended Burger Box","r":"taw9eel","last":14.4,"gone":true},
 {"id":"sultan:101490056","n":"Kdd Long Life Full Cream Milk 4 x 1 L","r":"sultan","last":0.99,"gone":true},
 {"id":"taw9eel:455127","n":"New Zealand Golden Green Kiwi 1 85 2Kg Approx","r":"taw9eel","last":4.75,"gone":true},
 {"id":"taw9eel:453336","n":"Maxplast Multi Purpose Food Storage Container 7L","r":"taw9eel","last":1.95,"gone":true},
 {"id":"sultan:304280857","n":"Al Mutaheda Fresh Eggs 30 pcs","r":"sultan","u":"https://www.sultan-center.com/product/al-mutaheda-fresh-eggs-30-pcs","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/304280857_1_2.jpg","k":"protein_food","b":"AL","c":"Bestsellers","last":1.49,"gone":true},
-{"id":"sultan:303874021","n":"Aquafina Bottled Drinking Water 12 x 330 ml","r":"sultan","u":"https://www.sultan-center.com/product/aquafina-bottled-drinking-water-12-x-330-ml","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/303874021g.jpg","k":"groceries","b":"Aquafina","c":"Beverages","last":0.5,"gone":true},
 {"id":"sultan:300622021","n":"Aquafina Drinking Water 20 x 330 ml","r":"sultan","last":0.8,"gone":true},
 {"id":"taw9eel:139791","n":"Afnan Supremacy Silver For Unisex Edp 100 Ml","r":"taw9eel","last":8.25,"gone":true},
 {"id":"taw9eel:61377","n":"Fresh Lebanese Navel Oranges 2 5 3Kg Approx","na":"برتقال أبو صرة لبناني طازج 2.5 - 3 كجم تقريبًا","r":"taw9eel","u":"https://www.taw9eel.com/fresh-lebanese-navel-oranges-2-5-3kg-approx.html","k":"groceries","c":"Groceries","last":2.89,"gone":true},
@@ -102,5 +112,5 @@
 {"id":"sultan:304379507","n":"Lindt Milk Chocolate & Hazelnut Choco 135g","r":"sultan","last":1.79,"gone":true},
 {"id":"taw9eel:439333","n":"Sanita Bambi Baby Diapers Size 3 Medium From 6 To 11Kg 136 Diapers","r":"taw9eel","last":6.48,"gone":true}
 ],
-"unchanged":648
+"unchanged":781
 }

@@ -110,15 +110,15 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (139)
+- iherb: ok (138)
 - taw9eel: ok (255)
 - sporter: ok (268)
-- sultan: ok (262)
+- sultan: ok (263)
 - best: ok (928)
-- xcite: ok (4038)
+- xcite: ok (4035)
 - blink: ok (10000)
-- akelny: ok (321)
-- sss: ok (1157)
+- akelny: ok (318)
+- sss: ok (1156)
 - manual: ok (0)
 - flyers: ok (61)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden

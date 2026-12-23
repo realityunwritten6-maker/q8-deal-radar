@@ -7,9 +7,54 @@
 "sultan",
 "taw9eel"
 ],
-"new":[],
-"dropped":[],
+"new":[
+"taw9eel:165480"
+],
+"dropped":[
+"sultan:303217274",
+"sultan:301678173",
+"sultan:301366014",
+"sultan:302906801",
+"sultan:303874021",
+"sultan:100520123",
+"sultan:302673155",
+"sultan:300671711",
+"sultan:302648566",
+"sultan:302451069",
+"sultan:302451077",
+"sultan:303126840",
+"sultan:303920699",
+"sultan:303920681",
+"sultan:304933395",
+"sultan:303901931",
+"sultan:303901754",
+"taw9eel:324046"
+],
 "raised":[
+"sultan:100455784",
+"sultan:100450890",
+"sultan:304187821",
+"sultan:304589731",
+"sultan:302721971",
+"sultan:304896096",
+"sultan:100470520",
+"sultan:302654421",
+"sultan:100456564",
+"sultan:302644258",
+"sultan:100450684",
+"sultan:304464832",
+"sultan:304769370",
+"sultan:100395318",
+"sultan:300065965",
+"sultan:300066141",
+"sultan:302494667",
+"sultan:302494691",
+"sultan:302494683",
+"sultan:101409422",
+"sultan:304962410",
+"sultan:301221616",
+"sultan:303967593",
+"taw9eel:372278",
 "taw9eel:366614"
 ],
 "expired":[
@@ -37,8 +82,6 @@
 {"id":"taw9eel:356436","n":"Cosmetic Bag 23 16 16Cm By Taw9Eel Essentials","r":"taw9eel","last":0.99,"gone":true},
 {"id":"taw9eel:43395","n":"Sadia Whole Chicken Griller 1 1 Kg","r":"taw9eel","last":1.33,"gone":true},
 {"id":"taw9eel:450030","n":"90000Mah Portable Power Station With 4 Usb Ports Car Starter And Led Bulb","r":"taw9eel","last":47.95,"gone":true},
-{"id":"sporter:141621","n":"Sporter - Multivitamins & Minerals with Probiotic - Unflavored - 60 Capsules","r":"sporter","u":"https://www.sporter.com/en-kw/sporter-multivitamins-with-probiotic-65474/","i":"https://www.sporter.com/media/catalog/product/f/r/front_multivitamin-with-probiotics.jpg","k":"supplements","b":"Sporter","c":"Supplements","last":5.36,"gone":true},
-{"id":"sultan:300371508","n":"Sultan Fresh Chicken Whole Chicken Tray Avg. 700-800 g","r":"sultan","last":0.95,"gone":true},
 {"id":"sultan:304565861","n":"Kellogg's Coco Pops Breakfast Cereal Original 330 g","r":"sultan","last":1.76,"gone":true},
 {"id":"sultan:303587540","n":"Alyoum Chicken Thigh Fillet 450 g","r":"sultan","last":2.11,"gone":true},
 {"id":"taw9eel:232","n":"Lipton Yellow Label Black Tea 100 Tea Bags","r":"taw9eel","last":1.35,"gone":true},
@@ -90,7 +133,6 @@
 {"id":"sultan:301580387","n":"Red Grapes Lebanon 1 kg","r":"sultan","last":0.795,"gone":true},
 {"id":"sultan:100414975","n":"Lindt Excellence 70% Dark Chocolate 100 gm","r":"sultan","last":1.19,"gone":true},
 {"id":"taw9eel:164872","n":"Cadbury Drinking Cooking Cocoa Powder 250 G","r":"taw9eel","last":2.45,"gone":true},
-{"id":"taw9eel:447051","n":"The Pink Stuff Miracle Cream Cleaner 500Ml","r":"taw9eel","last":0.6,"gone":true},
 {"id":"sultan:305092735","n":"Hunter's Gourmet Sea Salt and Crushed Black Pepper Potato Chips 40 g","r":"sultan","last":0.43,"gone":true},
 {"id":"sultan:304939560","n":"Kdd No Added Sugar Pineapple With White Grape Nectar 1L","r":"sultan","last":0.55,"gone":true},
 {"id":"sultan:304985945","n":"Kdcow Milky Stick Ice Cream 60 mL","r":"sultan","last":0.17,"gone":true},
@@ -113,5 +155,5 @@
 {"id":"sultan:100456926","n":"Korrat Herbs Kuwait 1 Bunch","r":"sultan","last":0.07,"gone":true},
 {"id":"iherb:131935","n":"Nutricost, Performance, Creatine Monohydrate, Made with Creapure®, Unflavored, 1.1 lb (500 g)","r":"iherb","u":"https://kw.iherb.com/pr/nutricost-performance-creatine-monohydrate-made-with-creapure-unflavored-1-1-lb-500-g/131935","i":"https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/ncs/ncs67608/m/8.jpg","k":"supplements","b":"Nutricost","c":"Creatine","last":8.121,"gone":true}
 ],
-"unchanged":772
+"unchanged":729
 }

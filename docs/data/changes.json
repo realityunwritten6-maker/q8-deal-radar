@@ -2,6 +2,7 @@
 "date":"2026-12-23",
 "since":"2026-12-22",
 "observed":[
+"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -11,14 +12,17 @@
 "sultan:305092701",
 "sultan:304908860",
 "sultan:101411754",
+"iherb:140221",
 "taw9eel:426240",
 "taw9eel:435978",
 "taw9eel:327447",
 "taw9eel:369182",
+"taw9eel:409543",
 "taw9eel:414773",
 "taw9eel:422077",
 "taw9eel:260591",
 "taw9eel:338737",
+"taw9eel:404934",
 "taw9eel:201950",
 "taw9eel:235586",
 "taw9eel:165480"
@@ -26,6 +30,7 @@
 "dropped":[
 "sultan:303217274",
 "sultan:301678173",
+"sultan:100450316",
 "sultan:101409418",
 "sultan:301366014",
 "sultan:302906801",
@@ -69,6 +74,7 @@
 "sultan:301221616",
 "sultan:303967593",
 "taw9eel:427264",
+"taw9eel:382631",
 "taw9eel:366614",
 "taw9eel:453303",
 "taw9eel:453302",
@@ -92,6 +98,7 @@
 {"id":"sultan:304926890","n":"Mima Gardens Burger Cheese 10 Slices 200 g","r":"sultan","last":0.49,"gone":true},
 {"id":"sultan:304531396","n":"Khazan Original Prince Beef Burger 1000 g","r":"sultan","last":2.6,"gone":true},
 {"id":"sultan:304531388","n":"Khazan Original Double Beef Burger 1000 g","r":"sultan","last":2.6,"gone":true},
+{"id":"iherb:61074","n":"California Gold Nutrition, CoQ10, 100 mg, 120 Veggie Softgels","r":"iherb","last":6.829,"gone":true},
 {"id":"taw9eel:353003","n":"Chicken Nuggets By Kuwaitia 700G","r":"taw9eel","last":1.1,"gone":true},
 {"id":"taw9eel:70048","n":"Orca Classic Fireplace Electric Heater 1 500W Black","r":"taw9eel","last":15.9,"gone":true},
 {"id":"taw9eel:355359","n":"Fresh Lebanese Seadless Red Grapes 500G Approx","na":"عنب أحمر لبناني طازج بدون بذر 500 جرام تقريبًا","r":"taw9eel","u":"https://www.taw9eel.com/fresh-lebanese-seadless-red-grapes-500g-approx.html","k":"groceries","c":"Groceries","last":0.65,"gone":true},
@@ -104,10 +111,11 @@
 {"id":"taw9eel:232","n":"Lipton Yellow Label Black Tea 100 Tea Bags","r":"taw9eel","last":1.35,"gone":true},
 {"id":"sultan:303269728","n":"Raw Bites Peanut Butter Protein Puff 50 Gm","r":"sultan","last":0.75,"gone":true},
 {"id":"taw9eel:247963","n":"Al Wazzan Strong Tea 3 X 100 Teabags 1","r":"taw9eel","last":1.95,"gone":true},
-{"id":"taw9eel:389955","n":"Nestle Kitkat 2 Finger Milk Chocolate Wafer Bar 36 20 5G","r":"taw9eel","last":4.99,"gone":true},
 {"id":"sultan:304552891","n":"Doritos Dinamita Flamin Hot Tortilla Chips 6 x 40 gm","r":"sultan","last":2.05,"gone":true},
 {"id":"taw9eel:257728","n":"Kinder Bueno Milk Chocolate Bar Multi Pack 5 X 2 Bars 215 G 2 Packs","r":"taw9eel","last":1.99,"gone":true},
 {"id":"taw9eel:11830","n":"Rawdatain Natural Mineral Water 20 X 330Ml 5 5 Free","r":"taw9eel","last":5.65,"gone":true},
+{"id":"iherb:143718","n":"California Gold Nutrition, Sport, Creatine Monohydrate, Unflavored, 2.2 lbs (1 kg)","r":"iherb","last":9.293,"gone":true},
+{"id":"iherb:129851","n":"EVLution Nutrition, 100% Isolate Protein, Double Rich Chocolate, 1 lb (454 g)","r":"iherb","last":11.794,"gone":true},
 {"id":"sultan:304302438","n":"Shams Sunflower Oil 4 L","r":"sultan","last":2.805,"gone":true},
 {"id":"taw9eel:441428","n":"Ten 20 Angus Beef Burger","r":"taw9eel","last":4.05,"gone":true},
 {"id":"taw9eel:441431","n":"Ten 20 Angus Beef Burger Box","r":"taw9eel","last":14.4,"gone":true},
@@ -152,6 +160,7 @@
 {"id":"taw9eel:4706","n":"Tasali Ketchup Potato Chips 21 X 12G","r":"taw9eel","last":0.99,"gone":true},
 {"id":"taw9eel:373658","n":"Lay S Assorted Joy Potato Chips Box 20 X 11G","r":"taw9eel","last":0.99,"gone":true},
 {"id":"taw9eel:230579","n":"Lay S Tomato Ketchup Potato Chips 12 X 21 G","r":"taw9eel","last":0.99,"gone":true},
+{"id":"iherb:161967","n":"Dove, Holiday Treats, Body Scrub, Sugar Cookie, 15 oz","r":"iherb","last":3.385,"gone":true},
 {"id":"sultan:100490166","n":"Almarai Fresh Laban Full Fat 180 ml","r":"sultan","last":0.15,"gone":true},
 {"id":"sultan:100529030","n":"Arabic Fresh Lamb Shoulder Bone-in Male Avg. 1 kg","r":"sultan","last":17.38,"gone":true},
 {"id":"taw9eel:436126","n":"Promate Comfort Grip High Precision Digital Handheld Luggage Scale","r":"taw9eel","last":9.99,"gone":true},
@@ -162,7 +171,8 @@
 {"id":"sultan:100459237","n":"Clementine Egypt 1 kg","r":"sultan","last":0.495,"gone":true},
 {"id":"sultan:300007335","n":"Ruby Grapefruit Turkey 1 kg","r":"sultan","last":0.795,"gone":true},
 {"id":"sultan:301190961","n":"Mint Herb Kuwaiti 1 Bunch","r":"sultan","last":0.25,"gone":true},
-{"id":"sultan:100456926","n":"Korrat Herbs Kuwait 1 Bunch","r":"sultan","last":0.07,"gone":true}
+{"id":"sultan:100456926","n":"Korrat Herbs Kuwait 1 Bunch","r":"sultan","last":0.07,"gone":true},
+{"id":"iherb:131935","n":"Nutricost, Performance, Creatine Monohydrate, Made with Creapure®, Unflavored, 1.1 lb (500 g)","r":"iherb","last":8.121,"gone":true}
 ],
-"unchanged":571
+"unchanged":706
 }

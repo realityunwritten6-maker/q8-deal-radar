@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-22
+# Q8 Deal Radar · 2026-12-23
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -30,11 +30,11 @@ _Price history is still building. A discount is compared with prices we actually
 
 ### Chicken breast / صدور دجاج
 
+- [Seara Tender Chicken Breast 1.8 kg](https://www.sultan-center.com/product/seara-tender-chicken-breast-18-kg) · sultan · 2.090 KD · 1.161 KD/kg
+- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 1.050 KD · 1.167 KD/kg
+- [Royal Frozen Tender Chicken Breasts 1Kg](https://www.taw9eel.com/royal-frozen-tender-chicken-breasts-1kg.html) · taw9eel · 1.200 KD · 1.200 KD/kg
+- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.290 KD · 1.290 KD/kg
 - [Sadia Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/sadia-tender-chicken-breast-1-kg) · sultan · 1.350 KD · 1.350 KD/kg
-- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
-- [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
-- [Sadia Marinated Chicken Breast Cubes Yogurt & Pepper 600g](https://www.sultan-center.com/product/sadia-marinated-chicken-breast-cubes-yogurt-and-pepper-600g) · sultan · 1.000 KD · 1.667 KD/kg
-- [Americana Chicken Fillet Value Pack 2 x 750 gm](https://www.sultan-center.com/product/americana-chicken-fillet-value-pack-2-x-750-gm-304834047) · sultan · 2.690 KD · 1.793 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -68,20 +68,20 @@ _Price history is still building. A discount is compared with prices we actually
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 - [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
-## 📰 New flyers / عروض جديدة (74)
+## 📰 New flyers / عروض جديدة (61)
 
+- [Salwa Co-operative Society – Salwa Co-operative Society – Vegetable & Fruit Festival (23 December 2](https://ads21.net/kw/salwa-coop/vegetable-fruit-festival-6/) until 2026-12-23
+- [Nesto – Nesto – Merry Christmas Deals - Mahboula Block 01, Block 02 (23 – 27 D](https://ads21.net/kw/nesto/merry-christmas-deals-mahboula-block-01-block-02/) until 2026-12-27
+- [Nesto – Nesto – Merry Christmas Deals - Mahboula Block 03 (23 – 27 December 20](https://ads21.net/kw/nesto/merry-christmas-deals-mahboula-block-03/) until 2026-12-27
+- [Nesto – Nesto – Merry Christmas Deals - Mirqab Block 09 (23 – 28 December 2026](https://ads21.net/kw/nesto/merry-christmas-deals-mirqab-block-09/) until 2026-12-28
+- [Nesto – Nesto – Merry Christmas Deals - Fahaheel Block 08, Block 07 & Khan Mal](https://ads21.net/kw/nesto/merry-christmas-deals-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-28
+- [Nesto – Nesto – Merry Christmas Deals - Hawally Block 07 (23 – 28 December 202](https://ads21.net/kw/nesto/merry-christmas-deals-hawally-block-07/) until 2026-12-28
+- [Nesto – Nesto – FISH DEALS (22 – 23 December 2026)](https://ads21.net/kw/nesto/fish-deals-143/) until 2026-12-23
+- [Mishref Co-operative Society – Mishref Co-operative Society – Special Offers (21 – 31 December 2026)](https://ads21.net/kw/mishref-coop/special-offers/) until 2026-12-31
 - [Grand Hypermarket – Grand Hypermarket – FRESH VEGGIES & DAILY DEALS (21 – 27 December 2026](https://ads21.net/kw/grand-hypermarket/fresh-veggies-daily-deals-2/) until 2026-12-27
 - [Grand Hypermarket – Grand Hypermarket – FRESH VEGGIES & DAILY DEALS - Khaitan (21 – 27 Dec](https://ads21.net/kw/grand-hypermarket/fresh-veggies-daily-deals-khaitan-2/) until 2026-12-27
-- [Nesto – Nesto – MIDWEEK DEALS (21 – 22 December 2026)](https://ads21.net/kw/nesto/midweek-deals-26/) until 2026-12-22
-- [Nesto – Nesto – 2 DAYS DEALS (21 – 22 December 2026)](https://ads21.net/kw/nesto/2-days-deals-19/) until 2026-12-22
 - [Salwa Co-operative Society – Salwa Co-operative Society – The Grand Finale Festival (20 – 25 Decemb](https://ads21.net/kw/salwa-coop/the-grand-finale-festival/) until 2026-12-25
-- [The Sultan Center – The Sultan Center – Citrus Savings (20 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/citrus-savings/) until 2026-12-22
-- [The Sultan Center – The Sultan Center – Unbeatable Deals (19 – 22 December 2026)](https://ads21.net/kw/the-sultan-center/unbeatable-deals-3/) until 2026-12-22
-- [123 Supermarket – 123 Supermarket – Big Sale (17 – 22 December 2026)](https://ads21.net/kw/123-supermarket/big-sale/) until 2026-12-22
 - [Metro Hypermarket – Metro Hypermarket – Metro Jingle Deals (17 – 23 December 2026)](https://ads21.net/kw/metro-hypermarket/metro-jingle-deals/) until 2026-12-23
-- [The Sultan Center – The Sultan Center – Winter Savings (17 – 23 December 2026)](https://ads21.net/kw/the-sultan-center/winter-savings-1/) until 2026-12-23
-- [Costo Supermarket – Costo Supermarket – 16TH ANNIVERSARY FESTIVAL (16 – 22 December 2026)](https://ads21.net/kw/costo-supermarket/16th-anniversary-festival-1/) until 2026-12-22
-- [Mango Hyper – Mango Hyper – PRICE SURPRISE (16 – 22 December 2026)](https://ads21.net/kw/mango-hyper/price-surprise/) until 2026-12-22
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -110,17 +110,18 @@ _Price history is still building. A discount is compared with prices we actually
 
 ## Sources / المصادر
 
-- iherb: ok (138)
-- sporter: ok (267)
-- taw9eel: ok (253)
-- sultan: ok (257)
-- best: ok (918)
-- xcite: ok (4058)
+- iherb: ok (139)
+- taw9eel: ok (255)
+- sporter: ok (268)
+- sultan: ok (262)
+- best: ok (928)
+- xcite: ok (4038)
 - blink: ok (10000)
 - akelny: ok (321)
-- sss: ok (1155)
+- sss: ok (1157)
 - manual: ok (0)
-- flyers: ok (74)
+- flyers: ok (61)
+- tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (58)
 - nbk: ok (6)

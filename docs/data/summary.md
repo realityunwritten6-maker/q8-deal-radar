@@ -124,15 +124,15 @@
 
 ## Sources / المصادر
 
-- iherb: error (0) · HTTPError: HTTP Error 403: Forbidden
-- taw9eel: ok (255)
+- iherb: ok (137)
+- taw9eel: ok (253)
 - sporter: ok (268)
-- sultan: ok (265)
+- sultan: ok (266)
 - best: ok (937)
 - xcite: ok (4034)
 - blink: ok (10000)
-- akelny: ok (318)
 - sss: ok (1158)
+- akelny: ok (318)
 - manual: ok (0)
 - flyers: ok (60)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden

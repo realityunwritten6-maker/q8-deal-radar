@@ -7,7 +7,35 @@
 "taw9eel"
 ],
 "new":[
+"sultan:304791930",
+"sultan:303126823",
+"sultan:100513017",
+"sultan:100460001",
+"sultan:100464214",
+"sultan:100465234",
+"sultan:301355091",
+"sultan:302399096",
+"sultan:302413353",
+"sultan:100470093",
+"sultan:100474201",
+"sultan:100474203",
+"sultan:100478910",
+"sultan:304969523",
+"sultan:304966074",
+"sultan:304966091",
+"sultan:101409027",
+"sultan:101496145",
+"sultan:101409423",
+"sultan:300231273",
+"sultan:101409751",
 "taw9eel:366100",
+"taw9eel:227290",
+"taw9eel:227312",
+"taw9eel:369011",
+"taw9eel:369052",
+"taw9eel:310870",
+"taw9eel:316223",
+"taw9eel:443983",
 "taw9eel:408844",
 "taw9eel:428040",
 "taw9eel:339928",
@@ -15,7 +43,8 @@
 "taw9eel:434208",
 "taw9eel:433478",
 "taw9eel:428860",
-"taw9eel:110319",
+"taw9eel:781",
+"taw9eel:396235",
 "taw9eel:210726"
 ],
 "dropped":[
@@ -25,8 +54,15 @@
 ],
 "raised":[
 "sultan:304785265",
-"sultan:304894251",
+"sultan:301580387",
 "sultan:301417686",
+"sultan:101901697",
+"sultan:101409424",
+"sultan:100414975",
+"sultan:304966390",
+"sultan:304969515",
+"sultan:304988011",
+"sultan:304988020",
 "sultan:301506777",
 "taw9eel:343425",
 "taw9eel:453297"
@@ -53,7 +89,6 @@
 {"id":"sultan:100456564","n":"Cabbage Jordan 1 kg","r":"sultan","last":0.885,"gone":true},
 {"id":"sultan:303129311","n":"Kdd Liquid Cooking Cream 250 ml","r":"sultan","last":0.52,"gone":true},
 {"id":"sultan:303211201","n":"Yasmin Farms Free Range Brown Eggs 30 pcs","r":"sultan","last":2.99,"gone":true},
-{"id":"sultan:302168677","n":"Aqua Gulf Drinking Water 15.12 L","r":"sultan","last":0.75,"gone":true},
 {"id":"taw9eel:384564","n":"Pampers Rash Protection Baby Pants 96 Diapers Size 5 12 18 Kg 5","r":"taw9eel","last":6.48,"gone":true},
 {"id":"sultan:302459651","n":"Al Rabie Orange Juice Drink 18 x 125 mL","r":"sultan","last":0.75,"gone":true},
 {"id":"taw9eel:454133","n":"Taw9Eel Facial Tissues 200 X 2 Ply 5 5 Free","r":"taw9eel","last":0.99,"gone":true},
@@ -64,5 +99,5 @@
 {"id":"sultan:302995533","n":"Pringles Xxl Original Potato Chips 200 g","r":"sultan","last":0.9,"gone":true},
 {"id":"sultan:300521393","n":"Apple Red Azerbaijan 1 kg","r":"sultan","last":0.495,"gone":true}
 ],
-"unchanged":613
+"unchanged":585
 }

@@ -2,23 +2,17 @@
 "date":"2026-12-25",
 "since":"2026-12-24",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
 ],
 "new":[
 "sultan:303097436",
+"sultan:303460119",
 "sultan:302671088",
 "sultan:305137905",
 "sultan:305138078",
-"iherb:82852",
-"iherb:159043",
-"iherb:148316",
-"iherb:72316",
-"iherb:139727",
-"taw9eel:326602",
-"taw9eel:379684"
+"taw9eel:326602"
 ],
 "dropped":[
 "sultan:303195116",
@@ -31,8 +25,7 @@
 "sultan:305156621",
 "sultan:305156639",
 "sultan:305156647",
-"sultan:305156655",
-"iherb:146523"
+"sultan:305156655"
 ],
 "raised":[
 "sultan:100426218",
@@ -52,10 +45,6 @@
 {"id":"sultan:100451359","n":"Sadia Chicken Burger 20 pcs","r":"sultan","last":1.85,"gone":true},
 {"id":"sultan:304102073","n":"American Garden BBQ Sauce 510 gm","r":"sultan","last":1.175,"gone":true},
 {"id":"sultan:100461152","n":"Americana Jumbo Beef Burgers 1 kg","r":"sultan","last":2.035,"gone":true},
-{"id":"iherb:32041","n":"Gerber, Puffs, Puffed Grain Snack, 8+ Months, Strawberry Apple, 1.48 oz (42 g)","r":"iherb","last":1.496,"gone":true},
-{"id":"iherb:82449","n":"Gerber, Puffs, Puffed Grain Snack, 8+ Months, Blueberry, 1.48 oz (42 g)","r":"iherb","last":1.525,"gone":true},
-{"id":"iherb:145301","n":"Nutricost, Whey Protein Concentrate, Vanilla, 5 lb (2,268 g)","r":"iherb","last":59.753,"gone":true},
-{"id":"iherb:146992","n":"C4 / Cellucor, C4® Whey Protein, Reese's Peanut Butter & Chocolate , 5.85 lb (2.65 kg)","r":"iherb","last":39.437,"gone":true},
 {"id":"taw9eel:452733","n":"Almond Blanched Quarter 250G 1","r":"taw9eel","last":2.72,"gone":true},
 {"id":"taw9eel:338893","n":"Bentley Intense Edp For Men 100Ml","r":"taw9eel","last":9.99,"gone":true},
 {"id":"taw9eel:382034","n":"Roberto Cavalli Classic Gold Edp For Women 75Ml 5","r":"taw9eel","last":10.9,"gone":true},
@@ -71,14 +60,11 @@
 {"id":"taw9eel:341274","n":"30000Mah Usb C Fast Charging Power Banks Smart Led Display Built In Charging Cable Power Bank By Ldnio","r":"taw9eel","last":6.99,"gone":true},
 {"id":"taw9eel:445432","n":"Apple Watch Ultra 4 Gps Cell 49Mm M","r":"taw9eel","last":249.9,"gone":true},
 {"id":"taw9eel:400315","n":"Apple Iphone 17 Pro Max Mobile Phone Middle East Version","r":"taw9eel","last":339.99,"gone":true},
-{"id":"iherb:32038","n":"Gerber, Puffs, Puffed Grain Snack, 8+ Months, Banana, 1.48 oz (42 g)","r":"iherb","last":1.376,"gone":true},
 {"id":"taw9eel:453814","n":"Magsafe Leather Look Case For Iphone Duo","r":"taw9eel","last":1.99,"gone":true},
 {"id":"taw9eel:454084","n":"Rasasi Hawas Majestic Edp For Unisex 100Ml","r":"taw9eel","last":10.9,"gone":true},
 {"id":"taw9eel:447142","n":"Chilled Norway Smoked Salmon Fillet 100G","r":"taw9eel","last":2.71,"gone":true},
 {"id":"sultan:304806290","n":"Pampers Ultimate Comfort Pants Diapers Size 6 (16+ kg) 54 Diapers","r":"sultan","last":6.99,"gone":true},
 {"id":"taw9eel:445378","n":"Apple Iphone Duo 12Gb Ram Japanese Version","r":"taw9eel","last":669.9,"gone":true},
-{"id":"iherb:146675","n":"California Gold Nutrition, Defender 4, with Vitamin C, Vitamin D, Zinc & Selenium, 180 Veggie Capsules","r":"iherb","last":4.411,"gone":true},
-{"id":"iherb:109116","n":"Coffee Mate, Liquid Coffee Creamer, French Vanilla, 24 Single Creamers, 3/8 fl oz (11 ml) Each","r":"iherb","last":1.811,"gone":true},
 {"id":"sultan:302043461","n":"Almarai Long Life Milk Full Fat 4 x 1 L","r":"sultan","last":1.76,"gone":true},
 {"id":"sultan:304894251","n":"Tide+ Triple Power Liquid Detergent Downy Lavender 2 x 1.8 L","r":"sultan","last":3.87,"gone":true},
 {"id":"sultan:300015386","n":"KDD Tomato Paste 8 x 135 g","r":"sultan","last":0.88,"gone":true},
@@ -103,7 +89,6 @@
 {"id":"sultan:301662614","n":"Snyder's Of Hanover Mini Pretzels 255 g","r":"sultan","last":1.485,"gone":true},
 {"id":"sultan:301662606","n":"Snyder's of Hanover Sticks Pretzels 255.2 gm","r":"sultan","last":1.485,"gone":true},
 {"id":"sultan:301366014","n":"Tasali Potato Chips Ketchup 23 x 16 g","r":"sultan","last":0.89,"gone":true},
-{"id":"taw9eel:364202","n":"Aquafina Water 20 X 200Ml 10 Cartons","r":"taw9eel","last":4.75,"gone":true},
 {"id":"taw9eel:167678","n":"Ferrero Rocher Fine Hazelnut Milk Chocolates 16 Pieces Gift Box 200 G","r":"taw9eel","last":1.79,"gone":true},
 {"id":"sultan:101901006","n":"Lipton Peach Ice Tea 6 x 320 mL","r":"sultan","last":0.59,"gone":true},
 {"id":"sultan:101436738","n":"Kdd Mango Nectar Juice Drink 8 x 125 ml","r":"sultan","last":0.75,"gone":true},
@@ -122,5 +107,5 @@
 {"id":"taw9eel:316223","n":"Cherry Jam 4","r":"taw9eel","last":0.2,"gone":true},
 {"id":"taw9eel:443983","n":"Jordanian Labneh Stuffed Grape Leaves","r":"taw9eel","last":1.2,"gone":true}
 ],
-"unchanged":750
+"unchanged":576
 }

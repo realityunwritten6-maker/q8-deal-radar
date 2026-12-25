@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-24
+# Q8 Deal Radar · 2026-12-25
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -33,10 +33,10 @@
 ### Creatine / كرياتين
 
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
+- [Micro Ingredients, Creatine Monohydrate Powder, Unflavored, 2.2 lb (1 kg)](https://kw.iherb.com/pr/micro-ingredients-creatine-monohydrate-powder-unflavored-2-2-lb-1-kg/146523) · iherb · 10.227 KD · 10.248 KD/kg
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
 - [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
-- [Universal Nutrition - Animal Chews Creatine - Fruit Punch Flavor - 120 Chewable ](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59465/) · sporter · 11.630 KD
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -56,7 +56,7 @@
 - [Reebok, 4kg Training Dumbbells, 2pcs, RAWT-18004 - Gray](https://www.xcite.com/reebok-4kg-training-dumbbells-2pcs-rawt-18004-gray/p) · xcite · 12.900 KD · 3.225 KD/kg
 - [Reebok, 5kg Training Dumbbells, 2pcs, RAWT-18005 - Gray](https://www.xcite.com/reebok-5kg-training-dumbbells-2pcs-rawt-18005-gray/p) · xcite · 16.900 KD · 3.380 KD/kg
 - [Reebok, 3kg Training Dumbbells, 2pcs, RAWT-18003 - Gray](https://www.xcite.com/reebok-3kg-training-dumbbells-2pcs-rawt-18003-gray/p) · xcite · 10.900 KD · 3.633 KD/kg
-- [Wansa Foldable Treadmill, 1.5HP, 1-12KM/H, 1818EB – Grey](https://www.xcite.com/wansa-foldable-treadmill-1-5hp-1-12km-h-1818eb-grey/p) · xcite · 119.900 KD
+- [Everlast MMA Powerlock Training Gloves - S](https://en-kw.sssports.com/everlast-mma-powerlock-training-gloves---s/009283583354.html) · sss · 4.500 KD
 
 ### Electronics / إلكترونيات
 
@@ -82,20 +82,20 @@
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 - [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
-## 📰 New flyers / عروض جديدة (60)
+## 📰 New flyers / عروض جديدة (66)
 
+- [Rawda & Hawally Co-op Society – Rawda & Hawally Co-op Society – Vegetable & Fruit Deals (24 – 26 Decem](https://ads21.net/kw/rawda-hawally-coop/vegetable-fruit-deals-3/) until 2026-12-26
+- [123 Supermarket – 123 Supermarket – MERRY CHRISTMAS (24 – 29 December 2026)](https://ads21.net/kw/123-supermarket/merry-christmas/) until 2026-12-29
+- [Metro Hypermarket – Metro Hypermarket – SEASON'S GREETINGS WITH FABULOUS OFFERS (24 – 30 D](https://ads21.net/kw/metro-hypermarket/season-s-greetings-with-fabulous-offers/) until 2026-12-30
+- [Mango Hyper – Mango Hyper – SEAFOOD PROMOTIONS (24 – 26 December 2026)](https://ads21.net/kw/mango-hyper/seafood-promotions-3/) until 2026-12-26
+- [Nesto – Nesto – FRESH SAMAK (24 – 25 December 2026)](https://ads21.net/kw/nesto/fresh-samak-13/) until 2026-12-25
+- [Nesto – Nesto – FRESH TROLLEY (24 – 25 December 2026)](https://ads21.net/kw/nesto/fresh-trolley-5/) until 2026-12-25
+- [Nesto – Nesto – FRESH MARKET (24 – 25 December 2026)](https://ads21.net/kw/nesto/fresh-market-28/) until 2026-12-25
 - [Costo Supermarket – Costo Supermarket – DIGITAL FESTIVAL (23 – 29 December 2026)](https://ads21.net/kw/costo-supermarket/digital-festival/) until 2026-12-29
 - [Mango Hyper – Mango Hyper – MERRY CHRISTMAS FESTIVAL DEALS (23 – 29 December 2026)](https://ads21.net/kw/mango-hyper/merry-christmas-festival-deals/) until 2026-12-29
+- [The Sultan Center – The Sultan Center – End of year savings (23 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-1/) until 2026-12-29
 - [Nesto – Nesto – SEA FOOD DEALS (23 – 25 December 2026)](https://ads21.net/kw/nesto/sea-food-deals-2/) until 2026-12-25
 - [Nesto – Nesto – Merry Christmas Deals - Mahboula Block 01, Block 02 (23 – 27 D](https://ads21.net/kw/nesto/merry-christmas-deals-mahboula-block-01-block-02/) until 2026-12-27
-- [Nesto – Nesto – Merry Christmas Deals - Mahboula Block 03 (23 – 27 December 20](https://ads21.net/kw/nesto/merry-christmas-deals-mahboula-block-03/) until 2026-12-27
-- [Nesto – Nesto – Merry Christmas Deals - Mirqab Block 09 (23 – 28 December 2026](https://ads21.net/kw/nesto/merry-christmas-deals-mirqab-block-09/) until 2026-12-28
-- [Nesto – Nesto – Merry Christmas Deals - Fahaheel Block 08, Block 07 & Khan Mal](https://ads21.net/kw/nesto/merry-christmas-deals-fahaheel-block-08-block-07-khan-mall-hawally-block-07-block-09-khaitan-jleeb-salmiya-mangaf/) until 2026-12-28
-- [Nesto – Nesto – Merry Christmas Deals - Hawally Block 07 (23 – 28 December 202](https://ads21.net/kw/nesto/merry-christmas-deals-hawally-block-07/) until 2026-12-28
-- [Lulu – Lulu – Year End Sale (23 – 29 December 2026)](https://ads21.net/kw/lulu/year-end-sale/) until 2026-12-29
-- [Mishref Co-operative Society – Mishref Co-operative Society – Special Offers (21 – 31 December 2026)](https://ads21.net/kw/mishref-coop/special-offers/) until 2026-12-31
-- [Grand Hypermarket – Grand Hypermarket – FRESH VEGGIES & DAILY DEALS (21 – 27 December 2026](https://ads21.net/kw/grand-hypermarket/fresh-veggies-daily-deals-2/) until 2026-12-27
-- [Grand Hypermarket – Grand Hypermarket – FRESH VEGGIES & DAILY DEALS - Khaitan (21 – 27 Dec](https://ads21.net/kw/grand-hypermarket/fresh-veggies-daily-deals-khaitan-2/) until 2026-12-27
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -124,17 +124,17 @@
 
 ## Sources / المصادر
 
-- iherb: ok (137)
-- taw9eel: ok (253)
+- iherb: ok (138)
 - sporter: ok (268)
+- taw9eel: ok (257)
 - sultan: ok (266)
-- best: ok (937)
-- xcite: ok (4034)
+- best: ok (938)
+- xcite: ok (4027)
 - blink: ok (10000)
-- sss: ok (1158)
 - akelny: ok (318)
+- sss: ok (1157)
 - manual: ok (0)
-- flyers: ok (60)
+- flyers: ok (66)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (58)

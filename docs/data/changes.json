@@ -8,15 +8,36 @@
 "taw9eel"
 ],
 "new":[
+"sultan:303097436",
 "iherb:82852",
 "iherb:159043",
 "iherb:148316",
 "iherb:72316",
-"iherb:139727"
+"iherb:139727",
+"taw9eel:326602",
+"taw9eel:379684",
+"taw9eel:173003"
 ],
-"dropped":[],
+"dropped":[
+"sultan:303195116",
+"sultan:303195255",
+"sultan:303195407",
+"sultan:304194588",
+"sultan:304194553",
+"sultan:305156604",
+"sultan:305156612",
+"sultan:305156621",
+"sultan:305156639",
+"sultan:305156647",
+"sultan:305156655",
+"sultan:305143002",
+"iherb:146523"
+],
 "raised":[
-"sultan:101490056"
+"sultan:100426218",
+"sultan:100426258",
+"sultan:101490056",
+"taw9eel:281167"
 ],
 "expired":[
 {"id":"sultan:100450316","n":"Chiquita Banana Ecuador 1 kg","r":"sultan","last":0.595,"gone":true},
@@ -40,8 +61,6 @@
 {"id":"taw9eel:382034","n":"Roberto Cavalli Classic Gold Edp For Women 75Ml 5","r":"taw9eel","last":10.9,"gone":true},
 {"id":"taw9eel:411522","n":"Guess By Marciano Gift Set Edt For Men 3 Pieces 1","r":"taw9eel","last":11.25,"gone":true},
 {"id":"taw9eel:57245","n":"Narciso Rodrigues Edt For Women 100Ml","r":"taw9eel","last":23.9,"gone":true},
-{"id":"taw9eel:96231","n":"Fresh Turkish Chestnuts 900G 1Kg Approx","r":"taw9eel","last":4.25,"gone":true},
-{"id":"taw9eel:60583","n":"Driscoll S Fresh Strawberries 454G","r":"taw9eel","last":3.5,"gone":true},
 {"id":"taw9eel:424720","n":"ليندت ليندور شوكولاتة الإصدار الفضي 200 جم","r":"taw9eel","last":1.99,"gone":true},
 {"id":"taw9eel:167733","n":"Dar Zaytoun Pomace Olive Oil Blended With Refined Oil 2 X 250Ml","r":"taw9eel","last":1.75,"gone":true},
 {"id":"taw9eel:448434","n":"Al Asryah Frozen Kuwaiti Chicken 1Kg","r":"taw9eel","last":1.44,"gone":true},
@@ -85,7 +104,6 @@
 {"id":"sultan:305028979","n":"Rico Wafer Finger With Chocolate Cream 17.6 g","r":"sultan","last":0.04,"gone":true},
 {"id":"sultan:305028864","n":"Flik Flak Wafer Chocolate 20 g","r":"sultan","last":0.045,"gone":true},
 {"id":"sultan:305021726","n":"Americana No Added Sugar Cupcake 25 g","r":"sultan","last":0.1,"gone":true},
-{"id":"taw9eel:88941","n":"Fine Classic Facial Tissues 2 Ply 200 Sheets 5 Boxes 88943","r":"taw9eel","last":1.39,"gone":true},
 {"id":"sultan:301662614","n":"Snyder's Of Hanover Mini Pretzels 255 g","r":"sultan","last":1.485,"gone":true},
 {"id":"sultan:301662606","n":"Snyder's of Hanover Sticks Pretzels 255.2 gm","r":"sultan","last":1.485,"gone":true},
 {"id":"sultan:301366014","n":"Tasali Potato Chips Ketchup 23 x 16 g","r":"sultan","last":0.89,"gone":true},
@@ -105,10 +123,9 @@
 {"id":"taw9eel:434208","n":"Xbox Series X 1Tb Digital Edition Gaming Console R1 White Japanese Version","r":"taw9eel","last":329.9,"gone":true},
 {"id":"taw9eel:433478","n":"Retro Handheld Game Console 64Gb M18","r":"taw9eel","last":23.99,"gone":true},
 {"id":"taw9eel:428860","n":"400In1 Retro Handheld Game Console With 3 0 Lcd 1","r":"taw9eel","last":2.99,"gone":true},
-{"id":"taw9eel:110319","n":"Johnson S Baby Wipes Ultimate Clean 48 Wipes 3 1 Free","r":"taw9eel","last":2.35,"gone":true},
 {"id":"sultan:100474201","n":"Khazan Plain Mortadella 250 g","r":"sultan","u":"https://www.sultan-center.com/product/khazan-plain-mortadella-250-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100474201_1.jpg","k":"groceries","b":"Khazan","c":"Delicatessen","last":1.035,"gone":true},
 {"id":"taw9eel:316223","n":"Cherry Jam 4","r":"taw9eel","last":0.2,"gone":true},
 {"id":"taw9eel:443983","n":"Jordanian Labneh Stuffed Grape Leaves","r":"taw9eel","last":1.2,"gone":true}
 ],
-"unchanged":774
+"unchanged":752
 }

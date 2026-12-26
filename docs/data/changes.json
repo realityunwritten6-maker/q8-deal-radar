@@ -7,9 +7,26 @@
 "sultan",
 "taw9eel"
 ],
-"new":[],
-"dropped":[],
+"new":[
+"taw9eel:202682"
+],
+"dropped":[
+"taw9eel:194799"
+],
 "raised":[
+"sultan:303195116",
+"sultan:303195255",
+"sultan:303195407",
+"sultan:304194588",
+"sultan:304194553",
+"sultan:305156604",
+"sultan:305156612",
+"sultan:305156621",
+"sultan:305156639",
+"sultan:305156647",
+"sultan:305156655",
+"taw9eel:11883",
+"taw9eel:11849",
 "taw9eel:394823",
 "taw9eel:12953"
 ],
@@ -19,7 +36,6 @@
 {"id":"sultan:302673155","n":"New Zealand Beef Cubes Boneless Avg. 500 g","r":"sultan","last":2.495,"gone":true},
 {"id":"sultan:303115585","n":"Sultan Fresh Chicken Leg Quarter 500 g","r":"sultan","last":0.55,"gone":true},
 {"id":"sultan:100398793","n":"McCain Thin Cut Frozen French Fries 2.5 kg","r":"sultan","last":2.29,"gone":true},
-{"id":"sultan:302494691","n":"Bibi Pepper Beef Mortadella 250g","r":"sultan","last":0.765,"gone":true},
 {"id":"sultan:304060900","n":"Sheba Dome Chicken Tuna Flavor Cat Food 60 g","r":"sultan","last":0.62,"gone":true},
 {"id":"sultan:303901931","n":"Seara Chicken Fillet 750 g","r":"sultan","last":1.45,"gone":true},
 {"id":"iherb:139414","n":"Nutricost, Whey Protein Isolate, Milk Chocolate , 5 lb (2,268 g)","r":"iherb","last":63.535,"gone":true},
@@ -41,7 +57,6 @@
 {"id":"sultan:101416050","n":"Perrier Sparkling Spring Water 6 x 200 ml","r":"sultan","last":2.23,"gone":true},
 {"id":"taw9eel:409839","n":"Fresh Argentina Jumbo Cherry 250 G Approx","r":"taw9eel","last":1.75,"gone":true},
 {"id":"sultan:304106824","n":"Blueberries South Africa 125 g","r":"sultan","last":0.995,"gone":true},
-{"id":"taw9eel:412948","n":"Folding Umbrella Black","r":"taw9eel","last":2.0,"gone":true},
 {"id":"sultan:100454295","n":"Guava Egypt 1 kg","r":"sultan","last":0.695,"gone":true},
 {"id":"sultan:300622021","n":"Aquafina Drinking Water 20 x 330 ml","r":"sultan","last":0.8,"gone":true},
 {"id":"taw9eel:373051","n":"Fresh Kuwaiti Jassem Green Figs 700G Approx","r":"taw9eel","last":1.55,"gone":true},
@@ -49,12 +64,10 @@
 {"id":"iherb:71629","n":"California Gold Nutrition, Antarctic Krill Oil, Omega-3 Phospholipids Complex with EPA, DHA, and Astaxanthin, Natural Strawberry and Lemon, 500 mg, 30 Fish Gelatin Softgels","r":"iherb","last":2.103,"gone":true},
 {"id":"sultan:101409418","n":"Pepsi Cola Soft Drinks 30 x 250ml","r":"sultan","last":2.65,"gone":true},
 {"id":"taw9eel:375163","n":"Moj Bottled Water 20 X 200Ml 10 Box","r":"taw9eel","last":4.99,"gone":true},
-{"id":"taw9eel:426240","n":"Freshly Foods Frozen Non Spicy Chicken Musahab 1 Kg 1","na":"فريشلي فودز - دجاج مسحب غير حار مجمد 1 كجم","r":"taw9eel","u":"https://www.taw9eel.com/freshly-foods-frozen-non-spicy-chicken-musahab-1-kg-1.html","k":"protein_food","c":"Groceries","last":0.99,"gone":true},
 {"id":"iherb:159043","n":"Vitacost, Berberine HCl, 500 mg, 50 Capsules","r":"iherb","last":2.581,"gone":true},
 {"id":"iherb:148316","n":"Mild By Nature, Sierra Bees™, Organic Lip Balms, Mint Burst, 4 Pack, 0.15 oz (4.25 g) Each","r":"iherb","last":0.752,"gone":true},
 {"id":"iherb:72316","n":"California Gold Nutrition, Sport, L-Citrulline, Kyowa Hakko, 500 mg, 60 Veggie Capsules","r":"iherb","last":1.803,"gone":true},
-{"id":"iherb:139727","n":"California Gold Nutrition, Akkermansia 30B, 30 Veggie Capsules (150 mg per Capsule)","r":"iherb","last":4.566,"gone":true},
-{"id":"taw9eel:173003","n":"Symphony 145W 12L Air Cooler Black White 1","r":"taw9eel","last":39.0,"gone":true}
+{"id":"iherb:139727","n":"California Gold Nutrition, Akkermansia 30B, 30 Veggie Capsules (150 mg per Capsule)","r":"iherb","last":4.566,"gone":true}
 ],
-"unchanged":774
+"unchanged":759
 }

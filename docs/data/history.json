@@ -5580,7 +5580,7 @@
 "sultan:100520123":{"n":"New Zealand Beef Minced Low Fat 500 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.445,3.59],["2026-12-17",3.59,null],["2026-12-23",2.445,3.59]],"d":14,"seen":"2026-12-26"},
 "sultan:303373390":{"n":"Alyoum Chicken Breast Fillet 900 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",3.49,4.18],["2026-12-16",4.18,null]],"d":16,"seen":"2026-12-26"},
 "sultan:301678173":{"n":"Seabass Whole Fish Turkey 1 kg","r":"sultan","first":"2026-12-10","h":[["2026-12-10",3.79,5.59],["2026-12-17",3.99,5.59],["2026-12-23",3.79,5.59]],"d":12,"seen":"2026-12-26"},
-"sultan:302673155":{"n":"New Zealand Beef Cubes Boneless Avg. 500 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.495,3.7],["2026-12-17",3.7,null],["2026-12-23",2.495,3.7]],"d":12,"seen":"2026-12-25"},
+"sultan:302673155":{"n":"New Zealand Beef Cubes Boneless Avg. 500 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.495,3.7],["2026-12-17",3.7,null],["2026-12-23",2.495,3.7]],"d":13,"seen":"2026-12-26"},
 "sultan:302415666":{"n":"Alyoum Whole Chicken Twin Tray 2 x 800 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",2.39,2.845],["2026-12-19",2.845,null]],"d":4,"seen":"2026-12-19"},
 "sultan:100511720":{"n":"Salmon Whole Fish Norway Avg. 3-4.5 kg","r":"sultan","first":"2026-12-10","h":[["2026-12-10",24.705,32.22]],"d":3,"seen":"2026-12-12"},
 "sultan:303115585":{"n":"Sultan Fresh Chicken Leg Quarter 500 g","r":"sultan","first":"2026-12-10","h":[["2026-12-10",0.55,0.85]],"d":8,"seen":"2026-12-26"},
@@ -8634,7 +8634,7 @@
 "sultan:100451313":{"n":"New Zealand Lamb Kofta Avg. 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",3.92,null]],"d":14,"seen":"2026-12-26"},
 "sultan:301347551":{"n":"New Zealand Lamb Shanks Bone-in Avg. 1 kg","r":"sultan","first":"2026-12-12","h":[["2026-12-12",9.08,null]],"d":6,"seen":"2026-12-17"},
 "sultan:100528370":{"n":"New Zealand Beef Steak Avg. 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",3.8,null]],"d":6,"seen":"2026-12-17"},
-"sultan:100451118":{"n":"New Zealand Beef Thin Sliced Avg. 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",4.99,null]],"d":13,"seen":"2026-12-25"},
+"sultan:100451118":{"n":"New Zealand Beef Thin Sliced Avg. 500 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",4.99,null]],"d":14,"seen":"2026-12-26"},
 "taw9eel:411173":{"n":"Fresh Chile Jumbo Cherry 250G Approx 5","r":"taw9eel","first":"2026-12-12","h":[["2026-12-12",2.3,2.65]],"d":3,"seen":"2026-12-14"},
 "sultan:302707802":{"n":"Bayara Deluxe Mixed Nuts 250 g","r":"sultan","first":"2026-12-12","h":[["2026-12-12",1.0,2.48]],"d":5,"seen":"2026-12-16"},
 "iherb:143718":{"n":"California Gold Nutrition, Sport, Creatine Monohydrate, Unflavored, 2.2 lbs (1 kg)","r":"iherb","first":"2026-12-12","h":[["2026-12-12",9.293,null]],"d":9,"seen":"2026-12-26"},
@@ -9621,7 +9621,7 @@
 "taw9eel:233341":{"n":"Aquafina Water 6 X 1 5L","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",0.19,0.79]],"d":3,"seen":"2026-12-22"},
 "taw9eel:383680":{"n":"Taw9Eel Moj Water 12 200Ml","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",0.19,0.66]],"d":7,"seen":"2026-12-26"},
 "taw9eel:232304":{"n":"Al Ain Pure Water 24 X 330Ml","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",0.19,1.25],["2026-12-22",0.84,1.25]],"d":5,"seen":"2026-12-24"},
-"taw9eel:427264":{"n":"Waterwipes 99 9 Water On The Go 30 10 Wipes","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",4.2,15.9],["2026-12-23",4.5,15.9]],"d":7,"seen":"2026-12-26"},
+"taw9eel:427264":{"n":"Waterwipes 99 9 Water On The Go 30 10 Wipes","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",4.2,15.9],["2026-12-23",4.5,15.9],["2026-12-26",12.19,15.9]],"d":7,"seen":"2026-12-26"},
 "taw9eel:412106":{"n":"Waterwipes 99 9 Water On The Go 10 10 Wipes","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",1.45,5.29]],"d":2,"seen":"2026-12-21"},
 "sultan:304589731":{"n":"Kellogg's Coco Pops Chocos Cereal 330 g","r":"sultan","first":"2026-12-20","h":[["2026-12-20",0.99,1.295],["2026-12-23",1.295,null]],"d":5,"seen":"2026-12-24"},
 "sultan:304896096":{"n":"Ariel Automatic Laundry Detergent Powder Lavender 2 x 2.25 kg","r":"sultan","first":"2026-12-20","h":[["2026-12-20",3.49,5.625],["2026-12-23",5.625,null]],"d":5,"seen":"2026-12-24"},
@@ -10264,5 +10264,6 @@
 "akelny:panzani-chef-farfalle-with-fresh-eggs-400g:sultan":{"n":"Panzani Chef Farfalle With Fresh Eggs 400g · Sultan Center","r":"akelny","first":"2026-12-26","h":[["2026-12-26",1.06,null]],"d":1,"seen":"2026-12-26"},
 "akelny:panzani-chef-farfalle-with-fresh-eggs-400g:monoprix-kw":{"n":"Panzani Chef Farfalle With Fresh Eggs 400g · Monoprix","r":"akelny","first":"2026-12-26","h":[["2026-12-26",1.08,null]],"d":1,"seen":"2026-12-26"},
 "akelny:bonato-organic-free-range-eggs-10-pcs:cityhyper":{"n":"Bonato Organic Medium Free Range Eggs 10Pcs · City Hypermarket","r":"akelny","first":"2026-12-26","h":[["2026-12-26",2.99,null]],"d":1,"seen":"2026-12-26"},
-"akelny:bonato-organic-free-range-eggs-10-pcs:monoprix-kw":{"n":"Bonato Organic Medium Free Range Eggs 10Pcs · Monoprix","r":"akelny","first":"2026-12-26","h":[["2026-12-26",3.2,null]],"d":1,"seen":"2026-12-26"}
+"akelny:bonato-organic-free-range-eggs-10-pcs:monoprix-kw":{"n":"Bonato Organic Medium Free Range Eggs 10Pcs · Monoprix","r":"akelny","first":"2026-12-26","h":[["2026-12-26",3.2,null]],"d":1,"seen":"2026-12-26"},
+"sultan:303708840":{"n":"Biona Organic Almond Butter Crunchy 170 gm","r":"sultan","first":"2026-12-26","h":[["2026-12-26",3.95,null]],"d":1,"seen":"2026-12-26"}
 }

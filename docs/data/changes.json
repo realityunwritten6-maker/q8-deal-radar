@@ -2,13 +2,13 @@
 "date":"2026-12-26",
 "since":"2026-12-25",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
 ],
 "new":[
-"sultan:302308887"
+"sultan:302308887",
+"sultan:303708840"
 ],
 "dropped":[
 "taw9eel:116544",
@@ -26,6 +26,7 @@
 "sultan:305156639",
 "sultan:305156647",
 "sultan:305156655",
+"taw9eel:427264",
 "taw9eel:11883",
 "taw9eel:11849",
 "taw9eel:394823",
@@ -34,9 +35,7 @@
 "expired":[
 {"id":"sultan:100451064","n":"Onion Red India Avg. 3 kg","r":"sultan","last":1.1,"gone":true},
 {"id":"sultan:101901697","n":"Pepsi Diet Cans 30 x 150 ml","r":"sultan","last":2.55,"gone":true},
-{"id":"sultan:302673155","n":"New Zealand Beef Cubes Boneless Avg. 500 g","r":"sultan","last":2.495,"gone":true},
 {"id":"sultan:304060900","n":"Sheba Dome Chicken Tuna Flavor Cat Food 60 g","r":"sultan","last":0.62,"gone":true},
-{"id":"iherb:139414","n":"Nutricost, Whey Protein Isolate, Milk Chocolate , 5 lb (2,268 g)","r":"iherb","last":63.535,"gone":true},
 {"id":"taw9eel:197350","n":"Powerey Heater With Fan 2000W","r":"taw9eel","last":6.9,"gone":true},
 {"id":"taw9eel:60583","n":"Driscoll S Fresh Strawberries 454G","r":"taw9eel","last":3.5,"gone":true},
 {"id":"taw9eel:343459","n":"Waterwipes Sensitive Baby Wipes 16 28 Wipes","r":"taw9eel","last":3.75,"gone":true},
@@ -46,7 +45,6 @@
 {"id":"taw9eel:435658","n":"Portable Butane Gas Stove With Windproof Alloy Burner","r":"taw9eel","last":7.9,"gone":true},
 {"id":"sultan:304962410","n":"7up Mojito Zero Sugar Lemon Mint 30 x 150 mL","r":"sultan","last":2.55,"gone":true},
 {"id":"sultan:100451314","n":"New Zealand Beef Kebab 500 g","r":"sultan","last":3.65,"gone":true},
-{"id":"sultan:100451118","n":"New Zealand Beef Thin Sliced Avg. 500 g","r":"sultan","last":4.99,"gone":true},
 {"id":"sultan:305143002","n":"Lettuce Iceberge Jordan 1 kg","r":"sultan","last":1.395,"gone":true},
 {"id":"taw9eel:76606","n":"Sheba Chicken With Finer Flakes Wet Cat Food 8X85 G","r":"taw9eel","last":4.4,"gone":true},
 {"id":"taw9eel:316876","n":"Purina Fancy Feast Grilled Liver Chicken Gourmet Cat Food 24 X 85 G","r":"taw9eel","last":13.35,"gone":true},
@@ -56,13 +54,8 @@
 {"id":"sultan:300622021","n":"Aquafina Drinking Water 20 x 330 ml","r":"sultan","last":0.8,"gone":true},
 {"id":"taw9eel:373051","n":"Fresh Kuwaiti Jassem Green Figs 700G Approx","r":"taw9eel","last":1.55,"gone":true},
 {"id":"taw9eel:88941","n":"Fine Classic Facial Tissues 2 Ply 200 Sheets 5 Boxes 88943","r":"taw9eel","last":1.39,"gone":true},
-{"id":"iherb:71629","n":"California Gold Nutrition, Antarctic Krill Oil, Omega-3 Phospholipids Complex with EPA, DHA, and Astaxanthin, Natural Strawberry and Lemon, 500 mg, 30 Fish Gelatin Softgels","r":"iherb","last":2.103,"gone":true},
 {"id":"sultan:101409418","n":"Pepsi Cola Soft Drinks 30 x 250ml","r":"sultan","last":2.65,"gone":true},
-{"id":"taw9eel:375163","n":"Moj Bottled Water 20 X 200Ml 10 Box","r":"taw9eel","last":4.99,"gone":true},
-{"id":"iherb:159043","n":"Vitacost, Berberine HCl, 500 mg, 50 Capsules","r":"iherb","last":2.581,"gone":true},
-{"id":"iherb:148316","n":"Mild By Nature, Sierra Bees™, Organic Lip Balms, Mint Burst, 4 Pack, 0.15 oz (4.25 g) Each","r":"iherb","last":0.752,"gone":true},
-{"id":"iherb:72316","n":"California Gold Nutrition, Sport, L-Citrulline, Kyowa Hakko, 500 mg, 60 Veggie Capsules","r":"iherb","last":1.803,"gone":true},
-{"id":"iherb:139727","n":"California Gold Nutrition, Akkermansia 30B, 30 Veggie Capsules (150 mg per Capsule)","r":"iherb","last":4.566,"gone":true}
+{"id":"taw9eel:375163","n":"Moj Bottled Water 20 X 200Ml 10 Box","r":"taw9eel","last":4.99,"gone":true}
 ],
-"unchanged":761
+"unchanged":619
 }

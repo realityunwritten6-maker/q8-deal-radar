@@ -2,7 +2,6 @@
 "date":"2026-12-27",
 "since":"2026-12-26",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -11,9 +10,16 @@
 "sultan:100537200",
 "sultan:300310318",
 "sultan:304925686",
+"taw9eel:311500",
+"taw9eel:349968",
+"taw9eel:427333",
 "taw9eel:456373",
 "taw9eel:453541",
+"taw9eel:234253",
+"taw9eel:188983",
 "taw9eel:384579",
+"taw9eel:439487",
+"taw9eel:432775",
 "taw9eel:356934",
 "taw9eel:454217",
 "taw9eel:69484"
@@ -33,25 +39,21 @@
 {"id":"sultan:302974661","n":"Sanita Bambi Jumbo Pack Diapers Size 3 Medium (5-9 Kg) 70 Diapers","r":"sultan","last":3.99,"gone":true},
 {"id":"sultan:301841410","n":"Simply Organic Daily Grind Black Peppercorn 75 gm","r":"sultan","last":3.2,"gone":true},
 {"id":"sultan:303920699","n":"Seara Perfect Cuts Tender Chicken Breast 900 g","r":"sultan","last":0.99,"gone":true},
-{"id":"iherb:158813","n":"Vitacost, Everyday Essentials, Omega-3 Fish Oil, Natural Lemon, 1,000 mg, 150 Softgels","r":"iherb","u":"https://kw.iherb.com/pr/vitacost-everyday-essentials-omega-3-fish-oil-natural-lemon-1-000-mg-150-softgels/158813","i":"https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/vcb/vcb01642/m/11.jpg","k":"supplements","b":"Vitacost","c":"Supplements","last":2.158,"gone":true},
 {"id":"taw9eel:447906","n":"Adjustable Toilet Training Seat With Non Slip Steps Dark Grey By Dolu 447906","r":"taw9eel","last":7.9,"gone":true},
 {"id":"taw9eel:435964","n":"Fairy Lavender Oil Floor Cleaning Towel 50 Pieces Parex Floor Clip Mop","r":"taw9eel","last":5.99,"gone":true},
 {"id":"taw9eel:448434","n":"Al Asryah Frozen Kuwaiti Chicken 1Kg","na":"العصرية دجاج كويتي مجمد 1 كجم","r":"taw9eel","u":"https://www.taw9eel.com/al-asryah-frozen-kuwaiti-chicken-1kg.html","k":"protein_food","b":"AL","c":"Meat & poultry","last":1.44,"gone":true},
 {"id":"sporter:152529","n":"Sporter - Melatonin Advanced Formula 5mg - 90 Vegan Capsule","r":"sporter","u":"https://www.sporter.com/en-kw/sporter-melatonin-5mg-68332/","i":"https://www.sporter.com/media/catalog/product/f/r/front_melatonine_1.jpg","k":"supplements","b":"Sporter","c":"Supplements","last":3.78,"gone":false},
 {"id":"sultan:303587540","n":"Alyoum Chicken Thigh Fillet 450 g","r":"sultan","last":2.11,"gone":true},
-{"id":"iherb:137778","n":"California Gold Nutrition, NMN Complex with trans-Resveratrol, Quercetin Phytosome Complex, Apigenin, and Luteolin, 60 Veggie Capsules","r":"iherb","last":6.1,"gone":true},
 {"id":"taw9eel:454703","n":"Rain Coat Heavy Duty Yellow Color 454703","r":"taw9eel","last":3.5,"gone":true},
 {"id":"sultan:302654421","n":"Gala Apple Poland 1 kg","r":"sultan","last":1.11,"gone":true},
 {"id":"sultan:304280857","n":"Al Mutaheda Fresh Eggs 30 pcs","r":"sultan","last":1.49,"gone":true},
 {"id":"sultan:302168677","n":"Aqua Gulf Drinking Water 15.12 L","r":"sultan","last":0.75,"gone":true},
-{"id":"sultan:303874021","n":"Aquafina Bottled Drinking Water 12 x 330 ml","r":"sultan","last":0.29,"gone":true},
 {"id":"taw9eel:384593","n":"Pampers Baby Ultimate Comfort Taped Diapers 100 Diapers Size 4 9 14 Kg 5","r":"taw9eel","last":7.05,"gone":true},
 {"id":"taw9eel:426240","n":"Freshly Foods Frozen Non Spicy Chicken Musahab 1 Kg 1","r":"taw9eel","last":0.99,"gone":true},
-{"id":"sultan:100513017","n":"Sherry Whole Fish Kuwait 1 kg","r":"sultan","u":"https://www.sultan-center.com/product/sherry-whole-fish-kuwait-1-kg","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100513017_1_2.jpg","k":"protein_food","c":"Meat, Poultry & Seafood 🥩","last":3.35,"gone":true},
 {"id":"sultan:100464214","n":"Khazan Beef Meatballs 1 kg","r":"sultan","last":2.365,"gone":true},
 {"id":"taw9eel:369052","n":"Yasmin Farms Kuwaiti Areesh Cheese With Thyme 4","r":"taw9eel","last":0.4,"gone":true},
 {"id":"taw9eel:310870","n":"Moroccan Low Salt Black Olives","r":"taw9eel","last":0.4,"gone":true},
 {"id":"sultan:302671088","n":"Topar Fish Egypt 1 kg","r":"sultan","last":1.69,"gone":true}
 ],
-"unchanged":763
+"unchanged":607
 }

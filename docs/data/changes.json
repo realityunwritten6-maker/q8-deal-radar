@@ -7,19 +7,24 @@
 "sultan",
 "taw9eel"
 ],
-"new":[],
-"dropped":[],
-"raised":[],
+"new":[
+"taw9eel:356934"
+],
+"dropped":[
+"sultan:100450890",
+"sultan:100456564"
+],
+"raised":[
+"sultan:100470520"
+],
 "expired":[
 {"id":"sultan:303115585","n":"Sultan Fresh Chicken Leg Quarter 500 g","r":"sultan","last":0.55,"gone":true},
-{"id":"sultan:302451069","n":"Joseph Hiller Red English Cheese Block 250 g","r":"sultan","last":0.95,"gone":true},
 {"id":"sultan:302974661","n":"Sanita Bambi Jumbo Pack Diapers Size 3 Medium (5-9 Kg) 70 Diapers","r":"sultan","last":3.99,"gone":true},
 {"id":"sultan:301841410","n":"Simply Organic Daily Grind Black Peppercorn 75 gm","r":"sultan","last":3.2,"gone":true},
 {"id":"sultan:303920699","n":"Seara Perfect Cuts Tender Chicken Breast 900 g","r":"sultan","last":0.99,"gone":true},
 {"id":"sultan:100461152","n":"Americana Jumbo Beef Burgers 1 kg","r":"sultan","last":2.035,"gone":true},
 {"id":"iherb:158813","n":"Vitacost, Everyday Essentials, Omega-3 Fish Oil, Natural Lemon, 1,000 mg, 150 Softgels","r":"iherb","u":"https://kw.iherb.com/pr/vitacost-everyday-essentials-omega-3-fish-oil-natural-lemon-1-000-mg-150-softgels/158813","i":"https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/vcb/vcb01642/m/11.jpg","k":"supplements","b":"Vitacost","c":"Supplements","last":2.158,"gone":true},
 {"id":"taw9eel:197351","n":"Powerey 3 Element Halogen Oscillating Heater 1200W","r":"taw9eel","last":7.5,"gone":true},
-{"id":"taw9eel:96231","n":"Fresh Turkish Chestnuts 900G 1Kg Approx","r":"taw9eel","last":4.25,"gone":true},
 {"id":"taw9eel:447906","n":"Adjustable Toilet Training Seat With Non Slip Steps Dark Grey By Dolu 447906","r":"taw9eel","last":7.9,"gone":true},
 {"id":"taw9eel:435964","n":"Fairy Lavender Oil Floor Cleaning Towel 50 Pieces Parex Floor Clip Mop","r":"taw9eel","last":5.99,"gone":true},
 {"id":"taw9eel:448434","n":"Al Asryah Frozen Kuwaiti Chicken 1Kg","na":"العصرية دجاج كويتي مجمد 1 كجم","r":"taw9eel","u":"https://www.taw9eel.com/al-asryah-frozen-kuwaiti-chicken-1kg.html","k":"protein_food","b":"AL","c":"Meat & poultry","last":1.44,"gone":true},
@@ -42,5 +47,5 @@
 {"id":"sultan:302671088","n":"Topar Fish Egypt 1 kg","r":"sultan","last":1.69,"gone":true},
 {"id":"taw9eel:202682","n":"Khazan Sliced Turkey Breast Italian Herbs 200 G 1","na":"خزان شرائح الديك الرومي المدخن مع الأعشاب الإيطالية 200 جم","r":"taw9eel","u":"https://www.taw9eel.com/khazan-sliced-turkey-breast-italian-herbs-200-g-1.html","k":"protein_food","b":"Khazan","c":"Groceries","last":1.62,"gone":true}
 ],
-"unchanged":774
+"unchanged":768
 }

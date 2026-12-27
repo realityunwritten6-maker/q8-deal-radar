@@ -77,7 +77,7 @@
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 7.250 KD · 0.453 KD/L
+- [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 6.400 KD · 0.400 KD/L
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6.html) · taw9eel · 5.500 KD · 0.458 KD/kg
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 - [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
@@ -125,18 +125,18 @@
 ## Sources / المصادر
 
 - iherb: ok (139)
+- taw9eel: ok (258)
 - sporter: ok (268)
-- taw9eel: ok (255)
-- sultan: ok (264)
-- best: ok (942)
-- xcite: ok (4026)
+- sultan: ok (266)
+- best: ok (945)
+- xcite: ok (4027)
 - blink: ok (10000)
-- akelny: ok (317)
+- akelny: ok (318)
 - sss: ok (1153)
 - manual: ok (0)
 - flyers: ok (57)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (57)
-- nbk: error (0) · PermissionError: robots.txt disallows https://www.nbk.com/kuwait/nbk-rewards/dining/casual-dining.html
+- nbk: ok (6)
 - kfh: ok (11)

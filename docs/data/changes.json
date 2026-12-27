@@ -2,6 +2,7 @@
 "date":"2026-12-27",
 "since":"2026-12-26",
 "observed":[
+"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -10,6 +11,9 @@
 "sultan:100537200",
 "sultan:300310318",
 "sultan:304925686",
+"sultan:304071684",
+"iherb:148315",
+"taw9eel:426239",
 "taw9eel:311500",
 "taw9eel:349968",
 "taw9eel:427333",
@@ -27,8 +31,11 @@
 "dropped":[
 "sultan:100450890",
 "sultan:100456564",
-"taw9eel:43394",
+"sultan:100416666",
+"taw9eel:391318",
 "taw9eel:146696",
+"taw9eel:439506",
+"taw9eel:432771",
 "taw9eel:429915",
 "taw9eel:429966"
 ],
@@ -39,6 +46,7 @@
 {"id":"sultan:302974661","n":"Sanita Bambi Jumbo Pack Diapers Size 3 Medium (5-9 Kg) 70 Diapers","r":"sultan","last":3.99,"gone":true},
 {"id":"sultan:301841410","n":"Simply Organic Daily Grind Black Peppercorn 75 gm","r":"sultan","last":3.2,"gone":true},
 {"id":"sultan:303920699","n":"Seara Perfect Cuts Tender Chicken Breast 900 g","r":"sultan","last":0.99,"gone":true},
+{"id":"iherb:158813","n":"Vitacost, Everyday Essentials, Omega-3 Fish Oil, Natural Lemon, 1,000 mg, 150 Softgels","r":"iherb","last":2.158,"gone":true},
 {"id":"taw9eel:447906","n":"Adjustable Toilet Training Seat With Non Slip Steps Dark Grey By Dolu 447906","r":"taw9eel","last":7.9,"gone":true},
 {"id":"taw9eel:435964","n":"Fairy Lavender Oil Floor Cleaning Towel 50 Pieces Parex Floor Clip Mop","r":"taw9eel","last":5.99,"gone":true},
 {"id":"taw9eel:448434","n":"Al Asryah Frozen Kuwaiti Chicken 1Kg","na":"العصرية دجاج كويتي مجمد 1 كجم","r":"taw9eel","u":"https://www.taw9eel.com/al-asryah-frozen-kuwaiti-chicken-1kg.html","k":"protein_food","b":"AL","c":"Meat & poultry","last":1.44,"gone":true},
@@ -52,8 +60,7 @@
 {"id":"taw9eel:426240","n":"Freshly Foods Frozen Non Spicy Chicken Musahab 1 Kg 1","r":"taw9eel","last":0.99,"gone":true},
 {"id":"sultan:100464214","n":"Khazan Beef Meatballs 1 kg","r":"sultan","last":2.365,"gone":true},
 {"id":"taw9eel:369052","n":"Yasmin Farms Kuwaiti Areesh Cheese With Thyme 4","r":"taw9eel","last":0.4,"gone":true},
-{"id":"taw9eel:310870","n":"Moroccan Low Salt Black Olives","r":"taw9eel","last":0.4,"gone":true},
-{"id":"sultan:302671088","n":"Topar Fish Egypt 1 kg","r":"sultan","last":1.69,"gone":true}
+{"id":"taw9eel:310870","n":"Moroccan Low Salt Black Olives","r":"taw9eel","last":0.4,"gone":true}
 ],
-"unchanged":607
+"unchanged":740
 }

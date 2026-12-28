@@ -44,11 +44,11 @@
 
 ### Chicken breast / صدور دجاج
 
+- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 0.990 KD · 1.100 KD/kg
 - [Seara Tender Chicken Breast 1.8 kg](https://www.sultan-center.com/product/seara-tender-chicken-breast-18-kg) · sultan · 1.990 KD · 1.106 KD/kg
 - [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.150 KD · 1.150 KD/kg
 - [فيليه صدور دجاج مجمدة بدون جلد 2 كجم](https://www.taw9eel.com/فيليه-صدور-دجاج-مجمدة-بدون-جلد-2-كجم.html) · taw9eel · 2.990 KD · 1.495 KD/kg
 - [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
-- [Americana Chicken Fillet Value Pack 2 x 750 gm](https://www.sultan-center.com/product/americana-chicken-fillet-value-pack-2-x-750-gm-304834047) · sultan · 2.690 KD · 1.793 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -82,6 +82,21 @@
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 - [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
+## 📰 New flyers / عروض جديدة (57)
+
+- [Nesto – Nesto – Year End Mega 2 Days Deals (28 – 29 December 2026)](https://ads21.net/kw/nesto/year-end-mega-2-days-deals/) until 2026-12-29
+- [Nesto – Nesto – SUNDAY & MONDAY DEALS (27 – 28 December 2026)](https://ads21.net/kw/nesto/sunday-monday-deals/) until 2026-12-28
+- [Nesto – Nesto – 2 DAYS FRESH MARKET (27 – 28 December 2026)](https://ads21.net/kw/nesto/2-days-fresh-market-2/) until 2026-12-28
+- [Nesto – Nesto – Roastery Fest (26 – 28 December 2026)](https://ads21.net/kw/nesto/roastery-fest/) until 2026-12-28
+- [123 Supermarket – 123 Supermarket – MERRY CHRISTMAS (24 – 29 December 2026)](https://ads21.net/kw/123-supermarket/merry-christmas/) until 2026-12-29
+- [Metro Hypermarket – Metro Hypermarket – SEASON'S GREETINGS WITH FABULOUS OFFERS (24 – 30 D](https://ads21.net/kw/metro-hypermarket/season-s-greetings-with-fabulous-offers/) until 2026-12-30
+- [The Sultan Center – The Sultan Center – End OF Year Savings (24 – 30 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-2/) until 2026-12-30
+- [Costo Supermarket – Costo Supermarket – DIGITAL FESTIVAL (23 – 29 December 2026)](https://ads21.net/kw/costo-supermarket/digital-festival/) until 2026-12-29
+- [Mango Hyper – Mango Hyper – MERRY CHRISTMAS FESTIVAL DEALS (23 – 29 December 2026)](https://ads21.net/kw/mango-hyper/merry-christmas-festival-deals/) until 2026-12-29
+- [The Sultan Center – The Sultan Center – End of year savings (23 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-1/) until 2026-12-29
+- [Nesto – Nesto – CHRISTMAS SPECIAL (23 – 28 December 2026)](https://ads21.net/kw/nesto/christmas-special/) until 2026-12-28
+- [Nesto – Nesto – Merry Christmas Deals - Hawally Block 03 (23 – 28 December 202](https://ads21.net/kw/nesto/merry-christmas-deals-hawally-block-03/) until 2026-12-28
+
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
 - St. Regis Hotel: 10% Selected Restaurants (BURGAN, until 2026-12-31)
@@ -110,17 +125,16 @@
 ## Sources / المصادر
 
 - iherb: ok (139)
-- taw9eel: ok (256)
+- taw9eel: ok (263)
 - sporter: ok (268)
-- sultan: ok (262)
-- best: ok (947)
-- xcite: ok (4032)
+- sultan: ok (263)
+- best: ok (941)
+- xcite: ok (4033)
 - blink: ok (10000)
-- sss: ok (1152)
-- akelny: ok (318)
+- akelny: ok (319)
+- sss: ok (1153)
 - manual: ok (0)
-- flyers: empty (0)
-- ads21: error (0) · HTTPError: HTTP Error 403: Forbidden
+- flyers: ok (57)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (57)

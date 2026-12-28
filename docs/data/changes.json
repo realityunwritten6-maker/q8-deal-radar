@@ -11,10 +11,15 @@
 "taw9eel:310782",
 "taw9eel:291027",
 "taw9eel:431657",
-"taw9eel:455142"
+"taw9eel:455142",
+"taw9eel:450012",
+"taw9eel:450015"
 ],
 "dropped":[],
 "raised":[
+"sultan:100395318",
+"sultan:305143002",
+"taw9eel:43394",
 "taw9eel:110319"
 ],
 "expired":[
@@ -43,14 +48,10 @@
 {"id":"taw9eel:439481","n":"Taw9Eel Essentials Premium Maxi Size Roll 22 Cm X 330 M 1Kg 1","r":"taw9eel","last":0.99,"gone":true},
 {"id":"taw9eel:205354","n":"O Nly Hand Towels 2 Ply 100 Sheets 4 1 Free","r":"taw9eel","last":0.85,"gone":true},
 {"id":"taw9eel:110744","n":"Almarai Full Fat Laban 6 X 180Ml","r":"taw9eel","last":0.95,"gone":true},
-{"id":"taw9eel:9004","n":"Almarai Full Fat Long Life Milk 4 X 1L","r":"taw9eel","last":1.49,"gone":true},
 {"id":"taw9eel:12951","n":"Kdd Long Life Full Cream Milk 6 X 125 Ml","r":"taw9eel","last":0.6,"gone":true},
 {"id":"taw9eel:450348","n":"Camping Folding Chair With Drink Holder","r":"taw9eel","last":3.3,"gone":true},
 {"id":"sporter:151843","n":"Sporter - Moringa 20.000mg Extract Equivalent -90 capsules","r":"sporter","u":"https://www.sporter.com/en-kw/sporter-moringa-67289/","i":"https://www.sporter.com/media/catalog/product/f/r/front_moringa.jpg","k":"supplements","b":"Sporter","c":"Supplements","last":6.4,"gone":false},
-{"id":"sultan:300371508","n":"Sultan Fresh Chicken Whole Chicken Tray Avg. 700-800 g","r":"sultan","last":0.95,"gone":true},
 {"id":"sultan:100451314","n":"New Zealand Beef Kebab 500 g","r":"sultan","last":3.65,"gone":true},
-{"id":"sultan:100451118","n":"New Zealand Beef Thin Sliced Avg. 500 g","r":"sultan","last":4.99,"gone":true},
-{"id":"taw9eel:454492","n":"Felin Lavender Scented Cat Litter 4 5L","r":"taw9eel","last":4.45,"gone":true},
 {"id":"taw9eel:255721","n":"Clorox Citrus Blend Disinfecting Wipes 35 Wipes Fresh Scent Disinfecting Wipes 35 Wipes 6","r":"taw9eel","last":1.5,"gone":true},
 {"id":"sultan:304806353","n":"Pampers Ultimate Comfort Size 6 (13+ kg) 60 Diapers","r":"sultan","last":6.99,"gone":true},
 {"id":"taw9eel:368850","n":"Lattafa Asad Bourbon Edp For Him 100 Ml","r":"taw9eel","last":4.7,"gone":true},
@@ -63,7 +64,6 @@
 {"id":"sultan:302906941","n":"Aqua Gulf Low Sodium Drinking Water 12 x 500ml","r":"sultan","last":0.36,"gone":true},
 {"id":"taw9eel:427264","n":"Waterwipes 99 9 Water On The Go 30 10 Wipes","r":"taw9eel","last":12.19,"gone":true},
 {"id":"taw9eel:412106","n":"Waterwipes 99 9 Water On The Go 10 10 Wipes","r":"taw9eel","last":1.45,"gone":true},
-{"id":"sultan:304988020","n":"Lindt Lindor Trio Assorted Chocolate Flow Pack 37 g","r":"sultan","last":0.685,"gone":true},
 {"id":"taw9eel:440847","n":"Lay S Pizza Hut Margherita Potato Chips 150G 440847","r":"taw9eel","last":1.55,"gone":true},
 {"id":"taw9eel:439507","n":"Fairy Lotus Flower Surface Cleaning Wipes 100 Pcs","r":"taw9eel","last":2.25,"gone":true},
 {"id":"sultan:305161201","n":"Prolife Tartar Sauce Pro Puffs 50 g","r":"sultan","last":0.99,"gone":true},
@@ -82,16 +82,14 @@
 {"id":"taw9eel:451122","n":"Lenovo Loq Essential 15Irx11 Gaming Laptop","r":"taw9eel","last":489.9,"gone":true},
 {"id":"taw9eel:451125","n":"Asus Rog Strix G815Jmr S9152Us Gaming Laptop","r":"taw9eel","last":669.9,"gone":true},
 {"id":"taw9eel:451126","n":"Asus Rog Strix G615Lp S5115 Gaming Laptop","r":"taw9eel","last":739.9,"gone":true},
-{"id":"taw9eel:379684","n":"Symphony Portable Air Cooler Yellow","r":"taw9eel","last":5.9,"gone":true},
 {"id":"taw9eel:173003","n":"Symphony 145W 12L Air Cooler Black White 1","r":"taw9eel","last":39.0,"gone":true},
 {"id":"sultan:305138078","n":"Murouj Premium Cake Rusk 300 g","r":"sultan","last":0.89,"gone":true},
 {"id":"iherb:69436","n":"California Gold Nutrition, Glucosamine, Chondroitin, MSM Plus Hyaluronic Acid, 120 Veggie Caps","r":"iherb","last":4.481,"gone":true},
-{"id":"taw9eel:202682","n":"Khazan Sliced Turkey Breast Italian Herbs 200 G 1","r":"taw9eel","last":1.62,"gone":true},
 {"id":"taw9eel:424731","n":"Gamax 3 Sided Rgb Carbon Fiber Gaming Table 120 60 74Cm With Mousepad","r":"taw9eel","last":29.9,"gone":true},
 {"id":"taw9eel:311500","n":"Bibi Low Fat Beef Mortadella With Olives","na":"بيبي مرتديلا بقري بالزيتون قليل الدسم","r":"taw9eel","u":"https://www.taw9eel.com/bibi-low-fat-beef-mortadella-with-olives.html","k":"protein_food","b":"Bibi","c":"Groceries","last":0.3,"gone":true},
 {"id":"taw9eel:349968","n":"Jordanian Green Olives With Zaatar 5 349968","na":"زيتون أخضر أردني مع زعتر","r":"taw9eel","u":"https://www.taw9eel.com/jordanian-green-olives-with-zaatar-5-349968.html","k":"groceries","b":"Jordanian","c":"Groceries","last":0.8,"gone":true},
 {"id":"sultan:304071684","n":"Heinz Spaghetti Extra Cheesy Pasta Sauce 300 g","r":"sultan","u":"https://www.sultan-center.com/product/heinz-spaghetti-extra-cheesy-pasta-sauce-300-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/304071684.jpg","k":"groceries","b":"Heinz","c":"Imported ✈️","last":0.65,"gone":true},
 {"id":"taw9eel:426239","n":"فريشلي فودز دجاج مسحب حار مجمد 1 كجم","na":"فريشلي فودز - دجاج مسحب حار مجمد 1 كجم","r":"taw9eel","u":"https://www.taw9eel.com/فريشلي-فودز-دجاج-مسحب-حار-مجمد-1-كجم.html","k":"protein_food","c":"Groceries","last":0.99,"gone":true}
 ],
-"unchanged":764
+"unchanged":761
 }

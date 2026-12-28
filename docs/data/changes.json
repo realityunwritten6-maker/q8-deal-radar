@@ -2,7 +2,6 @@
 "date":"2026-12-28",
 "since":"2026-12-27",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -11,7 +10,6 @@
 "taw9eel:450311",
 "taw9eel:310782",
 "taw9eel:291027",
-"taw9eel:431657",
 "taw9eel:455142",
 "taw9eel:387063",
 "taw9eel:451731",
@@ -20,14 +18,22 @@
 "taw9eel:411421",
 "taw9eel:436077",
 "taw9eel:408454",
+"taw9eel:211698",
 "taw9eel:447040",
+"taw9eel:453366",
+"taw9eel:413013",
+"taw9eel:412989",
 "taw9eel:450012",
 "taw9eel:450015"
 ],
 "dropped":[],
 "raised":[
 "sultan:100395318",
-"sultan:305143002",
+"taw9eel:43394",
+"taw9eel:433114",
+"taw9eel:433108",
+"taw9eel:433109",
+"taw9eel:433100",
 "taw9eel:110319",
 "taw9eel:255721"
 ],
@@ -35,12 +41,8 @@
 {"id":"sultan:303373390","n":"Alyoum Chicken Breast Fillet 900 g","r":"sultan","last":4.18,"gone":true},
 {"id":"sultan:304756721","n":"Tanmiah Taste Secrets Tender Chicken Breast Shish Tawouk Tray 400 g","r":"sultan","last":2.1,"gone":true},
 {"id":"sultan:303115577","n":"Sultan Fresh Chicken Fillet 400 g","r":"sultan","last":2.38,"gone":true},
-{"id":"iherb:89783","n":"artnaturals, Vitamin C Serum, 0.33 fl oz (10 ml)","r":"iherb","last":0.77,"gone":true},
-{"id":"iherb:131943","n":"Nutricost, Whey Protein Concentrate, Chocolate PB, 5 lb (2,268 g)","r":"iherb","last":59.753,"gone":true},
-{"id":"taw9eel:391318","n":"ديتول سائل مطهر ومضاد للبكتيريا 2 1 لتر","na":"ديتول - سائل مطهر ومضاد للبكتيريا 2 × 1 لتر","r":"taw9eel","u":"https://www.taw9eel.com/ديتول-سائل-مطهر-ومضاد-للبكتيريا-2-1-لتر.html","k":"groceries","c":"Groceries","last":2.79,"gone":true},
 {"id":"taw9eel:116544","n":"Fresh Ecuadorian Chiquita Bananas 900G 1Kg Approx","r":"taw9eel","last":0.65,"gone":true},
 {"id":"taw9eel:96231","n":"كستناء تركيّة طازجة 900 جم 1 كجم تقريباً","na":"كستناء تركيّة طازجة 900 جم - 1 كجم تقريباً","r":"taw9eel","u":"https://www.taw9eel.com/كستناء-تركيّة-طازجة-900-جم-1-كجم-تقريباً.html","k":"groceries","c":"Groceries","last":4.25,"gone":true},
-{"id":"taw9eel:60583","n":"Driscoll S Fresh Strawberries 454G","r":"taw9eel","last":3.5,"gone":true},
 {"id":"taw9eel:164164","n":"Afia Pure Sunflower Cooking Oil 2 X 1 5 L","r":"taw9eel","last":2.49,"gone":true},
 {"id":"taw9eel:282885","n":"Kellogg S Frosties Cereal 330G","r":"taw9eel","last":1.59,"gone":true},
 {"id":"taw9eel:432779","n":"Fairy Lily Flower Floor Cleaning Towel 50 Pieces","r":"taw9eel","last":2.5,"gone":true},
@@ -63,11 +65,9 @@
 {"id":"taw9eel:412106","n":"Waterwipes 99 9 Water On The Go 10 10 Wipes","r":"taw9eel","last":1.45,"gone":true},
 {"id":"taw9eel:440847","n":"Lay S Pizza Hut Margherita Potato Chips 150G 440847","r":"taw9eel","last":1.55,"gone":true},
 {"id":"taw9eel:439507","n":"Fairy Lotus Flower Surface Cleaning Wipes 100 Pcs","r":"taw9eel","last":2.25,"gone":true},
-{"id":"sultan:305161201","n":"Prolife Tartar Sauce Pro Puffs 50 g","r":"sultan","last":0.99,"gone":true},
 {"id":"taw9eel:167672","n":"ويلا كوليستون طبيعية بلاك 2 0 1 1 مجانا","na":"ويلا - كوليستون طبيعية بلاك 2/0 – 1 + 1 مجانا","r":"taw9eel","u":"https://www.taw9eel.com/ويلا-كوليستون-طبيعية-بلاك-2-0-1-1-مجانا.html","k":"groceries","c":"Groceries","last":1.61,"gone":true},
 {"id":"taw9eel:447154","n":"Celebrations Assorted Mini Chocolates Tub 340G","r":"taw9eel","last":2.85,"gone":true},
 {"id":"taw9eel:433407","n":"Galaxy Jewels Assorted Chocolate 300G","r":"taw9eel","last":3.39,"gone":true},
-{"id":"iherb:135373","n":"Forest Leaf, Liposomal Vitamin C, 120 Vegetable Capsules","r":"iherb","last":4.582,"gone":true},
 {"id":"taw9eel:227290","n":"Egyptian Cottage Cheese","r":"taw9eel","last":0.2,"gone":true},
 {"id":"taw9eel:455886","n":"Cartier Declaration Edt 100Ml G 2 Pcs Set","r":"taw9eel","last":30.0,"gone":true},
 {"id":"taw9eel:436768","n":"Lenovo Thinkpad T14 16Gb Ram 512Gb Ssd Laptop 1","r":"taw9eel","last":504.9,"gone":true},
@@ -78,12 +78,10 @@
 {"id":"taw9eel:451125","n":"Asus Rog Strix G815Jmr S9152Us Gaming Laptop","r":"taw9eel","last":669.9,"gone":true},
 {"id":"taw9eel:451126","n":"Asus Rog Strix G615Lp S5115 Gaming Laptop","r":"taw9eel","last":739.9,"gone":true},
 {"id":"taw9eel:173003","n":"Symphony 145W 12L Air Cooler Black White 1","r":"taw9eel","last":39.0,"gone":true},
-{"id":"sultan:305138078","n":"Murouj Premium Cake Rusk 300 g","r":"sultan","last":0.89,"gone":true},
-{"id":"iherb:69436","n":"California Gold Nutrition, Glucosamine, Chondroitin, MSM Plus Hyaluronic Acid, 120 Veggie Caps","r":"iherb","last":4.481,"gone":true},
 {"id":"taw9eel:424731","n":"Gamax 3 Sided Rgb Carbon Fiber Gaming Table 120 60 74Cm With Mousepad","r":"taw9eel","last":29.9,"gone":true},
 {"id":"taw9eel:311500","n":"Bibi Low Fat Beef Mortadella With Olives","na":"بيبي مرتديلا بقري بالزيتون قليل الدسم","r":"taw9eel","u":"https://www.taw9eel.com/bibi-low-fat-beef-mortadella-with-olives.html","k":"protein_food","b":"Bibi","c":"Groceries","last":0.3,"gone":true},
 {"id":"taw9eel:349968","n":"Jordanian Green Olives With Zaatar 5 349968","na":"زيتون أخضر أردني مع زعتر","r":"taw9eel","u":"https://www.taw9eel.com/jordanian-green-olives-with-zaatar-5-349968.html","k":"groceries","b":"Jordanian","c":"Groceries","last":0.8,"gone":true},
 {"id":"taw9eel:426239","n":"فريشلي فودز دجاج مسحب حار مجمد 1 كجم","na":"فريشلي فودز - دجاج مسحب حار مجمد 1 كجم","r":"taw9eel","u":"https://www.taw9eel.com/فريشلي-فودز-دجاج-مسحب-حار-مجمد-1-كجم.html","k":"protein_food","c":"Groceries","last":0.99,"gone":true}
 ],
-"unchanged":758
+"unchanged":616
 }

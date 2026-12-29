@@ -125,11 +125,11 @@
 ## Sources / المصادر
 
 - iherb: ok (141)
-- taw9eel: ok (255)
+- taw9eel: ok (263)
 - sporter: ok (268)
-- sultan: ok (266)
-- best: ok (942)
-- xcite: ok (4037)
+- sultan: ok (268)
+- best: ok (941)
+- xcite: ok (4036)
 - blink: ok (10000)
 - akelny: ok (319)
 - sss: ok (1154)

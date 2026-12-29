@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-28
+# Q8 Deal Radar · 2026-12-29
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -6,37 +6,37 @@
 
 ## ✅ Best genuine deals / أفضل العروض الحقيقية
 
+- [Miko 3 AI-Powered STEM Learning & Educational Robot - Red](https://www.xcite.com/miko-3-ai-powered-stem-learning-educational-robot-red/p) · xcite · **28.100 KD** · 71.9% below its 30-day typical 99.900 KD · lowest since tracking began · confidence low
+- [PanzerGlass Screen Protector for iPad Pro 11", 2831 – Clear](https://www.xcite.com/panzer-screen-protector-for-ipad-pro-11-2831-clear/p) · xcite · **4.500 KD** · 64.0% below its 30-day typical 12.500 KD · lowest since tracking began · confidence low
 - [PDP Victrix Gambit Prime Wired Tournament Controller for Xbox Series X|S & PC- Grey](https://best.com.kw/All-Categories/PDP-Victrix-Gambit-Prime-Wired-Tournament-Controller-for-Xbox-Series-X%7CS-%26-PC--Grey/p/049-006-GY) · best · **10.900 KD** · 63.5% below its 30-day typical 29.900 KD · lowest since tracking began · confidence low
 - [Beurer GS 10 Digital Glass Scale, Maximum Weight 180 kg, LCD Display, GS10WHT - Silver](https://www.xcite.com/beurer-digital-glass-scale-maximum-weight-180-kg-lcd-display-gs10wht-white/p) · xcite · **4.900 KD** · 59.2% below its 30-day typical 12.000 KD · lowest since tracking began · confidence low
+- [Philips 5000 series BHD510/03 Hair Dryer](https://www.xcite.com/philips-hair-dryer-5000-series-bhd510-03/p) · xcite · **14.900 KD** · 58.5% below its 30-day typical 35.900 KD · lowest since tracking began · confidence low
+- [Philips Easy Key DDL610 Smart Door Lock, Bluetooth,  waterproof, DDL610-5HBS- Black](https://www.xcite.com/philips-easy-key-ddl610-smart-door-lock-bluetooth-waterproof-ddl610-5hbs-black/p) · xcite · **108.400 KD** · 50.5% below its 30-day typical 219.000 KD · lowest since tracking began · confidence low
 - [Allocacoc USB Cube Extended PD GaN 65W Charger, DH1257GY/UKPD65 - Grey](https://www.xcite.com/allocacoc-usb-cube-extended-pd-gan-65w-charger-dh1257gy-ukpd65-grey/p) · xcite · **5.500 KD** · 49.5% below its 30-day typical 10.900 KD · lowest since tracking began · confidence low
 - [Allocacoc USB Cube Original PD GaN 65W, DH1250GY/UKPD65 - Grey](https://www.xcite.com/allocacoc-usb-cube-original-pd-gan-65w-dh1250gy-ukpd65-grey/p) · xcite · **4.500 KD** · 49.4% below its 30-day typical 8.900 KD · lowest since tracking began · confidence low
-- [Philips 5000 Series CX5535/11 Tower Fan](https://www.xcite.com/philips-5000-series-40w-tower-fan-105cm-cx5535-11-black/p) · xcite · **25.900 KD** · 48.1% below its 30-day typical 49.900 KD · lowest since tracking began · confidence low
+- [Oji FaceLock Connect Wi-Fi Smart Lock – 7WFPV](https://www.xcite.com/oji-facelock-connect-wi-fi-smart-lock-7wfpv/p) · xcite · **167.400 KD** · 49.1% below its 30-day typical 329.000 KD · lowest since tracking began · confidence low
+- [Philips Easy Key DDL801 Smart Door Lock, waterproof, DDL801-5HBS- Galaxy Grey](https://www.xcite.com/philips-easy-key-ddl801-smart-door-lock-ddl801-5hbs-galaxy-grey/p) · xcite · **130.100 KD** · 47.8% below its 30-day typical 249.000 KD · lowest since tracking began · confidence low
 - [Allocacoc Powercube Extended Monitor 4-way 1.5m Wall Socket, 8930/UKEXMO - White](https://www.xcite.com/allocacoc-powercube-extended-monitor-4-way-1-5m-wall-socket-8930-ukexmo-white/p) · xcite · **5.500 KD** · 47.6% below its 30-day typical 10.500 KD · lowest since tracking began · confidence low
 - [Therabody Theragun Relief Massage, TG0003968-3A40 - Navy](https://www.xcite.com/therabody-theragun-relief-massage-tg0003968-3a40-navy/p) · xcite · **29.900 KD** · 47.5% below its 30-day typical 56.900 KD · lowest since tracking began · confidence low
 - [Bonaire 2in1 Heater & Cooler, 1500W, 8L, SYFCH201 - Black & White](https://www.xcite.com/bonaire-2in1-heater-cooler-1500w-8l-syfch201-black-white/p) · xcite · **19.900 KD** · 43.0% below its 30-day typical 34.900 KD · lowest since tracking began · confidence low
-- [BenQ GL2480 24” FHD Eye-care Stylish Monitor](https://www.blink.com.kw/products/benq-gl2480-24-fhd-eye-care-stylish-monitor) · blink · **29.900 KD** · 39.0% below its 30-day typical 49.000 KD · lowest since tracking began · confidence low
-- [Philips 3000 series BHA310/03 hair styling tool Hair styling kit Warm Rose 800 W 1.8 m](https://www.xcite.com/philips-airstyler-3000-ion-drayer-800w-bha310-03-pink/p) · xcite · **10.900 KD** · 35.5% below its 30-day typical 16.900 KD · lowest since tracking began · confidence low
-- [Philips Viva Food Processor, 750W, 1.5L, HR7302/90 - Black](https://www.xcite.com/philips-viva-food-processor-750w-1-5l-hr7302-90/p) · xcite · **14.900 KD** · 34.9% below its 30-day typical 22.900 KD · lowest since tracking began · confidence low
-- [Therabody RecoveryPulse Calf Sleeve Medium, TB02792-01 – Black](https://www.xcite.com/therabody-unisex-massage-recoverypulse-calf-sleeve-medium-tb02792-01-black/p) · xcite · **39.900 KD** · 34.5% below its 30-day typical 60.900 KD · lowest since tracking began · confidence low
-- [Nutricook Slim Air Fryer, Extra Large 7.6L, 1700 W, NC-AFS200 - Black](https://www.xcite.com/nutricook-slim-air-fryer-extra-large-7-6l-1700-w-nc-afs200-black/p) · xcite · **22.900 KD** · 34.4% below its 30-day typical 34.900 KD · lowest since tracking began · confidence low
-- [Fresh Syrian Mandarin 1 Kg Approx](https://www.taw9eel.com/fresh-syrian-mandarin-1-kg-approx.html) · taw9eel · **0.295 KD** · 34.4% below its 30-day typical 0.450 KD · lowest since tracking began · confidence low
-- [Philips 1200W Hair Dryer - BHC010/13](https://www.xcite.com/philips-1200w-hair-dryer-bhc010-13/p) · xcite · **3.900 KD** · 33.9% below its 30-day typical 5.900 KD · lowest since tracking began · confidence low
+- [Govee RGBIC LED Permanent Outdoor Lights, 30M, H705A - Multicolor](https://www.xcite.com/govee-rgbic-led-permanent-outdoor-lights-30m-h705a-multicolor/p) · xcite · **59.600 KD** · 40.3% below its 30-day typical 99.900 KD · lowest since tracking began · confidence low
+- [TP-Link Archer BE6500 Dual-Band Wi-Fi 7 Gaming Router](https://www.xcite.com/tp-link-be6500-dual-band-wi-fi-7-gaming-router-archer-ge400-black/p) · xcite · **36.500 KD** · 39.1% below its 30-day typical 59.900 KD · lowest since tracking began · confidence low
 
 ### Protein powder / بروتين باودر
 
 - [Cellucor - C4 Whey Protein Powder - Vanilla Bean - 46 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68392/) · sporter · 27.800 KD · 0.604 KD/serving
 - [Cellucor - C4 Whey Protein Powder - Hershey's Chocolate - 13 Servings](https://www.sporter.com/en-kw/cellucor-c4-whey-protein-powder-68393/) · sporter · 9.680 KD · 0.745 KD/serving
-- [Sporter - Mass Gainer - Chocolate - 12lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-55040/) · sporter · 20.800 KD · 3.821 KD/kg
-- [Sporter - High Protein Mass Gainer - Chocolate - 7 lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-66653/) · sporter · 13.270 KD · 4.179 KD/kg
-- [Sporter - High Protein Mass Gainer - Vanilla - 7 lbs](https://www.sporter.com/en-kw/sporter-mass-gainer-66654/) · sporter · 13.270 KD · 4.179 KD/kg
+- [Sporter - Beef Protein Isolate - Blue Raspberry - 4 lbs.](https://www.sporter.com/en-kw/sporter-beef-protein-isolate-65167/) · sporter · 20.080 KD · 11.067 KD/kg
+- [Sporter - Beef Protein Isolate - Mango Raspberry - 4 lbs.](https://www.sporter.com/en-kw/sporter-beef-protein-isolate-65168/) · sporter · 20.080 KD · 11.067 KD/kg
+- [Sporter - Beef Protein Isolate - Tropical Fruit - 4 lbs.](https://www.sporter.com/en-kw/sporter-beef-protein-isolate-65170/) · sporter · 20.080 KD · 11.067 KD/kg
 
 ### Creatine / كرياتين
 
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
 - [Micro Ingredients, Creatine Monohydrate Powder, Unflavored, 2.2 lb (1 kg)](https://kw.iherb.com/pr/micro-ingredients-creatine-monohydrate-powder-unflavored-2-2-lb-1-kg/146523) · iherb · 10.227 KD · 10.248 KD/kg
-- [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 7.040 KD · 14.080 KD/kg
-- [Sporter Signature Series- Creatine Monohydrate - Unflavored - 250 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-66789/) · sporter · 3.960 KD · 15.840 KD/kg
-- [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 7.480 KD · 18.700 KD/kg
+- [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 6.640 KD · 13.280 KD/kg
+- [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 6.640 KD · 16.600 KD/kg
+- [Universal Nutrition - Animal Chews Creatine - Fruit Punch Flavor - 120 Chewable ](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59465/) · sporter · 11.630 KD
 
 ### Energy drinks / مشروبات الطاقة
 
@@ -47,8 +47,8 @@
 - [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 0.990 KD · 1.100 KD/kg
 - [Seara Tender Chicken Breast 1.8 kg](https://www.sultan-center.com/product/seara-tender-chicken-breast-18-kg) · sultan · 1.990 KD · 1.106 KD/kg
 - [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.150 KD · 1.150 KD/kg
-- [فيليه صدور دجاج مجمدة بدون جلد 2 كجم](https://www.taw9eel.com/فيليه-صدور-دجاج-مجمدة-بدون-جلد-2-كجم.html) · taw9eel · 2.990 KD · 1.495 KD/kg
-- [Entaj Frozen Chicken Breast Fillet 450 g](https://www.sultan-center.com/product/entaj-frozen-chicken-breast-fillet-450-g) · sultan · 0.750 KD · 1.667 KD/kg
+- [Americana Tender Chicken Breast 2 kg](https://www.sultan-center.com/product/americana-tender-chicken-breast-2-kg) · sultan · 2.850 KD · 1.425 KD/kg
+- [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -78,24 +78,24 @@
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
 - [Hatb Axia 100 Natural Firewood Low Smoke 9 10 Kg 5](https://www.taw9eel.com/hatb-axia-100-natural-firewood-low-smoke-9-10-kg-5.html) · taw9eel · 1.990 KD · 0.199 KD/kg
-- [صندوق تبريد 2 في 1 سعة 16 لترًا مع أدوات مائدة](https://www.taw9eel.com/صندوق-تبريد-2-في-1-سعة-16-لترًا-مع-أدوات-مائدة.html) · taw9eel · 6.400 KD · 0.400 KD/L
+- [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 6.400 KD · 0.400 KD/L
+- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6 1 45](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6-1-455156.html) · taw9eel · 5.500 KD · 0.458 KD/kg
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
-- [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
-## 📰 New flyers / عروض جديدة (57)
+## 📰 New flyers / عروض جديدة (48)
 
+- [Nesto – Nesto – SEA FOOD DEALS (28 – 29 December 2026)](https://ads21.net/kw/nesto/sea-food-deals-3/) until 2026-12-29
 - [Nesto – Nesto – Year End Mega 2 Days Deals (28 – 29 December 2026)](https://ads21.net/kw/nesto/year-end-mega-2-days-deals/) until 2026-12-29
-- [Nesto – Nesto – SUNDAY & MONDAY DEALS (27 – 28 December 2026)](https://ads21.net/kw/nesto/sunday-monday-deals/) until 2026-12-28
-- [Nesto – Nesto – 2 DAYS FRESH MARKET (27 – 28 December 2026)](https://ads21.net/kw/nesto/2-days-fresh-market-2/) until 2026-12-28
-- [Nesto – Nesto – Roastery Fest (26 – 28 December 2026)](https://ads21.net/kw/nesto/roastery-fest/) until 2026-12-28
 - [123 Supermarket – 123 Supermarket – MERRY CHRISTMAS (24 – 29 December 2026)](https://ads21.net/kw/123-supermarket/merry-christmas/) until 2026-12-29
 - [Metro Hypermarket – Metro Hypermarket – SEASON'S GREETINGS WITH FABULOUS OFFERS (24 – 30 D](https://ads21.net/kw/metro-hypermarket/season-s-greetings-with-fabulous-offers/) until 2026-12-30
 - [The Sultan Center – The Sultan Center – End OF Year Savings (24 – 30 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-2/) until 2026-12-30
 - [Costo Supermarket – Costo Supermarket – DIGITAL FESTIVAL (23 – 29 December 2026)](https://ads21.net/kw/costo-supermarket/digital-festival/) until 2026-12-29
 - [Mango Hyper – Mango Hyper – MERRY CHRISTMAS FESTIVAL DEALS (23 – 29 December 2026)](https://ads21.net/kw/mango-hyper/merry-christmas-festival-deals/) until 2026-12-29
 - [The Sultan Center – The Sultan Center – End of year savings (23 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-1/) until 2026-12-29
-- [Nesto – Nesto – CHRISTMAS SPECIAL (23 – 28 December 2026)](https://ads21.net/kw/nesto/christmas-special/) until 2026-12-28
-- [Nesto – Nesto – Merry Christmas Deals - Hawally Block 03 (23 – 28 December 202](https://ads21.net/kw/nesto/merry-christmas-deals-hawally-block-03/) until 2026-12-28
+- [Lulu – Lulu – Year End Sale (23 – 29 December 2026)](https://ads21.net/kw/lulu/year-end-sale/) until 2026-12-29
+- [Mishref Co-operative Society – Mishref Co-operative Society – Special Offers (21 – 31 December 2026)](https://ads21.net/kw/mishref-coop/special-offers/) until 2026-12-31
+- [The Sultan Center – The Sultan Center – 750 Fils Offer is Back, Vol 2 (16 – 29 December 20](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-vol-2/) until 2026-12-29
+- [The Sultan Center – The Sultan Center – 750 Fils Offer is Back (16 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-1/) until 2026-12-29
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -124,17 +124,17 @@
 
 ## Sources / المصادر
 
-- iherb: ok (139)
-- taw9eel: ok (263)
+- iherb: ok (141)
+- taw9eel: ok (255)
 - sporter: ok (268)
-- sultan: ok (263)
-- best: ok (941)
-- xcite: ok (4033)
+- sultan: ok (266)
+- best: ok (942)
+- xcite: ok (4037)
 - blink: ok (10000)
 - akelny: ok (319)
-- sss: ok (1153)
+- sss: ok (1154)
 - manual: ok (0)
-- flyers: ok (57)
+- flyers: ok (48)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (57)

@@ -2,6 +2,7 @@
 "date":"2026-12-29",
 "since":"2026-12-28",
 "observed":[
+"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -9,9 +10,20 @@
 "new":[
 "sultan:100416278",
 "sultan:300231097",
-"taw9eel:456777",
-"taw9eel:318949",
+"iherb:109407",
+"iherb:148310",
+"iherb:141831",
+"iherb:27502",
+"iherb:123577",
 "taw9eel:452928",
+"taw9eel:380287",
+"taw9eel:413003",
+"taw9eel:422104",
+"taw9eel:436499",
+"taw9eel:453371",
+"taw9eel:453334",
+"taw9eel:404173",
+"taw9eel:323878",
 "sporter:141122"
 ],
 "dropped":[
@@ -70,6 +82,7 @@
 "sultan:301221616",
 "sultan:301417694",
 "sultan:100425252",
+"iherb:148307",
 "sporter:152519",
 "sporter:133780",
 "sporter:152577",
@@ -132,5 +145,5 @@
 {"id":"taw9eel:453541","n":"Nex Playground Ai Powered Game Console","r":"taw9eel","last":114.9,"gone":true},
 {"id":"taw9eel:427333","n":"Playstation 5 Disc Console Slim R2 European Version","r":"taw9eel","last":284.99,"gone":true}
 ],
-"unchanged":567
+"unchanged":685
 }

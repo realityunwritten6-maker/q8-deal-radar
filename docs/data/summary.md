@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-29
+# Q8 Deal Radar · 2026-12-30
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -33,7 +33,6 @@
 ### Creatine / كرياتين
 
 - [Beast Labz - No Bullsh*t Creatine Monohydrate - Not Flavored - 50 Servings](https://www.sporter.com/en-kw/beast-labz-no-bullsh-t-creatine-monohydrate-68449/) · sporter · 3.890 KD · 0.078 KD/serving
-- [Micro Ingredients, Creatine Monohydrate Powder, Unflavored, 2.2 lb (1 kg)](https://kw.iherb.com/pr/micro-ingredients-creatine-monohydrate-powder-unflavored-2-2-lb-1-kg/146523) · iherb · 10.227 KD · 10.248 KD/kg
 - [Sporter Signature Series Creatine Monohydrate Powder - Unflavoured 500 Grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-56610/) · sporter · 6.640 KD · 13.280 KD/kg
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 6.640 KD · 16.600 KD/kg
 - [Universal Nutrition - Animal Chews Creatine - Fruit Punch Flavor - 120 Chewable ](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59465/) · sporter · 11.630 KD
@@ -44,11 +43,11 @@
 
 ### Chicken breast / صدور دجاج
 
-- [Seara Perfect Cuts Tender Chicken Breast 900 g](https://www.sultan-center.com/product/seara-perfect-cuts-tender-chicken-breast-900-g) · sultan · 0.990 KD · 1.100 KD/kg
-- [Seara Tender Chicken Breast 1.8 kg](https://www.sultan-center.com/product/seara-tender-chicken-breast-18-kg) · sultan · 1.990 KD · 1.106 KD/kg
-- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.150 KD · 1.150 KD/kg
+- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.265 KD · 1.265 KD/kg
 - [Americana Tender Chicken Breast 2 kg](https://www.sultan-center.com/product/americana-tender-chicken-breast-2-kg) · sultan · 2.850 KD · 1.425 KD/kg
 - [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
+- [Sadia Chicken Breast Fillets 1.5 kg](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-15-kg) · sultan · 2.750 KD · 1.833 KD/kg
+- [Seara Chicken Fillet 750 g](https://www.sultan-center.com/product/seara-chicken-fillet-750-g) · sultan · 1.450 KD · 1.933 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -82,20 +81,20 @@
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6 1 45](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6-1-455156.html) · taw9eel · 5.500 KD · 0.458 KD/kg
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 
-## 📰 New flyers / عروض جديدة (48)
+## 📰 New flyers / عروض جديدة (27)
 
-- [Nesto – Nesto – SEA FOOD DEALS (28 – 29 December 2026)](https://ads21.net/kw/nesto/sea-food-deals-3/) until 2026-12-29
-- [Nesto – Nesto – Year End Mega 2 Days Deals (28 – 29 December 2026)](https://ads21.net/kw/nesto/year-end-mega-2-days-deals/) until 2026-12-29
-- [123 Supermarket – 123 Supermarket – MERRY CHRISTMAS (24 – 29 December 2026)](https://ads21.net/kw/123-supermarket/merry-christmas/) until 2026-12-29
 - [Metro Hypermarket – Metro Hypermarket – SEASON'S GREETINGS WITH FABULOUS OFFERS (24 – 30 D](https://ads21.net/kw/metro-hypermarket/season-s-greetings-with-fabulous-offers/) until 2026-12-30
 - [The Sultan Center – The Sultan Center – End OF Year Savings (24 – 30 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-2/) until 2026-12-30
-- [Costo Supermarket – Costo Supermarket – DIGITAL FESTIVAL (23 – 29 December 2026)](https://ads21.net/kw/costo-supermarket/digital-festival/) until 2026-12-29
-- [Mango Hyper – Mango Hyper – MERRY CHRISTMAS FESTIVAL DEALS (23 – 29 December 2026)](https://ads21.net/kw/mango-hyper/merry-christmas-festival-deals/) until 2026-12-29
-- [The Sultan Center – The Sultan Center – End of year savings (23 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-1/) until 2026-12-29
-- [Lulu – Lulu – Year End Sale (23 – 29 December 2026)](https://ads21.net/kw/lulu/year-end-sale/) until 2026-12-29
 - [Mishref Co-operative Society – Mishref Co-operative Society – Special Offers (21 – 31 December 2026)](https://ads21.net/kw/mishref-coop/special-offers/) until 2026-12-31
-- [The Sultan Center – The Sultan Center – 750 Fils Offer is Back, Vol 2 (16 – 29 December 20](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-vol-2/) until 2026-12-29
-- [The Sultan Center – The Sultan Center – 750 Fils Offer is Back (16 – 29 December 2026)](https://ads21.net/kw/the-sultan-center/750-fils-offer-is-back-1/) until 2026-12-29
+- [Jarir Bookstore – Jarir Bookstore – Save up to 25% on Apple Accessories (29 – 31 Decembe](https://ads21.net/kw/jarir-bookstore/save-up-to-25-on-apple-accessories/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Save up to 36% on projectors (28 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-36-on-projectors/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Save up to 47% on laptops powered by AI (26 – 31 Dec](https://ads21.net/kw/jarir-bookstore/save-up-to-47-on-laptops-powered-by-ai/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – laptops below KD 250 (26 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/laptops-below-kd-250/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Save up to 27% on MacBook (26 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-27-on-macbook/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Save up to 42% on Samsung smartphones (26 – 31 Decem](https://ads21.net/kw/jarir-bookstore/save-up-to-42-on-samsung-smartphones/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Smart Phones below KD100 (24 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/smart-phones-below-kd100/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Tablets below KD100 (24 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/tablets-below-kd100/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Save up to 54% on Monitors & Projectors (24 – 31 Dec](https://ads21.net/kw/jarir-bookstore/save-up-to-54-on-monitors-projectors/) until 2026-12-31
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -124,17 +123,17 @@
 
 ## Sources / المصادر
 
-- iherb: ok (141)
-- taw9eel: ok (263)
+- iherb: error (0) · HTTPError: HTTP Error 403: Forbidden
 - sporter: ok (268)
-- sultan: ok (268)
+- taw9eel: ok (253)
 - best: ok (941)
-- xcite: ok (4036)
+- sultan: ok (264)
+- xcite: ok (4032)
+- sss: ok (1151)
 - blink: ok (10000)
 - akelny: ok (319)
-- sss: ok (1154)
 - manual: ok (0)
-- flyers: ok (48)
+- flyers: ok (27)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (57)

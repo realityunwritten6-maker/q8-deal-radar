@@ -8,10 +8,28 @@
 "taw9eel"
 ],
 "new":[
-"taw9eel:441718"
+"sultan:302968105",
+"taw9eel:441718",
+"taw9eel:453323",
+"taw9eel:323877"
 ],
-"dropped":[],
-"raised":[],
+"dropped":[
+"sultan:303358421",
+"sultan:302704564",
+"sultan:100392194",
+"sultan:100392193",
+"sultan:100443551"
+],
+"raised":[
+"sultan:100393828",
+"sultan:302907054",
+"sultan:100450316",
+"sultan:101404712",
+"sultan:101404719",
+"sultan:100902336",
+"sultan:303901931",
+"sultan:303901754"
+],
 "expired":[
 {"id":"sultan:304808498","n":"Pampers Ultimate Comfort Taped Diapers Size 7 (15+ kg) 52 Diapers","r":"sultan","last":9.95,"gone":true},
 {"id":"sultan:300757478","n":"Al Faysal Sweet Baksam 1 kg","r":"sultan","last":0.69,"gone":true},
@@ -40,7 +58,6 @@
 {"id":"taw9eel:436318","n":"Portable Power Station 150W 50000Mah 2","r":"taw9eel","last":26.9,"gone":true},
 {"id":"taw9eel:453363","n":"Fresh Lebanese Seedless Clementine Basket 3 3 5Kg","r":"taw9eel","last":2.25,"gone":true},
 {"id":"taw9eel:213625","n":"Qv Skin Cream 500 G","r":"taw9eel","last":12.967,"gone":true},
-{"id":"taw9eel:75608","n":"Kdcow Fresh Full Cream Yoghurt 6 X 170G","na":"كي دي كاو - روب طازج كامل الدسم 6 × 170 جم","r":"taw9eel","u":"https://www.taw9eel.com/kdcow-fresh-full-cream-yoghurt-6-x-170g.html","k":"groceries","c":"Beverages","last":0.55,"gone":true},
 {"id":"taw9eel:423884","n":"Natural Wood African Charcoal 4Kg","r":"taw9eel","last":3.5,"gone":true},
 {"id":"sultan:300371508","n":"Sultan Fresh Chicken Whole Chicken Tray Avg. 700-800 g","r":"sultan","last":0.95,"gone":true},
 {"id":"taw9eel:428272","n":"4 Stages Intelligent Air Purifier 50M With Negative Ion","r":"taw9eel","last":10.9,"gone":true},
@@ -116,7 +133,6 @@
 {"id":"sultan:100426258","n":"Pringles Ketchup Chips 165 g","r":"sultan","last":0.8,"gone":true},
 {"id":"taw9eel:455888","n":"Jimmy Choo Edp 3 Pieces Gift Set For Women","r":"taw9eel","last":22.5,"gone":true},
 {"id":"sultan:303097436","n":"Clementine Syria 1 kg","r":"sultan","last":0.495,"gone":true},
-{"id":"taw9eel:379684","n":"Symphony Portable Air Cooler Yellow","r":"taw9eel","last":5.9,"gone":true},
 {"id":"taw9eel:173003","n":"Symphony 145W 12L Air Cooler Black White 1","r":"taw9eel","last":39.0,"gone":true},
 {"id":"sultan:305137905","n":"Murouj Brown Toast Sweetness 600 g","r":"sultan","last":0.29,"gone":true},
 {"id":"sultan:305138078","n":"Murouj Premium Cake Rusk 300 g","r":"sultan","last":0.9,"gone":true},
@@ -126,7 +142,6 @@
 {"id":"sultan:100537200","n":"Pringles Original Chips  40G","r":"sultan","last":0.28,"gone":true},
 {"id":"sultan:304071684","n":"Heinz Spaghetti Extra Cheesy Pasta Sauce 300 g","r":"sultan","last":0.65,"gone":true},
 {"id":"taw9eel:450311","n":"Waterproof Long Sleeves Raincoat With Hood Assorted Color","r":"taw9eel","last":0.8,"gone":true},
-{"id":"taw9eel:411421","n":"Wansa 50 Uhd Led Google Tv","na":"ونسا - تلفزيون جوجل LED فائق الوضوح 50 بوصة WUD50OGT63 - أسود","r":"taw9eel","u":"https://www.taw9eel.com/wansa-50-uhd-led-google-tv.html","k":"groceries","b":"Wansa","c":"Groceries","last":86.9,"gone":true},
 {"id":"sultan:300231097","n":"Mountain Dew Soft Drinks Bottle 6 x 2.25 L","r":"sultan","last":1.75,"gone":true},
 {"id":"sultan:100416278","n":"Al Wazzan White Sugar 5 kg","r":"sultan","last":1.84,"gone":true},
 {"id":"taw9eel:456777","n":"Nice Assorted Natural Potato Chips Bag 21 X 14G 1","na":"نايس كيس شيبس رقائق البطاطس الطبيعية المتنوعة 21 × 14 جم","r":"taw9eel","u":"https://www.taw9eel.com/nice-assorted-natural-potato-chips-bag-21-x-14g-1.html","k":"groceries","c":"Groceries","last":1.15,"gone":true},
@@ -153,5 +168,5 @@
 {"id":"sultan:305029162","n":"Americana Mini Soft Chocolate Croissant 10 x 22 g","r":"sultan","last":0.6,"gone":true},
 {"id":"taw9eel:433110","n":"Coriander Powder 250G Kuwait Picks By Taw9Eel","r":"taw9eel","last":0.49,"gone":true}
 ],
-"unchanged":791
+"unchanged":772
 }

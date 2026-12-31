@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-30
+# Q8 Deal Radar · 2026-12-31
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -44,11 +44,11 @@
 
 ### Chicken breast / صدور دجاج
 
-- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.265 KD · 1.265 KD/kg
+- [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.090 KD · 1.090 KD/kg
 - [Americana Tender Chicken Breast 2 kg](https://www.sultan-center.com/product/americana-tender-chicken-breast-2-kg) · sultan · 2.850 KD · 1.425 KD/kg
 - [Frozen Skinless Chicken Breast Fillet 2Kg](https://www.taw9eel.com/frozen-skinless-chicken-breast-fillet-2kg.html) · taw9eel · 2.990 KD · 1.495 KD/kg
 - [Sadia Chicken Breast Fillets 1.5 kg](https://www.sultan-center.com/product/sadia-chicken-breast-fillets-15-kg) · sultan · 2.750 KD · 1.833 KD/kg
-- [Seara Chicken Fillet 750 g](https://www.sultan-center.com/product/seara-chicken-fillet-750-g) · sultan · 1.450 KD · 1.933 KD/kg
+- [Sadia Marinated Chicken Breast Cubes Yogurt & Pepper 600g](https://www.sultan-center.com/product/sadia-marinated-chicken-breast-cubes-yogurt-and-pepper-600g) · sultan · 1.250 KD · 2.083 KD/kg
 
 ### Gym equipment / معدات رياضية
 
@@ -78,14 +78,13 @@
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
 - [Hatb Axia 100 Natural Firewood Low Smoke 9 10 Kg 5](https://www.taw9eel.com/hatb-axia-100-natural-firewood-low-smoke-9-10-kg-5.html) · taw9eel · 1.990 KD · 0.199 KD/kg
+- [Africano Premium Charcoal For Bbq Grilling 10 Kg 5](https://www.taw9eel.com/africano-premium-charcoal-for-bbq-grilling-10-kg-5.html) · taw9eel · 3.900 KD · 0.390 KD/kg
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 6.400 KD · 0.400 KD/L
 - [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6 1 45](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6-1-455156.html) · taw9eel · 5.500 KD · 0.458 KD/kg
-- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 
-## 📰 New flyers / عروض جديدة (27)
+## 📰 New flyers / عروض جديدة (13)
 
-- [Metro Hypermarket – Metro Hypermarket – SEASON'S GREETINGS WITH FABULOUS OFFERS (24 – 30 D](https://ads21.net/kw/metro-hypermarket/season-s-greetings-with-fabulous-offers/) until 2026-12-30
-- [The Sultan Center – The Sultan Center – End OF Year Savings (24 – 30 December 2026)](https://ads21.net/kw/the-sultan-center/end-of-year-savings-2/) until 2026-12-30
+- [Nesto – Nesto – FRESH FISH OFFER (30 – 31 December 2026)](https://ads21.net/kw/nesto/fresh-fish-offer/) until 2026-12-31
 - [Mishref Co-operative Society – Mishref Co-operative Society – Special Offers (21 – 31 December 2026)](https://ads21.net/kw/mishref-coop/special-offers/) until 2026-12-31
 - [Jarir Bookstore – Jarir Bookstore – Save up to 25% on Apple Accessories (29 – 31 Decembe](https://ads21.net/kw/jarir-bookstore/save-up-to-25-on-apple-accessories/) until 2026-12-31
 - [Jarir Bookstore – Jarir Bookstore – Save up to 36% on projectors (28 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-36-on-projectors/) until 2026-12-31
@@ -96,6 +95,7 @@
 - [Jarir Bookstore – Jarir Bookstore – Smart Phones below KD100 (24 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/smart-phones-below-kd100/) until 2026-12-31
 - [Jarir Bookstore – Jarir Bookstore – Tablets below KD100 (24 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/tablets-below-kd100/) until 2026-12-31
 - [Jarir Bookstore – Jarir Bookstore – Save up to 54% on Monitors & Projectors (24 – 31 Dec](https://ads21.net/kw/jarir-bookstore/save-up-to-54-on-monitors-projectors/) until 2026-12-31
+- [Jarir Bookstore – Jarir Bookstore – Save up to 54% on monitors (21 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-54-on-monitors/) until 2026-12-31
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -125,16 +125,16 @@
 ## Sources / المصادر
 
 - iherb: ok (139)
-- taw9eel: ok (261)
+- taw9eel: ok (265)
 - sporter: ok (268)
-- sultan: ok (266)
-- best: ok (939)
-- xcite: ok (4032)
+- sultan: ok (271)
+- best: ok (943)
+- xcite: ok (4056)
+- sss: ok (1148)
 - blink: ok (10000)
-- sss: ok (1151)
 - akelny: ok (319)
 - manual: ok (0)
-- flyers: ok (27)
+- flyers: ok (13)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (57)

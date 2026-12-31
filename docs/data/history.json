@@ -9306,7 +9306,7 @@
 "sultan:100456564":{"n":"Cabbage Jordan 1 kg","r":"sultan","first":"2026-12-17","h":[["2026-12-17",0.25,0.885],["2026-12-23",0.885,null],["2026-12-27",0.775,null]],"d":14,"seen":"2026-12-31"},
 "sultan:304280857":{"n":"Al Mutaheda Fresh Eggs 30 pcs","r":"sultan","first":"2026-12-17","h":[["2026-12-17",1.49,null]],"d":8,"seen":"2026-12-26"},
 "sultan:100416666":{"n":"Al Faysal Mini Plain Croissant 8 x 20 g","r":"sultan","first":"2026-12-17","h":[["2026-12-17",0.88,null],["2026-12-27",0.595,0.88],["2026-12-30",0.88,null]],"d":14,"seen":"2026-12-30"},
-"sultan:302906895":{"n":"Aqua Gulf Low Sodium Drinking Water 24 x 200 ml","r":"sultan","first":"2026-12-17","h":[["2026-12-17",0.595,null]],"d":14,"seen":"2026-12-30"},
+"sultan:302906895":{"n":"Aqua Gulf Low Sodium Drinking Water 24 x 200 ml","r":"sultan","first":"2026-12-17","h":[["2026-12-17",0.595,null]],"d":15,"seen":"2026-12-31"},
 "sultan:303129311":{"n":"Kdd Liquid Cooking Cream 250 ml","r":"sultan","first":"2026-12-17","h":[["2026-12-17",0.52,null]],"d":7,"seen":"2026-12-23"},
 "sultan:303211201":{"n":"Yasmin Farms Free Range Brown Eggs 30 pcs","r":"sultan","first":"2026-12-17","h":[["2026-12-17",2.99,null]],"d":7,"seen":"2026-12-23"},
 "sultan:304379574":{"n":"Lindt Lindor Silver Assorted Chocolate Truffles 337 g","r":"sultan","first":"2026-12-17","h":[["2026-12-17",3.75,null],["2026-12-30",2.79,3.75]],"d":14,"seen":"2026-12-30"},
@@ -10780,5 +10780,10 @@
 "sultan:100450706":{"n":"Cucumber Kuwait (Box) Avg Wt. 2 kg","r":"sultan","first":"2026-12-31","h":[["2026-12-31",0.775,null]],"d":1,"seen":"2026-12-31"},
 "sultan:300475008":{"n":"Hot Green Pepper Box Avg Wt. ~500 g","r":"sultan","first":"2026-12-31","h":[["2026-12-31",0.795,null]],"d":1,"seen":"2026-12-31"},
 "taw9eel:430096":{"n":"Electric Wearable Heated Blanket With Sleeves","r":"taw9eel","first":"2026-12-31","h":[["2026-12-31",17.0,23.0]],"d":1,"seen":"2026-12-31"},
-"taw9eel:430095":{"n":"Electric Heating Outer Shawl Blanket With 8 Heating Zones And 3 Temperature Levels","r":"taw9eel","first":"2026-12-31","h":[["2026-12-31",10.0,16.0]],"d":1,"seen":"2026-12-31"}
+"taw9eel:430095":{"n":"Electric Heating Outer Shawl Blanket With 8 Heating Zones And 3 Temperature Levels","r":"taw9eel","first":"2026-12-31","h":[["2026-12-31",10.0,16.0]],"d":1,"seen":"2026-12-31"},
+"sultan:100450132":{"n":"Dill Herbs Kuwaiti 75 g","r":"sultan","first":"2026-12-31","h":[["2026-12-31",0.1,null]],"d":1,"seen":"2026-12-31"},
+"sultan:100455788":{"n":"Parsley Herbs Kuwait 75 g","r":"sultan","first":"2026-12-31","h":[["2026-12-31",0.1,null]],"d":1,"seen":"2026-12-31"},
+"sultan:100455787":{"n":"Spring Onion Kuwaiti 1 Bunch","r":"sultan","first":"2026-12-31","h":[["2026-12-31",0.175,null]],"d":1,"seen":"2026-12-31"},
+"taw9eel:226567":{"n":"Papco Assorted Color Excellent Quality Plastic Table Sheets 25 M 5 Rolls","r":"taw9eel","first":"2026-12-31","h":[["2026-12-31",1.49,1.75]],"d":1,"seen":"2026-12-31"},
+"taw9eel:329351":{"n":"Papco Aluminum Foil 45Cm X 1 5 Kg Cling Film 45Cm X 1 5 Kg Free","r":"taw9eel","first":"2026-12-31","h":[["2026-12-31",4.24,5.34]],"d":1,"seen":"2026-12-31"}
 }

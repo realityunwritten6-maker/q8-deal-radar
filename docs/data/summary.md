@@ -19,8 +19,8 @@
 - [Allocacoc Powercube Extended Monitor 4-way 1.5m Wall Socket, 8930/UKEXMO - White](https://www.xcite.com/allocacoc-powercube-extended-monitor-4-way-1-5m-wall-socket-8930-ukexmo-white/p) · xcite · **5.500 KD** · 47.6% below its 30-day typical 10.500 KD · lowest since tracking began · confidence low
 - [Therabody Theragun Relief Massage, TG0003968-3A40 - Navy](https://www.xcite.com/therabody-theragun-relief-massage-tg0003968-3a40-navy/p) · xcite · **29.900 KD** · 47.5% below its 30-day typical 56.900 KD · lowest since tracking began · confidence low
 - [Bonaire 2in1 Heater & Cooler, 1500W, 8L, SYFCH201 - Black & White](https://www.xcite.com/bonaire-2in1-heater-cooler-1500w-8l-syfch201-black-white/p) · xcite · **19.900 KD** · 43.0% below its 30-day typical 34.900 KD · lowest since tracking began · confidence low
-- [Govee RGBIC LED Permanent Outdoor Lights, 30M, H705A - Multicolor](https://www.xcite.com/govee-rgbic-led-permanent-outdoor-lights-30m-h705a-multicolor/p) · xcite · **59.600 KD** · 40.3% below its 30-day typical 99.900 KD · lowest since tracking began · confidence low
 - [TP-Link Archer BE6500 Dual-Band Wi-Fi 7 Gaming Router](https://www.xcite.com/tp-link-be6500-dual-band-wi-fi-7-gaming-router-archer-ge400-black/p) · xcite · **36.500 KD** · 39.1% below its 30-day typical 59.900 KD · lowest since tracking began · confidence low
+- [BenQ GL2480 24” FHD Eye-care Stylish Monitor](https://www.blink.com.kw/products/benq-gl2480-24-fhd-eye-care-stylish-monitor) · blink · **29.900 KD** · 39.0% below its 30-day typical 49.000 KD · lowest since tracking began · confidence low
 
 ### Protein powder / بروتين باودر
 
@@ -125,14 +125,14 @@
 ## Sources / المصادر
 
 - iherb: ok (139)
-- taw9eel: ok (265)
+- taw9eel: ok (266)
 - sporter: ok (268)
-- sultan: ok (271)
+- sultan: ok (274)
 - best: ok (943)
-- xcite: ok (4056)
-- sss: ok (1148)
+- xcite: ok (4054)
 - blink: ok (10000)
 - akelny: ok (319)
+- sss: ok (1148)
 - manual: ok (0)
 - flyers: ok (13)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden

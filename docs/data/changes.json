@@ -2,14 +2,19 @@
 "date":"2026-12-31",
 "since":"2026-12-30",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
 ],
 "new":[
 "sultan:304785257",
+"sultan:100450275",
+"sultan:100458445",
+"sultan:100450706",
+"sultan:300475008",
 "sultan:301696734",
+"taw9eel:430096",
+"taw9eel:430095",
 "taw9eel:323877",
 "taw9eel:454699",
 "taw9eel:454700",
@@ -20,21 +25,21 @@
 "dropped":[
 "sultan:303358421",
 "sultan:302704564",
-"sultan:100454295",
 "sultan:100392194",
 "sultan:100392193",
-"sultan:100443551"
+"sultan:100443551",
+"taw9eel:110319"
 ],
 "raised":[
 "sultan:100393828",
+"sultan:100450316",
 "sultan:101404712",
 "sultan:101404719",
 "sultan:100902336",
 "sultan:101490071",
 "sultan:303920699",
 "sultan:303901931",
-"sultan:303901754",
-"taw9eel:383680"
+"sultan:303901754"
 ],
 "expired":[
 {"id":"sultan:304808498","n":"Pampers Ultimate Comfort Taped Diapers Size 7 (15+ kg) 52 Diapers","r":"sultan","last":9.95,"gone":true},
@@ -54,8 +59,6 @@
 {"id":"sultan:101409422","n":"Pepsi Cola Soft Drink Can 30 x 150 ml","r":"sultan","last":2.1,"gone":true},
 {"id":"sultan:301506777","n":"Sanita Premium Cling Film 100 sq ft.","r":"sultan","last":1.05,"gone":true},
 {"id":"sultan:100461152","n":"Americana Jumbo Beef Burgers 1 kg","r":"sultan","last":2.035,"gone":true},
-{"id":"iherb:158813","n":"Vitacost, Everyday Essentials, Omega-3 Fish Oil, Natural Lemon, 1,000 mg, 150 Softgels","r":"iherb","last":2.158,"gone":true},
-{"id":"iherb:67619","n":"ALLMAX, ISONatural™, Whey Protein Isolate, Unflavored, 2 lbs (907 g)","r":"iherb","last":25.13,"gone":true},
 {"id":"taw9eel:433114","n":"Suumac Powder 250G Jordan Picks By Taw9Eel","r":"taw9eel","last":0.55,"gone":true},
 {"id":"taw9eel:433080","n":"Barbeque Flavor Fried Corn 150G Turkey Picks By Taw9Eel","r":"taw9eel","last":0.35,"gone":true},
 {"id":"taw9eel:433077","n":"Healthy Nuts Fruits 250G Kuwait Picks By Taw9Eel","r":"taw9eel","last":1.55,"gone":true},
@@ -141,8 +144,6 @@
 {"id":"sultan:300231097","n":"Mountain Dew Soft Drinks Bottle 6 x 2.25 L","r":"sultan","last":1.75,"gone":true},
 {"id":"sultan:100416278","n":"Al Wazzan White Sugar 5 kg","r":"sultan","last":1.84,"gone":true},
 {"id":"taw9eel:456777","n":"Nice Assorted Natural Potato Chips Bag 21 X 14G 1","na":"نايس كيس شيبس رقائق البطاطس الطبيعية المتنوعة 21 × 14 جم","r":"taw9eel","u":"https://www.taw9eel.com/nice-assorted-natural-potato-chips-bag-21-x-14g-1.html","k":"groceries","c":"Groceries","last":1.15,"gone":true},
-{"id":"iherb:109407","n":"Thorne, ResveraCel®, 60 Capsules","r":"iherb","u":"https://kw.iherb.com/pr/thorne-resveracel-60-capsules/109407","i":"https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/thr/thr01250/m/56.jpg","k":"supplements","b":"Thorne","c":"Supplements","last":6.397,"gone":true},
-{"id":"iherb:84571","n":"California Gold Nutrition, Sport, Whey Protein Isolate, Dark Chocolate, 5 lb (2.27 kg)","r":"iherb","last":33.383,"gone":true},
 {"id":"sultan:100427167","n":"L'Oreal Paris Elvive Colour-Protect Conditioner 200ml","r":"sultan","last":1.05,"gone":true},
 {"id":"sultan:100403285","n":"Al Seedawi Tahina 500g","r":"sultan","last":0.955,"gone":true},
 {"id":"sultan:100503941","n":"Private Extra Thin Night Cotton Feel Sanitary Pads With Wings 14 pieces","r":"sultan","last":0.75,"gone":true},
@@ -163,5 +164,5 @@
 {"id":"sultan:305029162","n":"Americana Mini Soft Chocolate Croissant 10 x 22 g","r":"sultan","last":0.6,"gone":true},
 {"id":"taw9eel:433110","n":"Coriander Powder 250G Kuwait Picks By Taw9Eel","r":"taw9eel","last":0.49,"gone":true}
 ],
-"unchanged":775
+"unchanged":621
 }

@@ -2,6 +2,7 @@
 "date":"2027-01-01",
 "since":"2026-12-31",
 "observed":[
+"iherb",
 "sporter",
 "sultan",
 "taw9eel"
@@ -12,10 +13,18 @@
 "sultan:100401854",
 "sultan:100472005",
 "sultan:304972618",
-"taw9eel:450016"
+"iherb:64009",
+"iherb:104104",
+"iherb:97000",
+"iherb:106148"
 ],
 "dropped":[
+"taw9eel:383680",
+"taw9eel:372278",
 "taw9eel:362145",
+"taw9eel:368110",
+"taw9eel:409543",
+"taw9eel:364921",
 "taw9eel:444940",
 "taw9eel:426227",
 "taw9eel:426228",
@@ -23,7 +32,9 @@
 "taw9eel:426234"
 ],
 "raised":[
+"iherb:67689",
 "taw9eel:75664",
+"taw9eel:236318",
 "taw9eel:12096",
 "taw9eel:213912",
 "taw9eel:159090",
@@ -50,6 +61,8 @@
 {"id":"sultan:100450164","n":"Chestnut China 1 kg","r":"sultan","last":2.3,"gone":true},
 {"id":"sultan:305152195","n":"Camouflage Camping Gas 230 g","r":"sultan","last":0.795,"gone":true},
 {"id":"sultan:302559512","n":"Sheba Tuna And White Fish Cats Food 85 g","r":"sultan","last":0.49,"gone":true},
+{"id":"iherb:89783","n":"artnaturals, Vitamin C Serum, 0.33 fl oz (10 ml)","r":"iherb","last":0.77,"gone":true},
+{"id":"iherb:12818","n":"Isopure, Zero Carb Protein Powder, Unflavored, 2.55 lb (1.16 kg)","r":"iherb","last":41.742,"gone":true},
 {"id":"taw9eel:453542","n":"Fresh Egyptian Strawberry 6 200 250G","r":"taw9eel","last":1.99,"gone":true},
 {"id":"taw9eel:197351","n":"Powerey 3 Element Halogen Oscillating Heater 1200W","r":"taw9eel","last":7.5,"gone":true},
 {"id":"taw9eel:281940","n":"Best Minis Chocolates Twin Pack 2 X 400G","r":"taw9eel","last":3.99,"gone":true},
@@ -78,8 +91,8 @@
 {"id":"taw9eel:364202","n":"Aquafina Water 20 X 200Ml 10 Cartons","r":"taw9eel","last":4.75,"gone":true},
 {"id":"sultan:100450890","n":"Potato Lebanon (Box) Avg Wt. ~2 kg","r":"sultan","last":1.295,"gone":true},
 {"id":"taw9eel:433407","n":"Galaxy Jewels Assorted Chocolate 300G","r":"taw9eel","last":3.39,"gone":true},
-{"id":"taw9eel:409543","n":"Fresh Kuwaiti Butternut Pumpkin 1 Kg Approx 6","r":"taw9eel","last":0.39,"gone":true},
 {"id":"sultan:100474203","n":"Khazan Mortadella With Pepper 250 g","r":"sultan","u":"https://www.sultan-center.com/product/khazan-mortadella-with-pepper-250-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100474203.jpg","k":"groceries","b":"Khazan","c":"Delicatessen","last":1.035,"gone":true},
+{"id":"iherb:139727","n":"California Gold Nutrition, Akkermansia 30B, 30 Veggie Capsules (150 mg per Capsule)","r":"iherb","last":4.566,"gone":true},
 {"id":"taw9eel:387063","n":"Xiaomi Mi Tv Box S 4K Uhd 3Rd Gen Google Tv 8","r":"taw9eel","last":22.9,"gone":true},
 {"id":"taw9eel:451731","n":"Nhe Smart 55 Inch 4K Uhd Dled Tv","r":"taw9eel","last":99.99,"gone":true},
 {"id":"taw9eel:441722","n":"Wansa 70 Inch Uhd Smart Tv","r":"taw9eel","last":149.9,"gone":true},
@@ -96,5 +109,5 @@
 {"id":"sultan:302968105","n":"Al Ahram Chopped Molokhia 2+1 Free 3 x 400 g","r":"sultan","last":0.94,"gone":true},
 {"id":"taw9eel:453323","n":"Nutricook 3 Vision 1700W 5 7L Air Fryer Nc Af357V","r":"taw9eel","last":29.9,"gone":true}
 ],
-"unchanged":602
+"unchanged":730
 }

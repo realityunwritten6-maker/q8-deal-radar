@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2026-12-31
+# Q8 Deal Radar · 2027-01-01
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -6,21 +6,21 @@
 
 ## ✅ Best genuine deals / أفضل العروض الحقيقية
 
-- [Miko 3 AI-Powered STEM Learning & Educational Robot - Red](https://www.xcite.com/miko-3-ai-powered-stem-learning-educational-robot-red/p) · xcite · **28.100 KD** · 71.9% below its 30-day typical 99.900 KD · lowest since tracking began · confidence low
-- [PanzerGlass Screen Protector for iPad Pro 11", 2831 – Clear](https://www.xcite.com/panzer-screen-protector-for-ipad-pro-11-2831-clear/p) · xcite · **4.500 KD** · 64.0% below its 30-day typical 12.500 KD · lowest since tracking began · confidence low
-- [PDP Victrix Gambit Prime Wired Tournament Controller for Xbox Series X|S & PC- Grey](https://best.com.kw/All-Categories/PDP-Victrix-Gambit-Prime-Wired-Tournament-Controller-for-Xbox-Series-X%7CS-%26-PC--Grey/p/049-006-GY) · best · **10.900 KD** · 63.5% below its 30-day typical 29.900 KD · lowest since tracking began · confidence low
+- [CRKD Nitro Handheld Controller, 71576 – Grey](https://www.xcite.com/crkd-nitro-handheld-controller-71576-grey/p) · xcite · **4.900 KD** · 78.2% below its 30-day typical 22.500 KD · lowest since tracking began · confidence low
+- [Konix Naruto Shopping Bag - Yellow & Purple](https://www.xcite.com/konix-naruto-shopping-bag-yellow-purple/p) · xcite · **0.500 KD** · 61.5% below its 30-day typical 1.300 KD · lowest since tracking began · confidence low
 - [Beurer GS 10 Digital Glass Scale, Maximum Weight 180 kg, LCD Display, GS10WHT - Silver](https://www.xcite.com/beurer-digital-glass-scale-maximum-weight-180-kg-lcd-display-gs10wht-white/p) · xcite · **4.900 KD** · 59.2% below its 30-day typical 12.000 KD · lowest since tracking began · confidence low
-- [Philips 5000 series BHD510/03 Hair Dryer](https://www.xcite.com/philips-hair-dryer-5000-series-bhd510-03/p) · xcite · **14.900 KD** · 58.5% below its 30-day typical 35.900 KD · lowest since tracking began · confidence low
-- [Philips Easy Key DDL610 Smart Door Lock, Bluetooth,  waterproof, DDL610-5HBS- Black](https://www.xcite.com/philips-easy-key-ddl610-smart-door-lock-bluetooth-waterproof-ddl610-5hbs-black/p) · xcite · **108.400 KD** · 50.5% below its 30-day typical 219.000 KD · lowest since tracking began · confidence low
+- [PowerA Charging Station for PS5 Portal , 72222 - Black & White](https://www.xcite.com/powera-charging-station-for-ps5-portal-72222-black-white/p) · xcite · **6.900 KD** · 58.2% below its 30-day typical 16.500 KD · lowest since tracking began · confidence low
 - [Allocacoc USB Cube Extended PD GaN 65W Charger, DH1257GY/UKPD65 - Grey](https://www.xcite.com/allocacoc-usb-cube-extended-pd-gan-65w-charger-dh1257gy-ukpd65-grey/p) · xcite · **5.500 KD** · 49.5% below its 30-day typical 10.900 KD · lowest since tracking began · confidence low
 - [Allocacoc USB Cube Original PD GaN 65W, DH1250GY/UKPD65 - Grey](https://www.xcite.com/allocacoc-usb-cube-original-pd-gan-65w-dh1250gy-ukpd65-grey/p) · xcite · **4.500 KD** · 49.4% below its 30-day typical 8.900 KD · lowest since tracking began · confidence low
-- [Oji FaceLock Connect Wi-Fi Smart Lock – 7WFPV](https://www.xcite.com/oji-facelock-connect-wi-fi-smart-lock-7wfpv/p) · xcite · **167.400 KD** · 49.1% below its 30-day typical 329.000 KD · lowest since tracking began · confidence low
-- [Philips Easy Key DDL801 Smart Door Lock, waterproof, DDL801-5HBS- Galaxy Grey](https://www.xcite.com/philips-easy-key-ddl801-smart-door-lock-ddl801-5hbs-galaxy-grey/p) · xcite · **130.100 KD** · 47.8% below its 30-day typical 249.000 KD · lowest since tracking began · confidence low
 - [Allocacoc Powercube Extended Monitor 4-way 1.5m Wall Socket, 8930/UKEXMO - White](https://www.xcite.com/allocacoc-powercube-extended-monitor-4-way-1-5m-wall-socket-8930-ukexmo-white/p) · xcite · **5.500 KD** · 47.6% below its 30-day typical 10.500 KD · lowest since tracking began · confidence low
+- [PowerA Advantage Wired Controller for Nintendo Switch 2 with Lumectra, 75951 - White](https://www.xcite.com/powera-advantage-wired-controller-for-nintendo-switch-2-with-lumectra-75951-white/p) · xcite · **9.900 KD** · 47.6% below its 30-day typical 18.900 KD · lowest since tracking began · confidence low
+- [Samsung Odyssey Neo G9 G95NC Dual UHD Gaming Monitor, 57-inch, LS57CG952NMXUE - White](https://www.xcite.com/samsung-odyssey-neo-g9-g95nc-dual-uhd-gaming-monitor-57-inch-ls57cg952nmxue-white/p) · xcite · **419.900 KD** · 47.5% below its 30-day typical 799.800 KD · lowest since tracking began · confidence low
 - [Therabody Theragun Relief Massage, TG0003968-3A40 - Navy](https://www.xcite.com/therabody-theragun-relief-massage-tg0003968-3a40-navy/p) · xcite · **29.900 KD** · 47.5% below its 30-day typical 56.900 KD · lowest since tracking began · confidence low
-- [Bonaire 2in1 Heater & Cooler, 1500W, 8L, SYFCH201 - Black & White](https://www.xcite.com/bonaire-2in1-heater-cooler-1500w-8l-syfch201-black-white/p) · xcite · **19.900 KD** · 43.0% below its 30-day typical 34.900 KD · lowest since tracking began · confidence low
-- [TP-Link Archer BE6500 Dual-Band Wi-Fi 7 Gaming Router](https://www.xcite.com/tp-link-be6500-dual-band-wi-fi-7-gaming-router-archer-ge400-black/p) · xcite · **36.500 KD** · 39.1% below its 30-day typical 59.900 KD · lowest since tracking began · confidence low
-- [BenQ GL2480 24” FHD Eye-care Stylish Monitor](https://www.blink.com.kw/products/benq-gl2480-24-fhd-eye-care-stylish-monitor) · blink · **29.900 KD** · 39.0% below its 30-day typical 49.000 KD · lowest since tracking began · confidence low
+- [PUMA Kids' Essentials Metallic Knotted T-Shirt](https://en-kw.sssports.com/puma-kids-essentials-metallic-knotted-t-shirt/PM68641965.html) · sss · **2.900 KD** · 44.8% below its 30-day typical 5.250 KD · lowest since tracking began · confidence low
+- [PUMA Kids' TWEENERVERSE Knotted T-Shirt](https://en-kw.sssports.com/puma-kids-tweenerverse-knotted-t-shirt/PM68850287.html) · sss · **2.900 KD** · 44.8% below its 30-day typical 5.250 KD · lowest since tracking began · confidence low
+- [PUMA Kids' HOT WHEELS Graphic T-Shirt](https://en-kw.sssports.com/puma-kids-hot-wheels-graphic-t-shirt/PM63239501.html) · sss · **2.900 KD** · 44.8% below its 30-day typical 5.250 KD · lowest since tracking began · confidence low
+- [Sony PS5 TopSpin 2K25 Standard Edition Game](https://www.xcite.com/sony-ps5-topspin-2k25-standard-edition-game/p) · xcite · **5.500 KD** · 44.4% below its 30-day typical 9.900 KD · lowest since tracking began · confidence low
+- [Nike Kids' Paris Saint-Germain Strike 4th Football Pants](https://en-kw.sssports.com/jordan-kids-paris-saint-germain-strike-4th-football-pants/NKHJ3653-492.html) · sss · **8.900 KD** · 42.6% below its 30-day typical 15.500 KD · lowest since tracking began · confidence low
 
 ### Protein powder / بروتين باودر
 
@@ -38,10 +38,6 @@
 - [Sporter - Creatine Monohydrate - Lemon Lime - 400 grams](https://www.sporter.com/en-kw/sporter-creatine-monohydrate-flavored-68351/) · sporter · 6.640 KD · 16.600 KD/kg
 - [Universal Nutrition - Animal Chews Creatine - Fruit Punch Flavor - 120 Chewable ](https://www.sporter.com/en-kw/animal-nutrition-creatine-chews-59465/) · sporter · 11.630 KD
 
-### Energy drinks / مشروبات الطاقة
-
-- [Red Bull Tetris Can Game Handheld Gaming System, Limited-Edition Red Bull x Tetr](https://www.xcite.com/red-bull-tetris-can-game-handheld-gaming-system-limited-edition-red-bull-x-tetris-collaboration-1-55-inch-color-display-tetris-can-game-multicolor/p) · xcite · 15.000 KD
-
 ### Chicken breast / صدور دجاج
 
 - [Royal Tender Chicken Breast 1 kg](https://www.sultan-center.com/product/royal-tender-chicken-breast-1-kg) · sultan · 1.090 KD · 1.090 KD/kg
@@ -55,8 +51,8 @@
 - [Reebok, 4kg Training Dumbbells, 2pcs, RAWT-18004 - Gray](https://www.xcite.com/reebok-4kg-training-dumbbells-2pcs-rawt-18004-gray/p) · xcite · 12.900 KD · 3.225 KD/kg
 - [Reebok, 5kg Training Dumbbells, 2pcs, RAWT-18005 - Gray](https://www.xcite.com/reebok-5kg-training-dumbbells-2pcs-rawt-18005-gray/p) · xcite · 16.900 KD · 3.380 KD/kg
 - [Reebok, 3kg Training Dumbbells, 2pcs, RAWT-18003 - Gray](https://www.xcite.com/reebok-3kg-training-dumbbells-2pcs-rawt-18003-gray/p) · xcite · 10.900 KD · 3.633 KD/kg
-- [Everlast MMA Powerlock Training Gloves - S](https://en-kw.sssports.com/everlast-mma-powerlock-training-gloves---s/009283583354.html) · sss · 4.500 KD
-- [Speedo Kids' Illusion Swimming Goggles](https://en-kw.sssports.com/speedo-kids-illusion-swimming-goggles/5059937304748.html) · sss · 4.900 KD
+- [CADEX AR 35 Disc Tubeless Front Wheel](https://en-kw.sssports.com/cadex-ar-35-disc-tubeless-front-wheel/4713250019406.html) · sss · 199.000 KD
+- [CADEX 42 Front Wheel System](https://en-kw.sssports.com/cadex-42-front-wheel-system/4713250833286.html) · sss · 199.000 KD
 
 ### Electronics / إلكترونيات
 
@@ -68,11 +64,11 @@
 
 ### Gaming / ألعاب
 
-- [Acer Nitro Gaming Mousepad, Medium Size, GP.MSP11.00L - Black](https://www.xcite.com/acer-nitro-gaming-mousepad-medium-size-gp-msp11-00l-black/p) · xcite · 4.900 KD · 0.445 KD/L
-- [MOZA SR-P Pedal 2 Set, Dual Sensor Fusion Algorithm, 16-Bit High Precision Magne](https://www.xcite.com/moza-ay210-yoke-base-rs11-black/p) · xcite · 54.900 KD · 0.549 KD/kg
-- [Legion M210 RGB Gaming Mouse (Black) 75g Ultra-Light Frame 3 Zone RGB Lighting](https://best.com.kw/All-Categories/Legion-M210-RGB-Gaming-Mouse-%28Black%29-75g-Ultra-Light-Frame-3-Zone-RGB-Lighting/p/GY51M74265) · best · 2.900 KD · 38.667 KD/kg
 - [Fanatec CSL Elite Steering Wheel WRC PURE QR2L, CRD-9020016-WW- Black](https://www.xcite.com/fanatec-csl-elite-steering-wheel-wrc-pure-qr2l-crd-9020016-ww-black/p) · xcite · 99.900 KD · 49.950 KD/L
 - [Fanatec CSL DD BK180+QR2L Steering Wheel Base, 8 Nm Torque, CSL_DD_QR2L_180_EU- ](https://www.xcite.com/fanatec-csl-dd-bk180-qr2l-steering-wheel-base-8-nm-torque-csl-dd-qr2l-180-eu-black/p) · xcite · 191.900 KD · 95.950 KD/L
+- [CRKD Nitro Handheld Controller, 71576 – Grey](https://www.xcite.com/crkd-nitro-handheld-controller-71576-grey/p) · xcite · 4.900 KD
+- [Konix Naruto Shopping Bag - Yellow & Purple](https://www.xcite.com/konix-naruto-shopping-bag-yellow-purple/p) · xcite · 0.500 KD
+- [PowerA Charging Station for PS5 Portal , 72222 - Black & White](https://www.xcite.com/powera-charging-station-for-ps5-portal-72222-black-white/p) · xcite · 6.900 KD
 
 ### Camping / تخييم
 
@@ -80,35 +76,20 @@
 - [Hatb Axia 100 Natural Firewood Low Smoke 9 10 Kg 5](https://www.taw9eel.com/hatb-axia-100-natural-firewood-low-smoke-9-10-kg-5.html) · taw9eel · 1.990 KD · 0.199 KD/kg
 - [Africano Premium Charcoal For Bbq Grilling 10 Kg 5](https://www.taw9eel.com/africano-premium-charcoal-for-bbq-grilling-10-kg-5.html) · taw9eel · 3.900 KD · 0.390 KD/kg
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 6.400 KD · 0.400 KD/L
-- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6 1 45](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6-1-455156.html) · taw9eel · 5.500 KD · 0.458 KD/kg
-
-## 📰 New flyers / عروض جديدة (13)
-
-- [Nesto – Nesto – FRESH FISH OFFER (30 – 31 December 2026)](https://ads21.net/kw/nesto/fresh-fish-offer/) until 2026-12-31
-- [Mishref Co-operative Society – Mishref Co-operative Society – Special Offers (21 – 31 December 2026)](https://ads21.net/kw/mishref-coop/special-offers/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 25% on Apple Accessories (29 – 31 Decembe](https://ads21.net/kw/jarir-bookstore/save-up-to-25-on-apple-accessories/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 36% on projectors (28 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-36-on-projectors/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 47% on laptops powered by AI (26 – 31 Dec](https://ads21.net/kw/jarir-bookstore/save-up-to-47-on-laptops-powered-by-ai/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – laptops below KD 250 (26 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/laptops-below-kd-250/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 27% on MacBook (26 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-27-on-macbook/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 42% on Samsung smartphones (26 – 31 Decem](https://ads21.net/kw/jarir-bookstore/save-up-to-42-on-samsung-smartphones/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Smart Phones below KD100 (24 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/smart-phones-below-kd100/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Tablets below KD100 (24 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/tablets-below-kd100/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 54% on Monitors & Projectors (24 – 31 Dec](https://ads21.net/kw/jarir-bookstore/save-up-to-54-on-monitors-projectors/) until 2026-12-31
-- [Jarir Bookstore – Jarir Bookstore – Save up to 54% on monitors (21 – 31 December 2026)](https://ads21.net/kw/jarir-bookstore/save-up-to-54-on-monitors/) until 2026-12-31
+- [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
-- St. Regis Hotel: 10% Selected Restaurants (BURGAN, until 2026-12-31)
-- Park Inn Hotel: 15% (BURGAN, until 2026-12-31)
-- Chicster: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
-- GIA: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
-- HBR: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
-- Johnny Rockets: 15% Dine In (BURGAN, until 2026-12-31)
-- Kateh: 15% Dine In (BURGAN, until 2026-12-31)
-- Leila Mn Lebnan: 15% Dine In (BURGAN, until 2026-12-31)
-- JOA: 10% pick-up and dine-in only (BURGAN, until 2026-12-31)
-- Odachi: 10% with a minimum spend of KD10 (BURGAN, until 2026-12-31)
+- Future Kids: 10% (BURGAN, until 2027-09-30)
+- Kolata: 25% – 25% discount at Kolata using the discount code: BBYN25 (BOUBYAN, until 2027-12-31)
+- Keeta: PRIME Weekend – 1 KD cashback per eligible PRIME order. (BOUBYAN, until 2027-02-27)
+- Try Merci: 10% – 10% discount at Try Merci using the discount code: BBYN10 (BOUBYAN, until 2027-12-31)
+- La Pomd Amour: 15% – 15% discount on orders with a minimum spend of KD5 (BOUBYAN, until 2027-12-31)
+- CAF: 20% – 20% discount on coolers and catering Discount code: BBYN20 (BOUBYAN, until 2027-12-31)
+- Better From Scratch: 15% Exclusive Discount – 15% exclusive discount for Boubyan Bank cardholders on dine-in or (BOUBYAN, until 2027-12-31)
+- Jade Experience: 15% – 15% discount at Jade experience. Discount Code: BBYNJADE (BOUBYAN, until 2027-12-31)
+- Top Bun: 15% – 15% discount at top bun on online and in store orders Discount code: BBYN15 (BOUBYAN, until 2027-12-31)
+- Nino: 15% – 15% discount at Nino (BOUBYAN, until 2027-12-31)
 
 ## 🏷️ Coupons / كوبونات
 
@@ -124,17 +105,17 @@
 
 ## Sources / المصادر
 
-- iherb: ok (139)
-- taw9eel: ok (266)
+- iherb: ok (140)
+- taw9eel: ok (246)
 - sporter: ok (268)
-- sultan: ok (274)
-- best: ok (943)
-- xcite: ok (4054)
+- best: ok (940)
+- sultan: ok (273)
+- xcite: ok (4083)
 - blink: ok (10000)
 - akelny: ok (319)
-- sss: ok (1148)
+- sss: ok (1150)
 - manual: ok (0)
-- flyers: ok (13)
+- flyers: empty (0)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden
 - burgan: ok (33)
 - boubyan: ok (57)

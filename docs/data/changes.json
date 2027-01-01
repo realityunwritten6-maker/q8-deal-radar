@@ -2,13 +2,13 @@
 "date":"2027-01-01",
 "since":"2026-12-31",
 "observed":[
-"iherb",
 "sporter",
 "sultan",
 "taw9eel"
 ],
 "new":[
-"sultan:100472005"
+"sultan:100472005",
+"taw9eel:450016"
 ],
 "dropped":[
 "taw9eel:426227",
@@ -17,32 +17,37 @@
 "taw9eel:426234"
 ],
 "raised":[
-"iherb:67689",
+"taw9eel:12096",
+"taw9eel:213912",
+"taw9eel:205354",
 "taw9eel:426230",
 "taw9eel:426231",
 "taw9eel:426232",
 "taw9eel:329952",
 "taw9eel:3638",
+"taw9eel:3799",
+"taw9eel:335382",
+"taw9eel:3793",
+"taw9eel:3797",
+"taw9eel:302478",
+"taw9eel:3798",
+"taw9eel:335376",
 "taw9eel:75608",
 "taw9eel:450365",
 "taw9eel:60383",
-"taw9eel:12940"
+"taw9eel:12940",
+"taw9eel:12953"
 ],
 "expired":[
 {"id":"sultan:100450164","n":"Chestnut China 1 kg","r":"sultan","last":2.3,"gone":true},
-{"id":"sultan:100398793","n":"McCain Thin Cut Frozen French Fries 2.5 kg","r":"sultan","last":2.29,"gone":true},
 {"id":"sultan:305152195","n":"Camouflage Camping Gas 230 g","r":"sultan","last":0.795,"gone":true},
 {"id":"sultan:302559512","n":"Sheba Tuna And White Fish Cats Food 85 g","r":"sultan","last":0.49,"gone":true},
-{"id":"iherb:89783","n":"artnaturals, Vitamin C Serum, 0.33 fl oz (10 ml)","r":"iherb","last":0.77,"gone":true},
-{"id":"iherb:12818","n":"Isopure, Zero Carb Protein Powder, Unflavored, 2.55 lb (1.16 kg)","r":"iherb","last":41.742,"gone":true},
 {"id":"taw9eel:453542","n":"Fresh Egyptian Strawberry 6 200 250G","r":"taw9eel","last":1.99,"gone":true},
 {"id":"taw9eel:197351","n":"Powerey 3 Element Halogen Oscillating Heater 1200W","r":"taw9eel","last":7.5,"gone":true},
 {"id":"taw9eel:281940","n":"Best Minis Chocolates Twin Pack 2 X 400G","r":"taw9eel","last":3.99,"gone":true},
 {"id":"taw9eel:402132","n":"Taw9Eel Water 12 X 200Ml 10 10 Free","r":"taw9eel","last":4.25,"gone":true},
 {"id":"taw9eel:439481","n":"Taw9Eel Essentials Premium Maxi Size Roll 22 Cm X 330 M 1Kg 1","r":"taw9eel","last":0.99,"gone":true},
-{"id":"taw9eel:12953","n":"Kdd Chocolate Milk 6 X 125 Ml","r":"taw9eel","last":0.51,"gone":true},
 {"id":"taw9eel:3901","n":"Kdd Chocolate Milk 30 X 125 Ml","r":"taw9eel","last":2.36,"gone":true},
-{"id":"taw9eel:69514","n":"Orca 2 In 1 Gas Heater Cooker 1 800W Orange","r":"taw9eel","last":8.99,"gone":true},
 {"id":"taw9eel:426242","n":"Borgat Vanilla White Mini Marshmallows 300G","r":"taw9eel","last":1.29,"gone":true},
 {"id":"sporter:137926","n":"Quest - Protein Bar - Cookies and Cream - Box of 12","r":"sporter","u":"https://www.sporter.com/en-kw/quest-nutrition-bars-box-of-12dkgbyzw-61161/","i":"https://www.sporter.com/media/catalog/product/1/3/137926-update_1.jpg","k":"supplements","b":"Quest","c":"Supplements","last":14.1,"gone":false},
 {"id":"sporter:153934","n":"Quest  - Stacks Protein Bar - Cinnamon Brown Sugar - Box of 12","r":"sporter","u":"https://www.sporter.com/en-kw/quest-stacks-protein-bar-box-of-12-68842/","i":"https://www.sporter.com/media/catalog/product/1/5/153934.jpg","k":"supplements","b":"Quest","c":"Supplements","last":13.21,"gone":false},
@@ -54,8 +59,6 @@
 {"id":"sultan:100450881","n":"Strawberry Egypt 250 g","r":"sultan","last":0.29,"gone":true},
 {"id":"taw9eel:166427","n":"Kleenex 2 Ply Multipurpose Kitchen Towel Rolls 6 2 Free","r":"taw9eel","last":1.25,"gone":true},
 {"id":"sultan:302644258","n":"Avocado Mexico 1 kg","r":"sultan","last":2.695,"gone":true},
-{"id":"iherb:131634","n":"NuBest Tall®, Growth Protein Powder, For Kids & Teens 3+, Chocolate, 12 oz (340 g)","r":"iherb","last":14.58,"gone":true},
-{"id":"iherb:109116","n":"Coffee Mate, Liquid Coffee Creamer, French Vanilla, 24 Single Creamers, 3/8 fl oz (11 ml) Each","r":"iherb","last":1.811,"gone":true},
 {"id":"sultan:100470520","n":"Orange Navel Egypt 1 kg","r":"sultan","last":0.595,"gone":true},
 {"id":"sultan:100454295","n":"Guava Egypt 1 kg","r":"sultan","last":0.7,"gone":true},
 {"id":"sultan:100456564","n":"Cabbage Jordan 1 kg","r":"sultan","last":0.775,"gone":true},
@@ -64,8 +67,6 @@
 {"id":"taw9eel:325212","n":"Take5 4 Finger Crunchy Wafer 12 X 25 G","r":"taw9eel","last":1.09,"gone":true},
 {"id":"sultan:100450684","n":"Pomegranate Yemen 1 kg","r":"sultan","last":1.1,"gone":true},
 {"id":"sultan:302906941","n":"Aqua Gulf Low Sodium Drinking Water 12 x 500ml","r":"sultan","last":0.36,"gone":true},
-{"id":"taw9eel:454173","n":"Wansa Portable Charcoal Grill 77 5 X 29 5 X 71Cm","r":"taw9eel","last":12.9,"gone":true},
-{"id":"iherb:71629","n":"California Gold Nutrition, Antarctic Krill Oil, Omega-3 Phospholipids Complex with EPA, DHA, and Astaxanthin, Natural Strawberry and Lemon, 500 mg, 30 Fish Gelatin Softgels","r":"iherb","last":2.103,"gone":true},
 {"id":"taw9eel:194799","n":"Arwa Drinking Water 6 X 1 5L 6 4 Pack Free","r":"taw9eel","last":4.65,"gone":true},
 {"id":"taw9eel:11883","n":"Arwa Low Sodium Water 240 X 200Ml","r":"taw9eel","last":11.28,"gone":true},
 {"id":"taw9eel:11849","n":"Arwa Drinking Water 24 X 500 Ml X 10 Carton","r":"taw9eel","last":13.16,"gone":true},
@@ -75,8 +76,6 @@
 {"id":"taw9eel:433407","n":"Galaxy Jewels Assorted Chocolate 300G","r":"taw9eel","last":3.39,"gone":true},
 {"id":"taw9eel:409543","n":"Fresh Kuwaiti Butternut Pumpkin 1 Kg Approx 6","r":"taw9eel","last":0.39,"gone":true},
 {"id":"sultan:100474203","n":"Khazan Mortadella With Pepper 250 g","r":"sultan","u":"https://www.sultan-center.com/product/khazan-mortadella-with-pepper-250-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100474203.jpg","k":"groceries","b":"Khazan","c":"Delicatessen","last":1.035,"gone":true},
-{"id":"sultan:101409027","n":"7 Up Soft Drink Can 30 x 150 ml","r":"sultan","last":2.1,"gone":true},
-{"id":"iherb:139727","n":"California Gold Nutrition, Akkermansia 30B, 30 Veggie Capsules (150 mg per Capsule)","r":"iherb","last":4.566,"gone":true},
 {"id":"taw9eel:387063","n":"Xiaomi Mi Tv Box S 4K Uhd 3Rd Gen Google Tv 8","r":"taw9eel","last":22.9,"gone":true},
 {"id":"taw9eel:451731","n":"Nhe Smart 55 Inch 4K Uhd Dled Tv","r":"taw9eel","last":99.99,"gone":true},
 {"id":"taw9eel:441722","n":"Wansa 70 Inch Uhd Smart Tv","r":"taw9eel","last":149.9,"gone":true},
@@ -86,12 +85,10 @@
 {"id":"taw9eel:408454","n":"Skyworth 65 Inch Qled Uhd 4K Android Smart Tv","r":"taw9eel","last":166.9,"gone":true},
 {"id":"taw9eel:318949","n":"Mackintosh Quality Street Glow Chocolate 850 G 1","r":"taw9eel","last":5.99,"gone":true},
 {"id":"taw9eel:413003","n":"16 Gold Silver Happy New Year Foil Balloons New Year Eve Letters Balloon Decor 413969","r":"taw9eel","last":1.25,"gone":true},
-{"id":"sultan:303195271","n":"Al Ain Bottled Drinking Water 330 ml x 24 Pieces","r":"sultan","last":1.2,"gone":true},
 {"id":"sultan:100513054","n":"Crab (Gobgob) Kuwait 1 kg","r":"sultan","last":2.29,"gone":true},
 {"id":"taw9eel:418979","n":"Kitkat Chunky Mini Chocolate Wafer 224G 4","r":"taw9eel","last":0.99,"gone":true},
 {"id":"sultan:302907054","n":"Puck Turkish Recipe Labneh 400 gm","r":"sultan","last":0.995,"gone":true},
 {"id":"sultan:304556817","n":"Galaxy Signature Chocolate Milk Drink 220 mL","r":"sultan","last":0.45,"gone":true},
-{"id":"taw9eel:453878","n":"Orca Oil Heater 15 Fins 2500W 3 Heat Settings","r":"taw9eel","last":23.99,"gone":true},
 {"id":"sultan:100900291","n":"Kitco Spiral Paprika Chips 30 g","r":"sultan","last":0.2,"gone":true},
 {"id":"taw9eel:441718","n":"Wansa 65 Inch Smart Tv 4K Uhd 60Hz","r":"taw9eel","last":127.9,"gone":true},
 {"id":"sultan:302968105","n":"Al Ahram Chopped Molokhia 2+1 Free 3 x 400 g","r":"sultan","last":0.94,"gone":true},
@@ -99,5 +96,5 @@
 {"id":"sultan:300475008","n":"Hot Green Pepper Box Avg Wt. ~500 g","r":"sultan","last":0.795,"gone":true},
 {"id":"sultan:100455788","n":"Parsley Herbs Kuwait 75 g","r":"sultan","u":"https://www.sultan-center.com/product/parsley-herbs-kuwait-75-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100455788a.webp","k":"groceries","c":"Fruits & Vegetables 🍎","last":0.1,"gone":true}
 ],
-"unchanged":773
+"unchanged":606
 }

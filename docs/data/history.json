@@ -9641,7 +9641,7 @@
 "sultan:305067265":{"n":"Lindt Excellence Pistachio Milk Chocolate 100 g","r":"sultan","first":"2026-12-20","h":[["2026-12-20",1.55,1.88]],"d":2,"seen":"2026-12-21"},
 "sultan:305067273":{"n":"Lindt Excellence 100% Pure Cocoa Dark Chocolate 50 g","r":"sultan","first":"2026-12-20","h":[["2026-12-20",1.55,1.88]],"d":2,"seen":"2026-12-21"},
 "taw9eel:373051":{"n":"Fresh Kuwaiti Jassem Green Figs 700G Approx","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",1.55,3.5]],"d":8,"seen":"2027-01-01"},
-"taw9eel:362145":{"n":"Fresh Kuwaiti Broccoli Al Shamiah Farm 500G Approx","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",0.39,0.99],["2026-12-21",0.39,0.99]],"d":13,"seen":"2027-01-01"},
+"taw9eel:362145":{"n":"Fresh Kuwaiti Broccoli Al Shamiah Farm 500G Approx","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",0.39,0.99],["2026-12-21",0.39,0.99],["2027-01-01",0.25,0.99]],"d":13,"seen":"2027-01-01"},
 "taw9eel:164872":{"n":"Cadbury Drinking Cooking Cocoa Powder 250 G","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",2.45,3.2]],"d":3,"seen":"2026-12-22"},
 "taw9eel:454173":{"n":"Wansa Portable Charcoal Grill 77 5 X 29 5 X 71Cm","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",12.9,19.9]],"d":13,"seen":"2027-01-01"},
 "taw9eel:455675":{"n":"Charcoal Grill With Wheels 70X65X101 5 Cm By Wansa","r":"taw9eel","first":"2026-12-20","h":[["2026-12-20",13.9,39.9]],"d":13,"seen":"2027-01-01"},
@@ -11114,5 +11114,7 @@
 "sultan:303513671":{"n":"Al Ahram Peas and Carrots 2 + 1 Free 3 x 400 g","r":"sultan","first":"2027-01-01","h":[["2027-01-01",0.89,0.98]],"d":1,"seen":"2027-01-01"},
 "sultan:100450113":{"n":"Rocket Leaves Kuwait 1 Bunch","r":"sultan","first":"2027-01-01","h":[["2027-01-01",0.07,null]],"d":1,"seen":"2027-01-01"},
 "sultan:100406395":{"n":"Kitco Cocktail Ring Chips 40 g","r":"sultan","first":"2027-01-01","h":[["2027-01-01",0.2,null]],"d":1,"seen":"2027-01-01"},
-"sultan:304972618":{"n":"Galaxy Crispy Chocolate Bar 30 g","r":"sultan","first":"2027-01-01","h":[["2027-01-01",0.26,null]],"d":1,"seen":"2027-01-01"}
+"sultan:304972618":{"n":"Galaxy Crispy Chocolate Bar 30 g","r":"sultan","first":"2027-01-01","h":[["2027-01-01",0.26,null]],"d":1,"seen":"2027-01-01"},
+"iherb:64009":{"n":"California Gold Nutrition, LactoBif® 30 Probiotics, 60 Veggie Capsules","r":"iherb","first":"2027-01-01","h":[["2027-01-01",5.596,7.462]],"d":1,"seen":"2027-01-01"},
+"iherb:104104":{"n":"California Gold Nutrition, NMN, 175 mg, 60 Veggie Capsules","r":"iherb","first":"2027-01-01","h":[["2027-01-01",3.755,5.007]],"d":1,"seen":"2027-01-01"}
 }

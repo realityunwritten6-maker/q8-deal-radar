@@ -1,4 +1,4 @@
-# Q8 Deal Radar · 2027-01-01
+# Q8 Deal Radar · 2027-01-02
 
 ## 🎯 Watchlist / قائمة المتابعة
 
@@ -73,10 +73,10 @@
 ### Camping / تخييم
 
 - [Icemaster Cooler Box 21 L](https://www.taw9eel.com/icemaster-cooler-box-21-l.html) · taw9eel · 12.500 KD · 0.028 KD/L
-- [Hatb Axia 100 Natural Firewood Low Smoke 9 10 Kg 5](https://www.taw9eel.com/hatb-axia-100-natural-firewood-low-smoke-9-10-kg-5.html) · taw9eel · 1.990 KD · 0.199 KD/kg
 - [Africano Premium Charcoal For Bbq Grilling 10 Kg 5](https://www.taw9eel.com/africano-premium-charcoal-for-bbq-grilling-10-kg-5.html) · taw9eel · 3.900 KD · 0.390 KD/kg
 - [2 In 1 Jug Cooler Box 16L With Cutlery](https://www.taw9eel.com/2-in-1-jug-cooler-box-16l-with-cutlery.html) · taw9eel · 6.400 KD · 0.400 KD/L
-- [Icemaster Cooler Box 12L](https://www.taw9eel.com/icemaster-cooler-box-12l.html) · taw9eel · 9.500 KD · 0.792 KD/L
+- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb Pack Of 6 1 45](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb-pack-of-6-1-455156.html) · taw9eel · 5.500 KD · 0.458 KD/kg
+- [Turkish Self Igniting Bbq Charcoal With Built In Wick 2 Kg By Lhb](https://www.taw9eel.com/turkish-self-igniting-bbq-charcoal-with-built-in-wick-2-kg-by-lhb.html) · taw9eel · 0.990 KD · 0.495 KD/kg
 
 ## 🍽️ Restaurant card offers / عروض المطاعم
 
@@ -105,15 +105,15 @@
 
 ## Sources / المصادر
 
-- iherb: ok (140)
-- taw9eel: ok (246)
+- iherb: ok (142)
+- taw9eel: ok (245)
 - sporter: ok (268)
-- sultan: ok (272)
-- best: ok (943)
-- xcite: ok (4085)
+- sultan: ok (270)
+- best: ok (928)
+- xcite: ok (4083)
+- sss: ok (1150)
 - blink: ok (10000)
 - akelny: ok (319)
-- sss: ok (1150)
 - manual: ok (0)
 - flyers: empty (0)
 - tsawq: error (0) · HTTPError: HTTP Error 403: Forbidden

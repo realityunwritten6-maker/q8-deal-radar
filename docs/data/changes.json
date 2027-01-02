@@ -7,12 +7,19 @@
 "sultan",
 "taw9eel"
 ],
-"new":[
-"sultan:303115649"
+"new":[],
+"dropped":[
+"taw9eel:426235"
 ],
-"dropped":[],
 "raised":[
-"taw9eel:343074"
+"taw9eel:383680",
+"taw9eel:372278",
+"taw9eel:362145",
+"taw9eel:368110",
+"taw9eel:409543",
+"taw9eel:364921",
+"taw9eel:343074",
+"taw9eel:3901"
 ],
 "expired":[
 {"id":"sultan:303115585","n":"Sultan Fresh Chicken Leg Quarter 500 g","r":"sultan","u":"https://www.sultan-center.com/product/sultan-fresh-chicken-leg-quarter-500-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/303115585e.webp","k":"protein_food","b":"Sultan","c":"Hot Deals","last":0.55,"gone":true},
@@ -27,9 +34,6 @@
 {"id":"iherb:162707","n":"Javvy Coffee, Protein Coffee, Original, 12.4 oz (352 g)","r":"iherb","last":16.58,"gone":true},
 {"id":"iherb:138265","n":"NuBest, Nubest Tall®, Growth Protein Powder, For Kids & Teens 4+, Vanilla, 7.76 oz (220 g )","r":"iherb","last":10.492,"gone":true},
 {"id":"iherb:128388","n":"Chike Nutrition, Protein Iced Coffee, Mocha, 15.3 oz (434 g)","r":"iherb","last":15.61,"gone":true},
-{"id":"iherb:146996","n":"C4 / Cellucor, C4® Whey Protein, Reese's Peanut Butter & Chocolate, 2.48 lb (1.13 kg)","r":"iherb","last":20.258,"gone":true},
-{"id":"taw9eel:391318","n":"Dettol Antiseptic Antibacterial Liquid Disinfectant 2 X 1L","na":"ديتول - سائل مطهر ومضاد للبكتيريا 2 × 1 لتر","r":"taw9eel","u":"https://www.taw9eel.com/dettol-antiseptic-antibacterial-liquid-disinfectant-2-x-1l.html","k":"groceries","c":"Groceries","last":2.79,"gone":true},
-{"id":"taw9eel:86896","n":"Mancera Roses Vanille Unisex Edp 120Ml","na":"مانسيرا عطر روز فانيلا أو دو بارفان للجنسين 120 مل","r":"taw9eel","u":"https://www.taw9eel.com/mancera-roses-vanille-unisex-edp-120ml.html","k":"groceries","c":"Groceries","last":19.9,"gone":true},
 {"id":"taw9eel:197350","n":"Powerey Heater With Fan 2000W","r":"taw9eel","last":6.9,"gone":true},
 {"id":"taw9eel:96231","n":"Fresh Turkish Chestnuts 900G 1Kg Approx","r":"taw9eel","last":3.79,"gone":true},
 {"id":"taw9eel:260575","n":"Seara Chicken Nuggets 750 G","r":"taw9eel","last":1.77,"gone":true},
@@ -37,15 +41,12 @@
 {"id":"taw9eel:426233","n":"Pinar Gourmet Sliced Smoked Turkey Breast 110G","r":"taw9eel","last":0.7,"gone":true},
 {"id":"taw9eel:110744","n":"Almarai Full Fat Laban 6 X 180Ml","r":"taw9eel","last":0.95,"gone":true},
 {"id":"taw9eel:450348","n":"Camping Folding Chair With Drink Holder","r":"taw9eel","last":3.3,"gone":true},
-{"id":"sultan:300371508","n":"Sultan Fresh Chicken Whole Chicken Tray Avg. 700-800 g","r":"sultan","u":"https://www.sultan-center.com/product/sultan-fresh-chicken-whole-chicken-tray-avg-700-800-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//3/0/300371508e.webp","k":"protein_food","b":"Sultan","c":"Proudly Kuwaiti","last":0.95,"gone":true},
 {"id":"taw9eel:448416","n":"Oatly Barista Edition Caramel Flavor Oat Drink 1 L","r":"taw9eel","last":1.35,"gone":true},
 {"id":"taw9eel:440348","n":"Ginger People Lemon Honey Ginger Shot 30Ml 5","r":"taw9eel","last":0.67,"gone":true},
-{"id":"taw9eel:368110","n":"Fresh Kuwaiti Iceberg Lettuce Al Shamiah Farm 500G Approx","na":"خس آيسبرغ كويتي طازج من مزارع الشامية 500جم تقريبًا","r":"taw9eel","u":"https://www.taw9eel.com/fresh-kuwaiti-iceberg-lettuce-al-shamiah-farm-500g-approx.html","k":"groceries","c":"Groceries","last":0.25,"gone":true},
 {"id":"taw9eel:211888","n":"Qv Baby Barrier Cream 50G","r":"taw9eel","last":1.95,"gone":true},
 {"id":"taw9eel:160141","n":"Sadia Frozen Chicken Breast Fillets 750G","na":"ساديا قطع فيليه صدور دجاج مجمدة 750 جم","r":"taw9eel","u":"https://www.taw9eel.com/sadia-frozen-chicken-breast-fillets-750g.html","k":"protein_food","b":"Sadia","c":"Meat & poultry","last":1.63,"gone":true},
 {"id":"taw9eel:266466","n":"Sadia Frozen Crispy Chicken Nuggets 270G","na":"ساديا ناجتس دجاج مقرمش مجمد 270 جم","r":"taw9eel","u":"https://www.taw9eel.com/sadia-frozen-crispy-chicken-nuggets-270g.html","k":"protein_food","b":"Sadia","c":"Meat & poultry","last":0.85,"gone":true},
 {"id":"taw9eel:409839","n":"Fresh Argentina Jumbo Cherry 250 G Approx","r":"taw9eel","last":1.75,"gone":true},
-{"id":"sultan:101496150","n":"7 Up Free Soft Drink Can 30 x 250ml","r":"sultan","last":3.15,"gone":true},
 {"id":"sultan:301176780","n":"Aquafina Pure Drinking Water 6 x 1.5 L","r":"sultan","last":0.295,"gone":true},
 {"id":"sultan:100470520","n":"Orange Navel Egypt 1 kg","r":"sultan","last":0.595,"gone":true},
 {"id":"sultan:302906895","n":"Aqua Gulf Low Sodium Drinking Water 24 x 200 ml","r":"sultan","last":0.595,"gone":true},
@@ -78,11 +79,9 @@
 {"id":"sultan:304963084","n":"Twix Twin Salted Caramel Chocolate Bar 46 g","r":"sultan","last":0.295,"gone":true},
 {"id":"sultan:304785257","n":"Americana Chicken Nuggets 2 x 750 g","r":"sultan","last":3.19,"gone":true},
 {"id":"sultan:301696734","n":"Natureland Organic Chocolate Granola 375 gm","r":"sultan","last":2.035,"gone":true},
-{"id":"sultan:100450132","n":"Dill Herbs Kuwaiti 75 g","r":"sultan","u":"https://www.sultan-center.com/product/dill-herbs-kuwaiti-75-g","i":"https://media.sultan-center.com/media/catalog/product_cache/Small//1/0/100450132.webp","k":"groceries","c":"Fruits & Vegetables 🍎","last":0.1,"gone":true},
-{"id":"sultan:100455788","n":"Parsley Herbs Kuwait 75 g","r":"sultan","last":0.1,"gone":true},
 {"id":"taw9eel:450016","n":"Foldable Hand Trolley With Telescopic Handle","r":"taw9eel","last":11.9,"gone":true},
 {"id":"iherb:147434","n":"Ancient Nutrition, Whey Protein, Milk Chocolate, 1.42 lb (646 g)","r":"iherb","last":16.278,"gone":true},
 {"id":"sultan:100450113","n":"Rocket Leaves Kuwait 1 Bunch","r":"sultan","last":0.07,"gone":true}
 ],
-"unchanged":770
+"unchanged":765
 }
